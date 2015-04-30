@@ -1,6 +1,6 @@
 # Welcome to Open Watcom v2!
 
-For information about how to build Open Watcom from source see the [Build](Build.md) file.
+For information about how to build Open Watcom from source see the [Build](Build) file.
 
 Overview
 --------
