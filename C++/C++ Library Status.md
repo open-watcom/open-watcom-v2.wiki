@@ -5,12 +5,6 @@ It also contains a few implementation notes that may be of interest to some user
 incomplete, this list is intended to eventually be a reference for OWCPPLIB users as well as a
 TODO list for potential contributors.
 
-None of the IOStreams header files are listed here. Open Watcom currently uses an "old-style"
-IOStreams library that has been moved into namespace `std`. One consequence of this is that I/O
-operators for STL components (notably `std::string`) have not yet been implemented. It is our
-intention to modernize the IOStreams library in a future release but we consider that to be a
-distinct project somewhat separate from the rest of the OWCPPLIB effort.
-
 ### `<algorithm>`
 
 The following algorithms, shown in alphabetical order, are missing from `algorithm` and are
