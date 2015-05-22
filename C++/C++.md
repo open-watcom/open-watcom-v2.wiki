@@ -9,11 +9,12 @@ The C++ project has several long term goals, listed here as different subproject
 these subprojects are currently active. However, if you are interested in contributing to the
 C++ project, contributions in any of these areas are welcome.
 
-+ [**C++ Standards Conformance**](C++ Standards Conformance). It is our desire to make the C++
-  compiler and library conformant, to the greatest degree feasible, with the C++ 2011 standard.
++ [**C++ Language**](C++ Language). It is our desire to make the C++ compiler conformant, to the
+  greatest degree feasible, with the C++ 2011 standard.
 
-+ **C++ Library extensions**. Details of any non-standard features provided by the Open Watcom
-  template library
++ [**C++ Library**](C++ Library). Likewise it is our desire to make the C++ library conformant,
+  to teh greatest degree feasible, with the C++ 2011 standard. In addition we have implemented
+  or intend to implement several Open Watcom specific library components.
 
 + **C++ for Embedded Programming**. Open Watcom C++ is one of the few actively maintained C++
   compilers that can generate 16 bit x86 code. Thus one of our goals is to provide a C++
