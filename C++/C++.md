@@ -1,7 +1,4 @@
 
-C++
-===
-
 These notes cover the C++ compiler and library components of Open Watcom. Collectively we refer
 to these components as the "C++ project."
 

@@ -1,7 +1,4 @@
 
-C++ Library
-===========
-
 The earlier Watcom C++ compiler came with an old-style C++ library that predated even the 1998
 standard. We have been modernizing this library by adding the missing components and updating
 the existing components. Our implementation is entirely fresh. We do not use any third party

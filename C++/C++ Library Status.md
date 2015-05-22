@@ -1,7 +1,4 @@
 
-C++ Library Status
-==================
-
 The list below, organized by header file, gives more details about how much of the C++ library
 is currently available and what parts remain to be implemented (relative to the 1998 standard).
 It also contains a few implementation notes that may be of interest to some users. Although
