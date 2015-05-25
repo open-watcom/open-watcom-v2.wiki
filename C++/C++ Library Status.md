@@ -7,42 +7,81 @@ TODO list for potential contributors.
 
 ### `<algorithm>`
 
-The following algorithms, shown in alphabetical order, are missing from `algorithm` and are
-currently unimplemented. All other algorithms as specified by the 1998 standard should be
-present.
+The following algorithms, shown in the order in which they appear in the standard, are missing
+from `algorithm` and are currently unimplemented. This list is complete in the sense that all
+other algorithms as specified by the 2011 standard should be present.
 
-    equal_range( Forward, Forward, const T& )
-    equal_range( Forward, Forward, const T&, Compare )
-    includes( Input1, Input1, Input2, Input )
-    includes( Input1, Input1, Input2, Input2, Compare )
-    inplace_merge( Bidirectional, Bidirectional, Bidirectional )
-    inplace_merge( Bidirectional, Bidirectional, Bidirectional, Compare )
-    lower_bound( Forward, Forward, const T& )
-    lower_bound( Forward, Forward, const T&, Compare )
-    merge( Input1, Input1, Input2, Input2, Output result )
-    merge( Input1, Input1, Input2, Input2, Output result, Compare )
-    nth_element( RandomAccess, RandomAccess, RandomAccess )
-    nth_element( RandomAccess, RandomAccess, RandomAccess, Compare )
+#### Non-modifying Sequence Operations
+
+    is_permutation( Forward1, Forward1, Forward2 )
+    is_permutation( Forward1, Forward1, Forward2, Predicate )
+
+#### Modifying Sequence Operations
+
+    copy_n( Input, Size, Output )
+    copy_if( Input, Input, Output, Predicate )
+    move( Input, Input, Output )
+    move_backward( Bidirectional1, Bidirectional1, Bidirectional2 )
+    rotate( Forward, Forward, Forward )
+    rotate_copy( Forward, Forward, Forward, Output )
+    shuffle( RandomAccess, RandomAccess, UniformRNG)
+
+#### Partitions
+
+    is_partitioned( Input, Input, Predicate )
+    partition( Forward, Forward, Predicate )
+    stable_partition( Bidirectional, Bidirectional, Predicate )
+    partition_copy( Input, Input, Output1, Output2, Predicate )
+    partition_point( Forward, Forward, Predicate )
+
+#### Sorting and Related Operations
+
+    stable_sort( RandomAccess, RandomAccess )
+    stable_sort( RandomAccess, RandomAccess, Compare )
     partial_sort( RandomAccess, RandomAccess, RandomAccess )
     partial_sort( RandomAccess, RandomAccess, RandomAccess, Compare )
     partial_sort_copy( Input, Input, RandomAccess, RandomAccess )
     partial_sort_copy( Input, Input, RandomAccess, RandomAccess, Compare )
-    partition( Bidirectional, Bidirectional, Predicate )
-    rotate( Forward, Forward, Forward )
-    rotate_copy( Forward, Forward, Forward, Output )
-    set_difference( Input1, Input1, Input2, Input2, Output )
-    set_difference( Input1, Input1, Input2, Input2, Output, Compare )
-    set_intersection( Input1, Input1, Input2, Input2, Output )
-    set_intersection( Input1, Input1, Input2, Input2, Output, Compare )
-    set_symmetric_difference( Input1, Input1, Input2, Input2, Output )
-    set_symmetric_difference( Input1, Input1, Input2, Input2, Output, Compare )
-    set_union( Input1, Input1, Input2, Input2, Output )
-    set_union( Input1, Input1, Input2, Input2, Output, Compare )
-    stable_partition( Bidirectional, Bidirectional, Predicate )
-    stable_sort( RandomAccess, RandomAccess )
-    stable_sort( RandomAccess, RandomAccess, Compare )
+    is_sorted( Forward, Forward )
+    is_sorted( Forward, Forward, Compare )
+    is_sorted_until( Forward, Forward )
+    is_sorted_until( Forward, Forward, Compare )
+    nth_element( RandomAccess, RandomAccess, RandomAccess )
+    nth_element( RandomAccess, RandomAccess, RandomAccess, Compare )
+    lower_bound( Forward, Forward, const T& )
+    lower_bound( Forward, Forward, const T&, Compare )
     upper_bound( Forward, Forward, const T& )
     upper_bound( Forward, Forward, const T& , Compare )
+    equal_range( Forward, Forward, const T& )
+    equal_range( Forward, Forward, const T&, Compare )
+    merge( Input1, Input1, Input2, Input2, Output result )
+    merge( Input1, Input1, Input2, Input2, Output result, Compare )
+    inplace_merge( Bidirectional, Bidirectional, Bidirectional )
+    inplace_merge( Bidirectional, Bidirectional, Bidirectional, Compare )
+    includes( Input1, Input1, Input2, Input )
+    includes( Input1, Input1, Input2, Input2, Compare )
+    set_union( Input1, Input1, Input2, Input2, Output )
+    set_union( Input1, Input1, Input2, Input2, Output, Compare )
+    set_intersection( Input1, Input1, Input2, Input2, Output )
+    set_intersection( Input1, Input1, Input2, Input2, Output, Compare )
+    set_difference( Input1, Input1, Input2, Input2, Output )
+    set_difference( Input1, Input1, Input2, Input2, Output, Compare )
+    set_symmetric_difference( Input1, Input1, Input2, Input2, Output )
+    set_symmetric_difference( Input1, Input1, Input2, Input2, Output, Compare )
+    is_heap( RandomAccess, RandomAccess )
+    is_heap( RandomAccess, RandomAccess, Compare )
+    is_heap_until( RandomAccess, RandomAccess )
+    is_heap_until( RandomAccess, RandomAccess, Compare )
+    min( initializer_list )
+    min( initializer_list, Compare )
+    max( initializer_list )
+    max( initializer_list, Compare )
+    minmax( const T& )
+    minmax( const T&, Compare )
+    minmax( initializer_list )
+    minmax( initializer_list, Compare )
+    minmax_element( Forward, Forward )
+    minmax_element( Forward, Forward, Compare )
 
 The OWCPPLIB implementation of `unique` does not follow the precise letter of the 1998 standard.
 This is common since the standard is defective in this regard. See
