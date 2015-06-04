@@ -12,7 +12,15 @@ Quick Start
 If you haven't done so already you should read the file `README.md`. That document gives an
 overview of the project and a quick description of the layout of the Open Watcom source tree.
 
-You will first need to install a few tools. In particular you will need a build compiler.
+You will first need to install a few tools to build OW (without Documentation).
+- build compiler (toolchain)
+- DOS emulator (to run wgml utility)
+
+If you want build full Documentation then other additional tools must be installed.
+- Microsoft Help Compiler
+- Microsoft Html Help Compiler
+- Ghost script
+
 Nominally we use Open Watcom as our build compiler, but other compilers are possible and even
 necessary when targeting 64 bit code (Open Watcom currently can't generate 64 bit executables).
 
