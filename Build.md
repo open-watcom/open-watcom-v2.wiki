@@ -23,10 +23,10 @@ Below is list of supported compilers.
     ----------------------------------------------------------------------
     DOS                     OW                         -
     OS/2                    OW                         -
-    Windows 32-bit          OW, VC++, Intel            -
-    Windows 64-bit          OW*, VC++, Intel           VC++
-    Linux x86 32-bit        OW, gcc, clang             -
-    Linux x64 64-bit        OW*, gcc, clang            gcc
+    Windows 32-bit          OW                         -
+    Windows 64-bit          OW*                        VC++, Intel
+    Linux x86 32-bit        OW                         -
+    Linux x64 64-bit        OW*                        gcc, clang
 
     * Using 32 bit OW on the 64 bit operating system.
 
