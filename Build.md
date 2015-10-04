@@ -39,7 +39,7 @@ Below is list of supported compilers.
     * Using 32 bit OW on the 64 bit operating system.
 
 Building the documentation requires additional tools some of which may not be readily available
-for all platforms. See <https://github.com/open-watcom/open-watcom-v2/blob/master/docs/howto.txt> for more information.
+for all platforms. See [docs/howto.txt](https://github.com/open-watcom/open-watcom-v2/blob/master/docs/howto.txt) for more information.
 
 Start by modifying `setvars.bat` (DOS/Windows), `setvars.cmd` (OS/2), or `setvars.sh` (Linux) to
 reflect your system. Copy appropriate `setvars` script outside OW directory tree and rename it
