@@ -199,14 +199,14 @@ Bellow is list of these environment variables with short description.
 
     OWDEBUGBUILD
       - build system compile/link for debugging, it mean that compiled code is not optimized, 
-        but contains all debugging info for debugger. It is useful for particular project with 
-        command "builder build OWDEBUGBUILD=1"
+        but contains all debugging info for debugger. It is useful for particular project
+        with command "builder build OWDEBUGBUILD=1"
     OWDEFAULT_WINDOWING
-      - Default windowing support is included only in C run-time libraries for 16-bit Windows 
-        because 16-bit Windows doesn't have character console. 
+      - Default windowing support is included only in C run-time libraries for 16-bit
+        Windows because 16-bit Windows doesn't have character console. 
         Use this variable if you need C run-time library with default windowing support for
-        32-bit OS/2 and NT. It has sense only for old application using this feature on 32-bit 
-        OS/2 and NT OS. This stuff is completely untested.
+        32-bit OS/2 and NT. It has sense only for old application using this feature on 
+        32-bit OS/2 and NT OS. This stuff is completely untested.
     OWDOCBUILD
       - during OW build OW documentation is created
     OWDOSBOX
