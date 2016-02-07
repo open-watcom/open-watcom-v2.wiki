@@ -210,10 +210,11 @@ Bellow is list of these environment variables with short description.
     OWDOCBUILD
       - during OW build OW documentation is created
     OWDOSBOX
-      - set path to installed DosBox emulator for run wgml command, use it on OS-es which don't
-        have DOS emulator
+      - set path to installed DosBox emulator for run wgml command, use it on OS-es which 
+        don't have DOS emulator
     OWRELROOT
-      - set path where you want to copy OW build, by default it is "rel" subdirectory in OW root
+      - set path where you want to copy OW build, by default it is "rel" subdirectory in
+        OW root
     OWTOOLROOT
       - set path to root for 3rd party licensed development SDK etc.
     OWTOOLS
