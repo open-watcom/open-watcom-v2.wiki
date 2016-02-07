@@ -188,6 +188,56 @@ and run `wmake` there (note that the process won't successfully finish unless se
 libraries are already built). Builder is useful for making full builds while running `wmake` in
 the right spot is handy during development.
 
+Build process control
+---------------------
+
+To control OW build process by user specific requirements, set of environment variables is used.
+These variables should be set only if this feature is requrired. Value should be setup by default 
+to 1 or to specific value (by example path etc.).
+
+Bellow is list of these environment variables with short description.
+
+    OWDEBUGBUILD
+      - build system compile/link for debugging, it mean that compiled code is not optimized, 
+        but contains all debugging info for debugger. It is useful for particular project with 
+        command "builder build OWDEBUGBUILD=1"
+    OWDEFAULT_WINDOWING
+      - Default windowing support is included only in C run-time libraries for 16-bit Windows 
+        because 16-bit Windows doesn't have character console. 
+        Use this variable if you need C run-time library with default windowing support for
+        32-bit OS/2 and NT. It has sense only for old application using this feature on 32-bit 
+        OS/2 and NT OS. This stuff is completely untested.
+    OWDOSBOX
+      - set path to installed DosBox emulator for run wgml command, use it on OS-es which don't
+        have DOS emulator
+    OWRELROOT
+      - set path where you want to copy OW build, by default it is "rel" subdirectory in OW root
+    OWTOOLROOT
+      - set path to root for 3rd party licensed development SDK etc.
+    OWTOOLS
+      - set toolchain used for OW build ( WATCOM, GCC, CLANG, INTEL, VISUALC )
+    OWVERBOSE
+      - build system generate detail listing of all command with full command line
+
+Bellow is list of internal environment variables used for OW build configuration by scripts.
+
+    OWBINDIR
+      - path where OW build tools are placed (build by bootstrap phase)
+    OWBLDVER
+      - build OW version as number
+    OWBLDVERSTR
+      - build OW version as text
+    OWDLLOBJDIR
+      - project subdirectory where created DLL specific objects are placed
+    OWDOCSDIR
+      - path to documentation tree
+    OWOBJDIR
+      - project subdirectory where objects created by bootstrap phase are placed
+    OWROOT
+      - path to root of OW tree
+    OWSRCDIR
+      - path to OW source tree
+
 Even More Details
 -----------------
 
