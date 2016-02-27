@@ -209,6 +209,8 @@ Bellow is list of these environment variables with short description.
         on 32-bit OS/2 and NT OS. This stuff is completely untested.
     OWDOCBUILD
       - during OW build OW documentation is created
+    OWDOCQUIET
+      - docs build is quiet, no details are output even if build verbose output is on
     OWDOSBOX
       - set path to installed DosBox emulator for run wgml command, use it on OS-es which 
         don't have DOS emulator
