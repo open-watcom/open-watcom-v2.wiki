@@ -12,3 +12,17 @@ database. For example:
 
     export TERMINFO=/lib/terminfo
 
+
+### DOS4GW Versions Compatibility
+
+Previous versions of OW up to OW1.9 was based on DOS4GW 1.97.
+Latest versions of DOS4GW 2.0x are not compatible with older versions configuration.
+To ensure OW 2.0 works with both versions, OW 2.0 doesn't use any setup for DOS4GW.
+Therefore DOS4GW banner is displayed by default.
+If you want to suppress DOS4GW banner then you must configure following environment variable.
+
+DOS4GW 1.97
+`set DOS4G=QUIET`
+
+DOS4GW 2.0x
+`set DOS4G=STARTUPBANNER:1`
