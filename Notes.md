@@ -15,7 +15,7 @@ database. For example:
 
 ### DOS4GW Versions Compatibility
 
-Previous versions of OW up to OW1.9 was based on DOS4GW 1.97.
+Previous versions of OW up to OW1.9 was using DOS4GW 1.97.
 Latest versions of DOS4GW 2.0x are not compatible with older versions configuration.
 To ensure OW 2.0 works with both versions, OW 2.0 doesn't use any setup for DOS4GW.
 Therefore DOS4GW banner is displayed by default.
