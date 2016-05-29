@@ -210,7 +210,7 @@ Bellow is list of these environment variables with short description.
     OWDOCBUILD
       - during OW build OW documentation is created
     OWDOCQUIET
-      - docs build is quiet, no details are output even if build verbose output is on
+      - documentation build is quiet, no details are output even if build verbose output is on
     OWDOSBOX
       - set path to installed DosBox emulator for run wgml command, use it on OS-es which 
         don't have DOS emulator
