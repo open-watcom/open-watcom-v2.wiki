@@ -205,23 +205,23 @@ OWDEFAULT_WINDOWING
   - Default windowing support is included only in C run-time libraries for 16-bit
     Windows because 16-bit Windows doesn't have character console. 
     Use this variable if you need C run-time library with default windowing support
-    for 32-bit OS/2 and NT. It has sense only for old application using this feature
-    on 32-bit OS/2 and NT OS. This stuff is completely untested.
+    for 32-bit OS/2 and NT. It has sense only for old application using this
+    feature on 32-bit OS/2 and NT OS. This stuff is completely untested.
 
 OWDOCBUILD
   - during OW build OW documentation is created
 
 OWDOCQUIET
-  - documentation build is quiet, no details are output even if build verbose output
-    is on
+  - documentation build is quiet, no details are output even if build verbose
+    output is on
 
 OWDOSBOX
   - set path to installed DosBox emulator for run wgml command, use it on OS-es
     which don't have DOS emulator
 
 OWRELROOT
-  - set path where you want to copy OW build, by default it is "rel" subdirectory in
-    OW root
+  - set path where you want to copy OW build, by default it is "rel" subdirectory
+    in OW root
 
 OWTOOLROOT
   - set path to root for 3rd party licensed development SDK etc.
