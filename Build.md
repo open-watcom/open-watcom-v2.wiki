@@ -25,19 +25,19 @@ Nominally we use Open Watcom as our build compiler, but other compilers are poss
 necessary when targeting 64 bit code (Open Watcom currently can't generate 64 bit executables).
 
 Below is list of supported compilers.
+```
+                        building OW for...         building OW for...
+build OS                16/32-bit hosts            64-bit hosts
+----------------------------------------------------------------------
+DOS                     OW                         -
+OS/2                    OW                         -
+Windows 32-bit          OW                         -
+Windows 64-bit          OW*                        VC++, Intel
+Linux x86 32-bit        OW                         -
+Linux x64 64-bit        OW*                        gcc, clang
 
-                            building OW for...         building OW for...
-    build OS                16/32-bit hosts            64-bit hosts
-    ----------------------------------------------------------------------
-    DOS                     OW                         -
-    OS/2                    OW                         -
-    Windows 32-bit          OW                         -
-    Windows 64-bit          OW*                        VC++, Intel
-    Linux x86 32-bit        OW                         -
-    Linux x64 64-bit        OW*                        gcc, clang
-
-    * Using 32 bit OW on the 64 bit operating system.
-
+* Using 32 bit OW on the 64 bit operating system.
+```
 Building the documentation requires additional tools some of which may not be readily available
 for all platforms. See [`docs/howto.txt`](https://raw.githubusercontent.com/open-watcom/open-watcom-v2/master/docs/howto.txt) for more information.
 
@@ -124,43 +124,43 @@ The results of the build are logged to `build.log` in the current project direct
 the previous `build.log` file is copied to `build.lo1`.
 
 Common builder commands:
+```
+builder boot
+  - First build phase (bootstrap) only. Creates all tools necessary
+    for building the entire Open Watcom system (phase two).
 
-    builder boot
-      - First build phase (bootstrap) only. Creates all tools necessary
-        for building the entire Open Watcom system (phase two).
+builder bootclean
+  - Erases objects and tools, created during first build phase.
 
-    builder bootclean
-      - Erases objects and tools, created during first build phase.
+builder build
+  - Second build phase. Builds the entire system.
 
-    builder build
-      - Second build phase. Builds the entire system.
+builder cprel
+  - Copies the system into the release tree (`rel`).
 
-    builder cprel
-      - Copies the system into the release tree (`rel`).
+builder rel
+  - Second build phase. Builds the entire system and copies it into
+    the release tree (`rel`). This is equivalent to "builder build"
+    followed by "builder cprel."
 
-    builder rel
-      - Second build phase. Builds the entire system and copies it into
-        the release tree (`rel`). This is equivalent to "builder build"
-        followed by "builder cprel."
+builder clean
+  - Erase object files, executable files, etc. created during second
+    build phase so you can do second build phase from scratch.
 
-    builder clean
-      - Erase object files, executable files, etc. created during second
-        build phase so you can do second build phase from scratch.
+builder docs
+  - Build all documentation.
 
-    builder docs
-      - Build all documentation.
+builder docsclean
+  - Erases all objects, etc. created during documentation build so you
+    can start documentation build from scratch.
 
-    builder docsclean
-      - Erases all objects, etc. created during documentation build so you
-        can start documentation build from scratch.
+builder test
+  - Run all automated tests on release tree (`rel`).
 
-    builder test
-      - Run all automated tests on release tree (`rel`).
-
-    builder buildtest
-      - Run automated tests on build tree (`bld`). This can be used for 
-        individual project testing during development.
-
+builder buildtest
+  - Run automated tests on build tree (`bld`). This can be used for 
+    individual project testing during development.
+```
 Many of the projects use the `pmake` features of builder (see `builder.doc`) to determine what
 to build. The `pmake` source is in `bld\pmake`.
 
@@ -195,54 +195,69 @@ These variables should be set only if this feature is requrired. Value should be
 to 1 or to specific value (by example path etc.).
 
 Bellow is list of these environment variables with short description.
+```
+OWDEBUGBUILD
+  - build system compile/link for debugging, it mean that compiled code is not 
+    optimized, but contains all debugging info for debugger. It is useful for 
+    particular project with command "builder build OWDEBUGBUILD=1"
 
-    OWDEBUGBUILD
-      - build system compile/link for debugging, it mean that compiled code is not 
-        optimized, but contains all debugging info for debugger. It is useful for 
-        particular project with command "builder build OWDEBUGBUILD=1"
-    OWDEFAULT_WINDOWING
-      - Default windowing support is included only in C run-time libraries for 16-bit
-        Windows because 16-bit Windows doesn't have character console. 
-        Use this variable if you need C run-time library with default windowing support
-        for 32-bit OS/2 and NT. It has sense only for old application using this feature
-        on 32-bit OS/2 and NT OS. This stuff is completely untested.
-    OWDOCBUILD
-      - during OW build OW documentation is created
-    OWDOCQUIET
-      - documentation build is quiet, no details are output even if build verbose output
-        is on
-    OWDOSBOX
-      - set path to installed DosBox emulator for run wgml command, use it on OS-es
-        which don't have DOS emulator
-    OWRELROOT
-      - set path where you want to copy OW build, by default it is "rel" subdirectory in
-        OW root
-    OWTOOLROOT
-      - set path to root for 3rd party licensed development SDK etc.
-    OWTOOLS
-      - set toolchain used for OW build ( WATCOM, GCC, CLANG, INTEL, VISUALC )
-    OWVERBOSE
-      - build system generate detail listing of all command with full command line
+OWDEFAULT_WINDOWING
+  - Default windowing support is included only in C run-time libraries for 16-bit
+    Windows because 16-bit Windows doesn't have character console. 
+    Use this variable if you need C run-time library with default windowing support
+    for 32-bit OS/2 and NT. It has sense only for old application using this feature
+    on 32-bit OS/2 and NT OS. This stuff is completely untested.
 
+OWDOCBUILD
+  - during OW build OW documentation is created
+
+OWDOCQUIET
+  - documentation build is quiet, no details are output even if build verbose output
+    is on
+
+OWDOSBOX
+  - set path to installed DosBox emulator for run wgml command, use it on OS-es
+    which don't have DOS emulator
+
+OWRELROOT
+  - set path where you want to copy OW build, by default it is "rel" subdirectory in
+    OW root
+
+OWTOOLROOT
+  - set path to root for 3rd party licensed development SDK etc.
+
+OWTOOLS
+  - set toolchain used for OW build ( WATCOM, GCC, CLANG, INTEL, VISUALC )
+
+OWVERBOSE
+  - build system generate detail listing of all command with full command line
+```
 Bellow is list of internal environment variables used for OW build configuration by scripts.
+```
+OWBINDIR
+  - path where OW build tools are placed (build by bootstrap phase)
 
-    OWBINDIR
-      - path where OW build tools are placed (build by bootstrap phase)
-    OWBLDVER
-      - build OW version as number
-    OWBLDVERSTR
-      - build OW version as text
-    OWDLLOBJDIR
-      - project subdirectory where created DLL specific objects are placed
-    OWDOCSDIR
-      - path to documentation tree
-    OWOBJDIR
-      - project subdirectory where objects created by bootstrap phase are placed
-    OWROOT
-      - path to root of OW tree
-    OWSRCDIR
-      - path to OW source tree
+OWBLDVER
+  - build OW version as number
 
+OWBLDVERSTR
+  - build OW version as text
+
+OWDLLOBJDIR
+  - project subdirectory where created DLL specific objects are placed
+
+OWDOCSDIR
+  - path to documentation tree
+
+OWOBJDIR
+  - project subdirectory where objects created by bootstrap phase are placed
+
+OWROOT
+  - path to root of OW tree
+
+OWSRCDIR
+  - path to OW source tree
+```
 Even More Details
 -----------------
 
