@@ -112,8 +112,7 @@ More Details
 At the top level there is a tool that oversees traversing the build tree (`bld`), deciding which
 projects to build for what platforms, logging the results to a file, and copying the finished
 software into the release tree (`rel`), making fully automated builds a possibility. This tool
-is called `builder`. See [`Builder DOC (bld/builder/builder.doc)`](https://raw.githubusercontent.com/open-watcom/open-watcom-v2/master/bld/builder/builder.doc) for detailed info on the tool and the source
-if the documentation doesn't satisfy you.
+is called `builder`. See [`Builder DOC (bld/builder/builder.doc)`](https://raw.githubusercontent.com/open-watcom/open-watcom-v2/master/bld/builder/builder.doc) for detailed info on the tool and the source if the documentation doesn't satisfy you.
 
 Each project has a `builder.ctl` builder script file. If you go to a project directory and run
 `builder`, it will make only that project; if you go to `bld` and run `builder`, it will build
@@ -213,8 +212,8 @@ Bellow is list of these environment variables with short description.
       - documentation build is quiet, no details are output even if build verbose output
         is on
     OWDOSBOX
-      - set path to installed DosBox emulator for run wgml command, use it on OS-es which 
-        don't have DOS emulator
+      - set path to installed DosBox emulator for run wgml command, use it on OS-es
+        which don't have DOS emulator
     OWRELROOT
       - set path where you want to copy OW build, by default it is "rel" subdirectory in
         OW root
