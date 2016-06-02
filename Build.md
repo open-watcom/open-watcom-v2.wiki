@@ -231,6 +231,9 @@ OWTOOLS
 
 OWVERBOSE
   - build system generate detail listing of all command with full command line
+
+OWNOBUILD
+  - contains list of projects which are skipped during regular OW build
 ```
 Bellow is list of internal environment variables used for OW build configuration by scripts.
 ```
