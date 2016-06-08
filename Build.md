@@ -232,6 +232,10 @@ OWTOOLS
 OWVERBOSE
   - build system generate detail listing of all command with full command line
 
+OWGUINOBUILD
+  - skip build of tools GUI version during regular OW build
+    only character mode tools are build
+
 OWNOBUILD
   - contains list of projects which are skipped during regular OW build
 ```
