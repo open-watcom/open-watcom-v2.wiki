@@ -60,7 +60,7 @@ The build process consists of two phases. The first phase creates a minimal set 
 tools which are sufficient to build the entire system. The second phase builds all of Open
 Watcom using the minimal set of tools built during the first phase.
 
-The build and clean-up processes are handled by two scripts.
+The build and clean-up processes are handled by following scripts.
 
 1. `build.bat` (DOS/Windows), `build.cmd` (OS/2), or `build.sh` (Linux). This script builds all
     the software by executing both build phases. Normally it is sufficient to run this script to
@@ -69,11 +69,15 @@ The build and clean-up processes are handled by two scripts.
     on a fairly fast machine. There is a *lot* to build!
 
     You may want to run `builder cprel` from inside the `bld` directory after successfully
-    building everything to copy the complete system to the release tree (`rel`).
+    building everything to copy the complete system to the release tree `rel`.
 
 2. `clean.bat` (DOS/Windows), `clean.cmd` (OS/2), or `clean.sh` (Linux). This script erases all
     the object files, executable files, etc. created by any part of build process so you can
     build everything from scratch.
+
+3. `buildrel.bat` (DOS/Windows), `buildrel.cmd` (OS/2), or `buildrel.sh` (Linux). This script
+    works as `build` script except after build it copy OW build to `rel` tree. 
+    The same result you can get by `build rel` command.
 
 It is also possible to restore your code base to a pristine state using
 
