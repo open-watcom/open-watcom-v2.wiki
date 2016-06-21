@@ -268,6 +268,11 @@ OWROOT
 
 OWSRCDIR
   - path to OW source tree
+
+WATCOMVER
+  - Version of Open Watcom C compiler used for bootstrap build.
+    It is initialized by OW build environment setup scripts.
+    If no OW compiler is used then this variable is set to zero
 ```
 Even More Details
 -----------------
