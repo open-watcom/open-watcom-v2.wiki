@@ -47,6 +47,7 @@ to something useful (you can have multiple configurations). See the comments in 
 additional information. Of particular interest is the `OWROOT` variable that specifies the
 location of the source tree and the `OWTOOLS` variable that specifies which build compiler you
 intend to use.
+On Linux, remember to `source setvars.sh'. 
 
 In addition you need to configure your compiler's environment in `setvars`. This can typically
 be accomplished by calling an appropriate batch file or shell script. For example, Open Watcom
@@ -284,3 +285,14 @@ version go to `docs\ps` and run
 
 If you have everything set up correctly, you should end up with `devguide.ps` which you can
 print or view.
+
+
+Troubleshooting
+-----------------
+
+On Ubuntu, `dosemu` may not work properly and generate `*** stack smashing detected ***` errors.
+If that's the case, you can use `dosbox` by uncommenting the `#export OWDOSBOX=dosbox` line in `setvars.sh`.
+If dosbox produces an `DRC64:Unhandled memory reference` error, try to change in file  `~/.dosbox/dosbox-0.74.conf`
+`core=auto`
+to
+`core=normal`
