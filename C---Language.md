@@ -26,7 +26,7 @@ limited to):
 
 The current C++ compiler is lacking in several important (and also not so important) template
 features. The following list shows some of these missing features sorted in approximate
-decending order of priority.
+descending order of priority.
 
 + Explicit template arguments for template functions.
 + Out-of-line member templates
