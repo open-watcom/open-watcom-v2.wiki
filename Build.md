@@ -21,8 +21,11 @@ If you want build full Documentation then other additional tools must be install
 - Microsoft Html Help Compiler
 - Ghost script
 
+Because Microsoft Help Compiler is now not available from Microsoft site, copy of installation 
+package is included into OW git repository in build/external sub directory.
+
 Nominally we use Open Watcom as our build compiler, but other compilers are possible and even
-necessary when targeting 64 bit code (Open Watcom currently can't generate 64 bit executables).
+necessary when targeting 64 bit code (Open Watcom currently can't generate 64 bit executable).
 
 Below is list of supported compilers.
 ```
