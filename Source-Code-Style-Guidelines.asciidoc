@@ -1,4 +1,3 @@
-= Open Watcom C/{cpp} Source Code Style Guidelines
 :toc:
 
 == Introduction
