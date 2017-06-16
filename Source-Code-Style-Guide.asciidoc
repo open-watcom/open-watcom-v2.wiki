@@ -1,6 +1,7 @@
-==Open Watcom C/C++ Source Code Style Guidelines==
+= Open Watcom C/C++ Source Code Style Guidelines
+:toc:
 
-===Introduction===
+== Introduction
 
 Open Watcom products are usually written mostly in C, but there is also
 a substantial body of C++ code and a small amount of assembler for 
@@ -36,7 +37,7 @@ a single source file, and never mix formatting changes with functional
 changes. Always submit formatting changes separately, as it makes source
 code maintenance much easier.
 
-===Indentation and Tab Width===
+== Indentation and Tab Width
 
 All source code should be formatted to use 4-space tabs, and all
 indentation should be in multiples of four spaces (one indentation level).
@@ -49,7 +50,7 @@ utility. Note that this also includes assembly code. Only files that
 absolutely require hard tabs (notably GNU makefiles) are exempt from
 this rule.
 
-===Source Code Width===
+== Source Code Width
 
 All source code should try to use a maximum of 80 characters per line.
 Some editors can only display 80 characters on a line, and using more
@@ -59,7 +60,7 @@ wider source lines---but not too much wider. Lines longer than 100
 characters are supect and more than 130 columns is absolutely out of 
 the question.
 
-===C/C++ Source Code Formatting===
+== C/C++ Source Code Formatting
 
 This section describes the conventions used for formatting C and C++
 source code modules, and the conventions that you should follow if you
@@ -72,14 +73,14 @@ are only acceptable if there are externally imposed requirements for
 them; it is never allowed to have two files in the same directory whose
 names only differ in case.
 
-===Source File Layout===
+== Source File Layout
 
 The overall layout for source code is important to help developers
 quickly find their way around unfamiliar source code for the first time.
 All C and C++ source code modules should be formatted in the following
 manner:
 
-<pre>
+----
 /****************************************************************************
 *
 *                            Open Watcom Project
@@ -122,9 +123,9 @@ manner:
  * *MUST* have a prototype, so if necessary add local prototypes to the top
  * of the file before the regular functions begin.
  */
-</pre>
+----
 
-====Function Body====
+=== Function Body
 
 The body of a C or C++ function should be written with the open brace
 that starts the body of the function in the leftmost column, and the
@@ -140,18 +141,18 @@ public functions should be preceded with a source code comment. An
 example of a properly formatted function with documentation header is as
 follows:
 
-<pre>
+----
 // Concise description of the function.
 // May use C or C++ style comments.
 bool my_function( int arg1, int arg2 )
 {
     // function body
 }
-</pre>
+----
 
 There is no single standard for commenting functions used throughout the Open Watcom source tree.  However, two common commenting styles are shown below:
 
-<pre>
+----
 /*
  * my_function - description of the my_function function, which may span
  *               multiple lines if necessary
@@ -161,15 +162,15 @@ bool my_function( int arg1, int arg2 )
     // function body
 
 } /* my_function */
-</pre>
+----
 
-<pre>
+----
 bool my_function( int arg1, int arg2 )
 /************************************/
 {
     // function body
 }
-</pre>
+----
 
 Generally, it is a good idea to use the same commenting style throughout
 any particular module.
@@ -178,28 +179,28 @@ If a function has too many arguments to comfortably fit on a single line,
 the line needs to be broken up appropriately. Recommended formatting is
 as follows:
 
-<pre>
+----
 void my_long_function( first_complex_type *arg1, second_complex_type *arg2,
                        int arg3, third_complex_type *arg4 )
 {
     // function body goes here
 }
-</pre>
+----
 
 Note that a C language function which takes no parameters should be
-declared as <code>type foo( void )</code> rather than <code>type foo()</code>. 
-The former says <code>foo</code> has no parameters; the latter that parameters
+declared as `type foo( void )` rather than `type foo()`. 
+The former says `foo` has no parameters; the latter that parameters
 are unspecified. 
-When declaring a C++ function that takes no arguments or calling a function in C/C++ with no arguments there should be no space between the parenthesis <code>()</code>.
+When declaring a C++ function that takes no arguments or calling a function in C/C++ with no arguments there should be no space between the parenthesis `()`.
 
 Several projects in the source tree use capitalisation rather than underscores to separate the words.  Continuity within a project is important.  In this case the first word is not capitalised for a function local to that module and is capitalised for an exteral function.
 
-<pre>
+----
 void MyFunction( void );  // external to module
 void myFunction( void );  // local to module
-</pre>
+----
 
-====Flow Control Statements====
+=== Flow Control Statements
 
 All the flow control statements should have the open brace placed on the
 same line as the start of the flow control statements, and all
@@ -212,70 +213,70 @@ the flow control statements should be formatted with a single space after
 the opening parenthesis and another before the closeing parenthesis, as well
 as a space before the opening brace. For example:
 
-<pre>
+----
 if( condition ) {
 }
-</pre>
+----
 
 rather than the less legible
 
-<pre>
+----
 if(condition){
 }
-</pre>
+----
 
 Where the dependent statement does not require braces, it may be, in order
 of preference, either:
 
 *be given braces it does not strictly require
-<pre>
+----
 if( condition ) {
     consequence;
 }
-</pre>
+----
 
 *indented on the next line
-<pre>
+----
 if( condition )
     consequence;
-</pre>
+----
 
 *placed on the same line
-<pre>
+----
 if( condition ) consequence;
-</pre>
+----
 
 The last form is not recommended for practical reasons. If a conditional
 statement is formated like
 
-<pre>
+----
 if( condition ) do_something();
-</pre>
+----
 
 it is not immediately obvious when stepping over the line in a debugger
-whether <code>do_something()</code> was executed or not. Hence if this form 
+whether `do_something()` was executed or not. Hence if this form 
 is used, it should only ever be done with control constructs such as 
-<code>return</code>, <code>break</code> or <code>continue</code>. Even so, 
+`return`, `break` or `continue`. Even so, 
 it is impossible to put a breakpoint on the conditional statement in a line 
 oriented debugger, therefore this form should be avoided.
 
 The following shows the templates to use for formatting each of the flow
 control structures in C and C++.
 
-====If-else Statements====
+=== If-else Statements
 
-<pre>
+----
 if( x < foo ) {
     // do something;
 } else {
     // do something else;
 }
-</pre>
+----
 
 If you wish to use multiple if-else statements strung together, do so
 like this:
 
-<pre>
+----
 if( x < foo ) {
     // do something;
 } else if( x < bar ) {
@@ -283,12 +284,12 @@ if( x < foo ) {
 } else {
     // default case;
 }
-</pre>
+----
 
 When you have an if-else statement nested in another if-else statement,
 put braces around the nested if-else. For example:
 
-<pre>
+----
 if( foo ) {
     if( bar ) {
         win();
@@ -296,66 +297,66 @@ if( foo ) {
         lose();
     }
 }
-</pre>
+----
 
 rather than the less legible:
 
-<pre>
+----
 if( foo )
     if( bar )
         win();
     else
         lose();
-</pre>
+----
 
-====While Loops====
+=== While Loops
 
-<pre>
+----
 while( x > 1 ) {
     // do something;
 }
-</pre>
+----
 
-====Do-while Loops====
+=== Do-while Loops
 
-<pre>
+----
 do {
     // do something;
 } while( x > 1 );
-</pre>
+----
 
-====For Loops====
+=== For Loops
 
-<pre>
+----
 for( i = 0; i < 10; ++i ) {
     // do something;
 }
-</pre>
+----
 
 Note that with the for statement, there is no space before the
 semicolons, and there is always a single space after the semicolon. For
 example avoid formatting your statements like this:
 
-<pre>
+----
 for(i=0;i<10;i++){
 }
-</pre>
+----
 
 If you wish to include multiple assignments in the opening statement
 of the for statement, or multiple operations in the counter
 section of the for statement then use the comma operator. However ensure
 that a space always follows the comma:
 
-<pre>
+----
 for( i = 0, j = 0; i < 10; ++i, j += 10 ) {
 }
-</pre>
+----
 
 Do not try to cram too much into the controlling statement of the for loop. 
 For instance the following code (not a contrived example, unfortunately) is not 
 admissible under any circumstances and may be considered a capital offence in 
 some countries:
-<pre>
+----
 for(RamAddr=_uldiv(__nvram.CMapShadow.CMapTable[pIO->Selector].Offset+
     pIO->Offset,__nvram.WinSize),Copied=0U,pApp=(PBYTE)pIO->Data;
     Copy=(USHORT)min(__nvram.WinSize-RamAddr.rem,(ULONG)pIO->Size);
@@ -364,30 +365,30 @@ for(RamAddr=_uldiv(__nvram.CMapShadow.CMapTable[pIO->Selector].Offset+
     {
         /* loop body */
     }
-</pre>
+----
 The rule of thumb is that if the controlling statement of a for loop is 
 longer than a single line, it is too long.
 
-<pre>
+----
 for( ;; ) {
     // do something;
 }
-</pre>
+----
 
 should be used instead of the alternative
 
-<pre>
+----
 while( 1 ) {
     // do something in a not so nice way;
 }
-</pre>
+----
 
 The rationale is that some compilers may warn on the latter form because the
 condition is always true.
 
-====Switch Statements====
+=== Switch Statements
 
-<pre>
+----
 switch( x ) {
 case 1:
     // code for case 1
@@ -398,27 +399,27 @@ case 2:
 default:
     // default case
 }
-</pre>
+----
 
-<code>case</code> and <code>default</code> are viewed as part of 
-<code>switch</code> for indentation purposes.
+`case` and `default` are viewed as part of 
+`switch` for indentation purposes.
 
-If the code for the cases in the <code>switch</code> statement is 
+If the code for the cases in the `switch` statement is 
 exceptionally short, you can format the entire case on a single line, 
 such as the following:
 
-<pre>
+----
 switch( x ) {
 case 1: /* tiny code */;   break;
 case 2: /* more code */;   break;
 }
-</pre>
+----
 
-If you wish to create a nested code block for a <code>case</code> statement 
+If you wish to create a nested code block for a `case` statement 
 (for example to declare some local variables in C code), do so like the
 following:
 
-<pre>
+----
 switch( x ) {
 case 1:
     {
@@ -428,15 +429,15 @@ case 1:
     break;
     ...
 }
-</pre>
+----
 
 It is advisable to include a default action for a switch statement, but
 this may be left out.
 
-If falling through is used in <code>switch</code> statements, a comment to 
+If falling through is used in `switch` statements, a comment to 
 that effect must be added, such as this:
 
-<pre>
+----
 switch( x ) {
 case 1:
     // code for case 1
@@ -447,15 +448,15 @@ case 2;
 default:
     // default case
 }
-</pre>
+----
 
-====Goto Statements====
+=== Goto Statements
 
-Occasionally, it is reasonable to use <code>goto</code> 
+Occasionally, it is reasonable to use `goto` 
 statements. The corresponding labels should be indented to the same level 
 as the braces enclosing both goto and label.
 
-<pre>
+----
 switch( argv[0][1] ) {
 ...
 case 'D':
@@ -467,13 +468,13 @@ default:
 errInvalid:
 ...
 }
-</pre>
+----
 
 Usage of gotos should be kept to minimum and is generally not recommended,
 although the objections are purely practical (difficult to understand and
 maintain, dangerous) and not religious.
 
-====Expressions====
+=== Expressions
 
 When formatting expressions, try to use spaces and parentheses to
 enhance the readability of the expression---splitting it over multiple
@@ -491,24 +492,24 @@ If parentheses contain an expression, there should be no space
 after the opening and before the closing parenthesis. Combined with the
 preceding guidelines, code should be formatted this way:
 
-<pre>
+----
 if( (a || my_func( b )) && ((c = my_other_func( 1 + x )) == 42) ) {
     // do something
 }
-</pre>
+----
 
 That is, for parentheses that are parts of control statements and function
 calls, spaces should be after the opening and before the closing parenthesis,
 but spaces need not be used with parentheses that simply group expressions
 together.
 
-The parentheses following the <code>TEXT</code> and <code>_T</code> prefixes commonly used to specify strings in Win32 code should be considered to be instances of this rule and should not have spaces around the string, even though these prefixes are implemented as macros.  For example, write
+The parentheses following the `TEXT` and `_T` prefixes commonly used to specify strings in Win32 code should be considered to be instances of this rule and should not have spaces around the string, even though these prefixes are implemented as macros.  For example, write
 
-<pre>
+----
 const TCHAR szString[] = _T("Some Text");
-</pre>
+----
 
-====Return Statements====
+=== Return Statements
 
 In functions that return a value, the return expression should be placed
 in parentheses. For example:
@@ -519,65 +520,65 @@ or
 
     return( TRUE );
 
-In other words, format return statements as if <code>return</code> was a
+In other words, format return statements as if `return` was a
 function.
 
-====Operator sizeof====
+=== Operator sizeof
 
-The same applies to the <code>sizeof</code> operator, that is, parentheses 
-should always be used as if <code>sizeof</code> was a function (which it
+The same applies to the `sizeof` operator, that is, parentheses 
+should always be used as if `sizeof` was a function (which it
 of course isn't). For example:
 
     i = sizeof( void * );
 
-====Variable Declarations====
+=== Variable Declarations
 
 Don't declare multiple variables in one declaration that spans lines.
 Instead, start a new declaration on each line. For example, instead of
 
-<pre>
+----
     int foo,
         bar;
-</pre>
+----
 
 write either this (recommended form):
 
-<pre>
+----
     int foo;
     int bar;
-</pre>
+----
 
 or, if you are lazy, this:
 
-<pre>
+----
     int foo, bar;
-</pre>
+----
 
-====Global Variables Within a Module====
+=== Global Variables Within a Module
 
 Any global variables and external global variables must be declared at
 the top of the source file. Global variables that are private to the
-source module should always be declared with <code>static</code> storage.
+source module should always be declared with `static` storage.
 External global variables should always be declared in a separate header 
 file, and the definition in a single source module. When formatting 
 global variables, aligning the names of the variables on tab stops is
 highly recommended. For example:
 
-<pre>
+----
 // 45678 1 234567  column counter for illustration.
 int         my_var1;
 long        my_var2;
 my_struct   my_structure = {
     ...
 };
-</pre>
+----
 
-====Local Variables====
+=== Local Variables
 
 Declarations of local variables should be formatted similarly to those
 of global variables, as detailed above. For example:
 
-<pre>
+----
 void foo( void )
 // 45678 1 234567  column counter for illustration.
 {
@@ -587,29 +588,29 @@ void foo( void )
 
     // code follows here
 }
-</pre>
+----
 
 Note that the declaration block is separated from the first statement in
-the function by a blank line. The <code>register</code> storage class
+the function by a blank line. The `register` storage class
 specifier should not be used because nearly all compilers will ignore it,
-and the <code>auto</code> storage class should not be used either as it
+and the `auto` storage class should not be used either as it
 is superfluous in the presence of a type specifier (which is required by 
 ISO C99, although it was not in earlier language revisions).
 
-====Arrays====
+=== Arrays
 
 When an array is dimensioned or accessed, the subscript should be specified with no space to the right of the left square bracket or to the left of the right square bracket. For example:
 
-<pre>
+----
 int array[5];
 do_something( array[3] );
-</pre>
+----
 
-====Preprocessor Directives====
+=== Preprocessor Directives
 
-When a series of preprocessor directives (<code>#define</code>, <code>#include</code>, etc.) is conditionally processed, the directives between <code>#if</code> or <code>#ifdef</code> and the corresponding <code>#endif</code> should indented four or two spaces. For example:
+When a series of preprocessor directives (`#define`, `#include`, etc.) is conditionally processed, the directives between `#if` or `#ifdef` and the corresponding `#endif` should indented four or two spaces. For example:
 
-<pre>
+----
 #ifdef A_SYMBOL
     #ifdef ANOTHER_SYMBOL
         #define YET_ANOTHER_SYMBOL
@@ -622,13 +623,13 @@ When a series of preprocessor directives (<code>#define</code>, <code>#include</
         #undef A_SYMBOL
     #endif
 #endif
-</pre>
+----
 
-The above only applies for source text that consists solely or chiefly of preprocessor directives. When conditional compilation is used to prevent duplicate inclusion of an entire header file (idempotency lock), the code in that header file should not be automatically indented. Also, when <code>extern "C" {</code> and <code>}</code> are placed in <code>#ifdef __cplusplus</code> blocks, they need not be indented.
+The above only applies for source text that consists solely or chiefly of preprocessor directives. When conditional compilation is used to prevent duplicate inclusion of an entire header file (idempotency lock), the code in that header file should not be automatically indented. Also, when `extern "C" {` and `}` are placed in `#ifdef __cplusplus` blocks, they need not be indented.
 
 For conditional compilation of code, the rules are somewhat different. In most cases, preprocessing directives should start at the leftmost column and should not affect the indentation of actual code. For example:
 
-<pre>
+----
 void foo( int b )
 {
     if( b > 3 ) {
@@ -643,9 +644,9 @@ void foo( int b )
         do_something_else();
     }
 }
-</pre>
+----
 
-====Comments and Commenting Style====
+=== Comments and Commenting Style
 
 Commenting code is extremely important. Comments serve as an aid to the
 human readers of source code; they are a form of engineering etiquette.
@@ -662,7 +663,7 @@ to the section on Function Bodies for detailed information on the layout
 and formatting for function headers. The following shows examples for
 commented source code, and how the comments should be laid out:
 
-<pre>
+----
 void myFunc( void )
 {
     int x1 = 10;    /* Comment describing X1's purpose if necessary */
@@ -683,9 +684,9 @@ void myFunc( void )
     // C compilers may accept them; this could be an issue when porting
     // to new platforms.
     ...
-</pre>
+----
 
-===C Header File Formatting===
+== C Header File Formatting
 
 This section describes the conventions used for formatting C header
 files, and the conventions that you should follow if you modify or
@@ -693,13 +694,13 @@ extend any of the source code. All C header files should be contained in a text 
 header files usually use a .gh extension, but those files are naturally
 not intended to be edited directly.
 
-====Header File Layout====
+=== Header File Layout
 
 The overall layout for header files is important to help developers
 quickly find their way around unfamiliar source code for the first time.
 All C header files should be formatted in the following manner:
 
-<pre>
+----
 /****************************************************************************
 *
 *                            Open Watcom Project
@@ -772,33 +773,33 @@ extern "C" {            /* Use "C" linkage when in C++ mode */
 #endif
 
 #endif  /* HEADER_H_INCLUDED */
-</pre>
+----
 
-====Enumerations====
+=== Enumerations
 
 Enumerations should be defined for all numerical constants used in
-header files, rather than using a macro <code>#define</code> or a set of 
+header files, rather than using a macro `#define` or a set of 
 constants. The reason for this is that it provides a logical grouping for 
 related constants, and perhaps more importantly, eases debugging (because 
 the debugger knows about enumerations but doesn't know about macros). The 
-format for defining an enumeration <code>typedef</code> is as follows:
+format for defining an enumeration `typedef` is as follows:
 
-<pre>
+----
 typedef enum {
     CHANGE_NORMAL   = 0x00,
     CHANGE_ALL      = 0x01,
     CHANGE_GEN      = 0x02,
     CHANGE_CHECK    = 0x04
 } change_type;
-</pre>
+----
 
-===Structures and Unions===
+== Structures and Unions
 
-It is preferred to declare structures and unions using a <code>typedef</code>, 
-so that the structure can be used without requiring the <code>struct</code> or 
-<code>union</code> keyword. For example:
+It is preferred to declare structures and unions using a `typedef`,
+so that the structure can be used without requiring the `struct` or 
+`union` keyword. For example:
 
-<pre>
+----
 typedef struct {
     ...
 } score_reg;
@@ -806,28 +807,28 @@ typedef struct {
 typedef union {
     ...
 } symbol;
-</pre>
+----
 
 rather than:
 
-<pre>
+----
 struct score_reg {
 };
 
 union symbol {
 };
-</pre>
+----
 
 For C++ code however, you should declare structures and unions without
-using the <code>typedef</code> keyword, since the language treats these 
+using the `typedef` keyword, since the language treats these 
 constructs differently.
 
-====Function Prototypes====
+=== Function Prototypes
 
 All public functions must be declared in only one header file, in the
 'function prototypes' section of the header file. For C callable
 functions (even if implemented in C++) the function prototypes must be
-bracketed with <code>extern "C"</code> as shown in the sample header
+bracketed with `extern "C"` as shown in the sample header
 file above. This is to ensure that all global functions will be callable
 from both C and C++ code. Each public function should be declared on a
 single line.
@@ -841,42 +842,42 @@ is one case where you must violate the 80 characters per line guideline
 and not break the function prototype across multiple lines. For instance
 a couple of prototypes might declared as follows:
 
-<pre>
+----
 extern bool          my_function( int arg1, int arg2 );
 extern my_structure *my_function2( int arg1, int arg2, int arg3 );
-</pre>
+----
 
-====Global Variables====
+=== Global Variables
 
 Any public global variables must be declared in a header file. When 
 formatting global variable declarations, format them so that the names 
 of the variables align on tab stops. For example:
 
-<pre>
+----
 // 45678 1 2345678 2 2345678
 extern int          my_var1;
 extern ulong        my_var2;
 extern score_reg    my_structure;
 extern long         *my_pointer;
-</pre>
+----
 
-===C++ Specific Formatting===
+== C++ Specific Formatting
 This is WIP. Various bits will need to be filled in as we come to a consesus.
 
-====Header File Layout====
+=== Header File Layout
 TBD - just same layout as [[Style Guide#Header File Layout|C header file layout]]?
 
-====Namespaces====
+=== Namespaces
 *Always comment the close of a namespace
 *Indentation TBD
 *Standard names used for OW extentions and OW internals TBD
 
-<pre>
+----
 namespace std{
 } // namespace std
-</pre>
+----
 
-====Classes====
+=== Classes
 TBD - should non-standard classes be written TheClass or the_class?
 
 TBD - ditto for member functions?
@@ -892,7 +893,7 @@ uses the nodes.
 The class should be ordered TBD.
 If it defined by a standard it should follow the ordering in the standard as closely as posible.
 
-<pre>
+----
 class MyClass : public Base {
 protected:
     int myVar;              // Describe what this is for
@@ -933,22 +934,22 @@ public:
     inline void reallLargeInlineFunction();
     // body is defined outside of class
 };
-</pre>
+----
 
-====Templates====
+=== Templates
 
 The parameter list for a template should be formatted, if possible, entirely on a single line. It is recommended that a space be placed immediately after the opening '<' and immediately before the closing '>'. This makes it less likely that the unexpected tokens will be produced (particularly '>>' or '<:'). It is also consistent with the way functions are formatted according to this guide. 
 
-<pre>
+----
 template< class T, class U >
 class MyClass {
     ...
 };
-</pre>
+----
 
 Usually template functions and member function definitions should be formated simularly to normal functions:
 
-<pre>
+----
 template< class Type, class Allocator >
 void list< Type, Allocator >::swap( list &other )
 {
@@ -960,11 +961,11 @@ Function for_each( InputIterator first, InputIterator last, Function f )
 {
     ...
 }
-</pre>
+----
 
 It is probably best to avoid unnecessarily long parameter names but if the list is long a split will be necessary. Return types can get very long and in this case should be put on a separate line. An example is shown below.
 
-<pre>
+----
 template< class T,
           class ALongTypeParameter,
           class S,
@@ -978,24 +979,24 @@ complicated_template< T, ALongTypeParameter, S, AnotherType >::function(
 {
     ...
 }
-</pre>
+----
 
 
-====Function Headers====
+=== Function Headers
 
 In my opinion there is a need for some sort of function header comment. This is mainly due to the amount of time needed to read some C++ template member functions.  
 
-<pre>
+----
 TBD put example of it here 
-</pre>
+----
 
-===Recommended Practice and Pitfalls===
+== Recommended Practice and Pitfalls
 
 This section details recommended programming practice as well as some
 common pitfalls and gotchas. Following these suggestions is quite likely
 to save programmers much time and frustration.
 
-====Don't Assume====
+=== Don't Assume
 
 Don't make too many assumptions about the language or environment. If,
 say, ISO C does not specify something, do not rely on any particular 
@@ -1004,7 +1005,7 @@ signedness, structure alignment, enumeration sizes, byte order, and
 many, many other items. Some of these are discussed in greater detail
 below.
 
-====Adherence to Standards====
+=== Adherence to Standards
 
 Programs should be written to comply with the most general standard
 that provides desired functionality. For instance, on the Win32
@@ -1025,7 +1026,7 @@ interfaces should be used where ISO C is insufficient (and to the extent
 that the POSIX functionality is supported by Open Watcom on all platforms). 
 Platform specific APIs should only be used as a last resort.
 
-====Compiler Warnings====
+=== Compiler Warnings
 
 Nearly all of the Open Watcom subprojects are set up to build with 
 maximum warnings and treat warnings as errors. That is a defence against
@@ -1035,7 +1036,7 @@ Nearly always there is a way to write code so that no warnings are
 reported. In the extremely rare cases where that might not be possible, 
 a discussion about the usefulness of such warning is warranted.
 
-====Compiler Extensions====
+=== Compiler Extensions
 
 In general, code should be written with minimal reliance on compiler extensions
 as long as it is intended to be portable. This means that for instance the
@@ -1045,11 +1046,11 @@ Win386 extender) no other compiler comes close in capabilities and Open
 Watcom specific extensions may be used freely -- simply because there is no danger
 of porting that code to any other compiler or platform.
 
-In cases where the use of an extension (such as <code>#pragma aux</code>) can 
+In cases where the use of an extension (such as `#pragma aux`) can 
 substantially improve otherwise portable code, it can be used, but an alternate 
 codepath needs to be provided for other compilers and/or platforms.
 
-====Type Selection====
+=== Type Selection
 
 There is an art to selecting basic types in C and C++. For writing portable
 code, there are two simple rules:
@@ -1059,26 +1060,26 @@ code, there are two simple rules:
 
 That is, if specific types are imposed by file formats, networking protocols,
 or hardware, always use types with explicitly specified width. The C99 types
-such as <code>uint32_t</code>, <code>int16_t</code>, etc. are recommended.
-Never ever assume that <code>int</code> or <code>long</code> has specific
+such as `uint32_t`, `int16_t`, etc. are recommended.
+Never ever assume that `int` or `long` has specific
 width.
 
 However, in other cases, select a suitable type sufficient to hold the range
-of expected values, usually <code>int</code> or <code>long</code>.
+of expected values, usually `int` or `long`.
 
 Also do not assume that pointers have specific width. Use the C99 
-<code>uintptr_t</code> or <code>intptr_t</code> types if you need to convert
+`uintptr_t` or `intptr_t` types if you need to convert
 between integers and pointers.
 
 In general, do use types designed for specific applications, such as 
-<code>size_t</code>, <code>off_t</code>, <code>pid_t</code>, etc.
+`size_t`, `off_t`, `pid_t`, etc.
 
-====Types and Conversions====
+=== Types and Conversions
 
 Programmers need to have a good understanding of the C type system. That is
 the only way to ensure that the type system will work for you, not against you.
 
-Keep in mind that a constant such as 123 will have type <code>int</code>, which
+Keep in mind that a constant such as 123 will have type `int`, which
 has different size on different platforms. Constructs such as
 
     long l = 1024 * 1024;
@@ -1094,21 +1095,21 @@ conversions don't do the job.
 Be extremely careful with functions that take variable number of arguments.
 Keep in mind that default promotions will be applied to the variadic arguments.
 
-====Use of 'const'====
+=== Use of 'const'
 
-Use the <code>const</code> modifier where applicable. Use it especially for 
+Use the `const` modifier where applicable. Use it especially for 
 functions that take pointer arguments but do not modify the storage that the
 argument points to. This is often the case with many text processing functions
-that take strings as arguments but do not modify them. The <code>const</code>
+that take strings as arguments but do not modify them. The `const`
 modifier may help the compiler take advantage of additional optimization 
 opportunities, and more importantly it helps programmers. If a programmer sees 
-that a function takes a pointer to <code>const char</code>, he or she will 
+that a function takes a pointer to `const char`, he or she will 
 know that the string won't be modified so it's not necessary to create a copy
 and it could be stored read-only memory.
 
-====Use of 'static'====
+=== Use of 'static'
 
-Use the <code>static</code> storage class liberally. It is important for both
+Use the `static` storage class liberally. It is important for both
 the compiler and the programmer. The compiler may take advantage of additional
 optimization opportunities; for instance, a static function that is always
 inlined need not be emitted in its non-inline form. Keeping functions and
@@ -1118,15 +1119,15 @@ modules. Static objects also greatly ease maintenance, because when modifying a
 static variable or function, the maintainer must only examine the module where
 the object is defined, without worrying about other modules.
 
-====Char Signedness====
+=== Char Signedness
 
-Do not assume that plain <code>char</code> is either signed or unsigned. Only
-use plain <code>char</code> objects to hold text. Do not peform arithmetic
+Do not assume that plain `char` is either signed or unsigned. Only
+use plain `char` objects to hold text. Do not peform arithmetic
 on such objects (except perhaps subtraction), and do not use them for indexing
 into arrays. If necessary, declare such objects with explicit sign, or use
 casts.
 
-====Structure Packing====
+=== Structure Packing
 
 Structure packing can be a source of interesting problems. To avoid most of
 them, keep in mind the following recommendations. 
@@ -1148,26 +1149,26 @@ structure packing are notoriously difficult to diagnose.
 There is unfortunately no standardized way to specify structure packing.
 However, the 
 
-<pre>
+----
 #pragma pack( push, x )
 ...
 #pragma pack( pop )
-</pre>
+----
 
 form is recommended, as it is supported by many compilers.
 
-====Enumeration Sizes====
+=== Enumeration Sizes
 
 Do not assume that enumeration variables have specific size. They might be
-<code>int</code> sized or they might not be. If you need to store enumeration
+`int` sized or they might not be. If you need to store enumeration
 values in a structure with externally imposed layout, use a type with explicitly
 specifed width for storage.
 
-====Endianness Issues====
+=== Endianness Issues
 
 Write code that does not depend on ordering of bytes within words when
 they are stored in memory. If the ordering is significant, provide two variants
-of the code. Use the <code>__BIG_ENDIAN__</code> macro to test for big endian
+of the code. Use the `+__BIG_ENDIAN__+` macro to test for big endian
 targets. Be especially careful with unions and bitfields, as their layout will be
 quietly altered when endianness changes. 
 
@@ -1175,15 +1176,15 @@ When a sequence of bytes is stored in memory (a text string, for instance), keep
 in mind that reading the storage as words or doublewords is going to have different 
 results on the 'other' platform.
 
-====Filesystem Naming Conventions====
+=== Filesystem Naming Conventions
 
 Don't get inventive with file names. Stick to alphanumeric characters, preferably
 all lowercase, with no spaces or other funny characters. When writing code that 
 needs to parse pathnames, keep in mind that the path separator may be a forward slash,
-a backslash, or (on Win32 or OS/2) either. Use the <code>__UNIX__</code> macro
+a backslash, or (on Win32 or OS/2) either. Use the `+__UNIX__+` macro
 to test if UNIX naming conventions should be followed.
 
-====File Creation and Opening====
+=== File Creation and Opening
 
 Make sure that files are opened with proper mode. While UNIX may not distinguish
 between text and binary files, many other platforms do. Explicitly open binary
