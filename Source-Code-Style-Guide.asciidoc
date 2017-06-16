@@ -1,10 +1,10 @@
-= Open Watcom C/C++ Source Code Style Guidelines
+= Open Watcom C/{cpp} Source Code Style Guidelines
 :toc:
 
 == Introduction
 
 Open Watcom products are usually written mostly in C, but there is also
-a substantial body of C++ code and a small amount of assembler for 
+a substantial body of {cpp} code and a small amount of assembler for 
 various platforms. This document describes the style conventions used by 
 Open Watcom contributors for all Open Watcom projects, and is intended to 
 be used as a guideline if you are going to be modifying the source code 
@@ -14,7 +14,7 @@ guidelines will be rejected.
 
 It is important to have all source code formatted in a similar manner as
 this helps to give the entire product a cohesive image, and makes
-finding one's way around the source code much easier. Because C and C++
+finding one's way around the source code much easier. Because C and {cpp}
 are entirely free-form, there are many different ways that the source
 code can be formatted. All programmers have their own preferred
 formatting style, just as all writers have their own personal writing
@@ -28,7 +28,7 @@ documented here, the best reference to the style guidelines is to look
 at some Open Watcom source code.
 
 NB: The Open Watcom code base is very large (over two million lines of
-C/C++ source code) and was written by many people over the period of
+C/{cpp} source code) and was written by many people over the period of
 over 20 years. As a result, not every source file conforms to these
 guidelines. You may wish to reformat existing non-conforming source
 files, but if you do so, please observe the following: it is highly
@@ -60,12 +60,12 @@ wider source lines---but not too much wider. Lines longer than 100
 characters are supect and more than 130 columns is absolutely out of 
 the question.
 
-== C/C++ Source Code Formatting
+== C/{cpp} Source Code Formatting
 
-This section describes the conventions used for formatting C and C++
+This section describes the conventions used for formatting C and {cpp}
 source code modules, and the conventions that you should follow if you
 modify or extend any of the source code. All C source code should be
-contained in text files with the .c extension, and all C++ source code
+contained in text files with the .c extension, and all {cpp} source code
 should be contained in text files with the .cpp extension. It is highly
 recommended that all source file names are lowercase and following the
 8.3 convention for maximum portability. Files that are not lowercase
@@ -77,7 +77,7 @@ names only differ in case.
 
 The overall layout for source code is important to help developers
 quickly find their way around unfamiliar source code for the first time.
-All C and C++ source code modules should be formatted in the following
+All C and {cpp} source code modules should be formatted in the following
 manner:
 
 ----
@@ -127,7 +127,7 @@ manner:
 
 === Function Body
 
-The body of a C or C++ function should be written with the open brace
+The body of a C or {cpp} function should be written with the open brace
 that starts the body of the function in the leftmost column, and the
 closing brace in the same column. All source code statements contained
 within the function body should start at the first indentation level (four
@@ -191,7 +191,7 @@ Note that a C language function which takes no parameters should be
 declared as `type foo( void )` rather than `type foo()`. 
 The former says `foo` has no parameters; the latter that parameters
 are unspecified. 
-When declaring a C++ function that takes no arguments or calling a function in C/C++ with no arguments there should be no space between the parenthesis `()`.
+When declaring a {cpp} function that takes no arguments or calling a function in C/{cpp} with no arguments there should be no space between the parenthesis `()`.
 
 Several projects in the source tree use capitalisation rather than underscores to separate the words.  Continuity within a project is important.  In this case the first word is not capitalised for a function local to that module and is capitalised for an exteral function.
 
@@ -228,20 +228,20 @@ if(condition){
 Where the dependent statement does not require braces, it may be, in order
 of preference, either:
 
-*be given braces it does not strictly require
+* be given braces it does not strictly require
 ----
 if( condition ) {
     consequence;
 }
 ----
 
-*indented on the next line
+* indented on the next line
 ----
 if( condition )
     consequence;
 ----
 
-*placed on the same line
+* placed on the same line
 ----
 if( condition ) consequence;
 ----
@@ -261,7 +261,7 @@ it is impossible to put a breakpoint on the conditional statement in a line
 oriented debugger, therefore this form should be avoided.
 
 The following shows the templates to use for formatting each of the flow
-control structures in C and C++.
+control structures in C and {cpp}.
 
 === If-else Statements
 
@@ -819,7 +819,7 @@ union symbol {
 };
 ----
 
-For C++ code however, you should declare structures and unions without
+For {cpp} code however, you should declare structures and unions without
 using the `typedef` keyword, since the language treats these 
 constructs differently.
 
@@ -827,14 +827,14 @@ constructs differently.
 
 All public functions must be declared in only one header file, in the
 'function prototypes' section of the header file. For C callable
-functions (even if implemented in C++) the function prototypes must be
+functions (even if implemented in {cpp}) the function prototypes must be
 bracketed with `extern "C"` as shown in the sample header
 file above. This is to ensure that all global functions will be callable
-from both C and C++ code. Each public function should be declared on a
+from both C and {cpp} code. Each public function should be declared on a
 single line.
 
 Although it may seem strange to format functions prototypes in this
-manner, the C/C++ compiler will do the necessary job of checking that
+manner, the C/{cpp} compiler will do the necessary job of checking that
 the parameters in the prototype are correct with respect to the function
 body, and having a single function per line makes it easy to browse
 header files to find a specific function prototype. Note also that this
@@ -861,16 +861,16 @@ extern score_reg    my_structure;
 extern long         *my_pointer;
 ----
 
-== C++ Specific Formatting
-This is WIP. Various bits will need to be filled in as we come to a consesus.
+== {cpp} Specific Formatting
+This is WIP. Various bits will need to be filled in as we come to a consensus.
 
 === Header File Layout
-TBD - just same layout as [[Style Guide#Header File Layout|C header file layout]]?
+TBD - just same layout as <<C Header File Formatting,Header File Layout>>?
 
 === Namespaces
-*Always comment the close of a namespace
-*Indentation TBD
-*Standard names used for OW extentions and OW internals TBD
+* Always comment the close of a namespace
+* Indentation TBD
+* Standard names used for OW extentions and OW internals TBD
 
 ----
 namespace std{
@@ -984,7 +984,7 @@ complicated_template< T, ALongTypeParameter, S, AnotherType >::function(
 
 === Function Headers
 
-In my opinion there is a need for some sort of function header comment. This is mainly due to the amount of time needed to read some C++ template member functions.  
+In my opinion there is a need for some sort of function header comment. This is mainly due to the amount of time needed to read some {cpp} template member functions.  
 
 ----
 TBD put example of it here 
@@ -1011,9 +1011,9 @@ Programs should be written to comply with the most general standard
 that provides desired functionality. For instance, on the Win32
 platforms, there are three file I/O models available:
 
-*Standard C library streams
-*POSIX style file handle based I/O
-*Win32 API calls
+* Standard C library streams
+* POSIX style file handle based I/O
+* Win32 API calls
 
 For most purposes, ISO C library stream functions are sufficient and 
 perform very well, therefore should be used. Only if a feature not
@@ -1052,11 +1052,11 @@ codepath needs to be provided for other compilers and/or platforms.
 
 === Type Selection
 
-There is an art to selecting basic types in C and C++. For writing portable
+There is an art to selecting basic types in C and {cpp}. For writing portable
 code, there are two simple rules:
 
-*use specific width types if required
-*use generic types in all other cases
+* use specific width types if required
+* use generic types in all other cases
 
 That is, if specific types are imposed by file formats, networking protocols,
 or hardware, always use types with explicitly specified width. The C99 types
