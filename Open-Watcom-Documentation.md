@@ -1,13 +1,13 @@
 * C/C++ Documentation
     + [Open Watcom C/C++ Getting Started](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/c_readme.pdf)
     + [Open Watcom C/C++ User's Guide](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/cguide.pdf)
-    + [Open Watcom C/C++ Compiler and Tools User's Guide For QNX](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/cguideq.pdf)
     + [Open Watcom C Library Reference](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/clib.pdf)
-    + [Watcom C Library Reference for QNX](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/clibqnx.pdf)
     + [Open Watcom C Language Reference](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/clr.pdf)
     + [Open Watcom C++ Class Library Reference](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/cpplib.pdf)
     + [Open Watcom C/C++ Programmer's Guide](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/pguide.pdf)
     + [Open Watcom C/C++ Tools User's Guide](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/tools.pdf)
+    + [Watcom C/C++ Compiler and Tools User's Guide For QNX](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/cguideq.pdf)
+    + [Watcom C Library Reference for QNX](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/clibqnx.pdf)
 
 * FORTRAN Documentation
     + [Open Watcom FORTRAN 77 Graphics Library Reference](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/f77graph.pdf)
