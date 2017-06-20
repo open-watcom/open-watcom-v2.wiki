@@ -1,7 +1,7 @@
 * C/C++ Documentation
     + [Open Watcom C/C++ User's Guide](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/cguide.pdf)
     + [Open Watcom C/C++ Compiler and Tools User's Guide For QNX](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/cguideq.pdf)
-    + [Watcom C Library Reference](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/clib.pdf)
+    + [Open Watcom C Library Reference](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/clib.pdf)
     + [Watcom C Library Reference for QNX](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/clibqnx.pdf)
     + [Open Watcom C Language Reference](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/clr.pdf)
     + [Open Watcom C++ Class Library Reference](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/cpplib.pdf)
