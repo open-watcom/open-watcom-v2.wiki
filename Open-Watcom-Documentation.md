@@ -21,5 +21,8 @@
     + [Open Watcom Vi Editor Reference and User's Guide](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/vi.pdf)
     + [Open Watcom Debugger User's Guide](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/wd.pdf)
     + [Open Watcom CauseWay User's Guide](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/cw.pdf)
-    + [Open Watcom Developer's Guide](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/devguide.pdf)
     + [Watcom Script/GML Tutorial and Reference Manual](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/wgmlref.pdf)
+* Developper's Internal Documentation
+    + [Open Watcom Developer's Guide](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/devguide.pdf)
+    + [Open Watcom Code Generator](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/cgdoc.pdf)
+    + [Open Watcom Debugger](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/wddoc.pdf)
