@@ -18,7 +18,7 @@ to continue developing and improving Open Watcom in the same tradition.
 `Current binary build` is created after each change in OW Git repository. It is build by 
 [`Travis-CI`](https://travis-ci.org/open-watcom/open-watcom-v2/builds) site. If it succeed then
 copy of OW build binaries is put back into 
-[`OW binary build repository`](https://github.com/open-watcom/travis-ci-ow-builds/tree/master/rel).
+[`OW binary build repository`](https://github.com/open-watcom/travis-ci-ow-builds/tree/master).
 If it fails then only build log files are transfered back.
 
 [`Binary installers`](http://sourceforge.net/projects/openwatcom/) of this version of Open Watcom
