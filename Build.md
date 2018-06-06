@@ -295,7 +295,14 @@ Troubleshooting
 
 On Ubuntu, `dosemu` may not work properly and generate `*** stack smashing detected ***` errors.
 If that's the case, you can use `dosbox` by uncommenting the `#export OWDOSBOX=dosbox` line in `setvars.sh`.
-If dosbox produces an `DRC64:Unhandled memory reference` error, try to change in file  `~/.dosbox/dosbox-0.74.conf`
+
+Bellow are some empiricaly investigated solutions for some problems by changing default values in DOSBOX configuration file `~/.dosbox/dosbox-0.74.conf`
+- If DOSBOX produces an `DRC64:Unhandled memory reference` error, try to change line from
 `core=auto`
 to
 `core=normal`
+- If DOSBOX not return to Linux OS, try to change line from
+`nosound=false`
+to
+`nosound=true`
+
