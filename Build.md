@@ -301,8 +301,12 @@ Bellow are some empiricaly investigated solutions for some problems by changing 
 `core=auto`
 to
 `core=normal`
-- If DOSBOX not return to Linux OS, try to change line from
+- If DOSBOX doesn't return to Linux OS, try to change line from
 `nosound=false`
 to
 `nosound=true`
+or try to change line from 
+`cycles=auto`
+to
+`cycles=90`.
 
