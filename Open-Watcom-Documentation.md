@@ -27,3 +27,4 @@
     + [Watcom Script/GML Tutorial and Reference Manual](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/wgmlref.pdf)
     + [Code Generator](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/cgdoc.pdf)
     + [Debugger](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/wddoc.pdf)
+    + [Open Watcom STL](https://github.com/open-watcom/travis-ci-ow-builds/blob/master/docs/owstl.pdf)
