@@ -8,7 +8,7 @@ library implementation (for example `type_traits`).
 
 Here we document unimplemented language features to chart the progress towards C++ 2011
 conformance. We break the work on standards conformance into the following sections. Information
-about the [C++ library](C++ Library) is in a separate document.
+about the [C++ library](https://github.com/open-watcom/open-watcom-v2/wiki/C---Library) is in a separate document.
 
 At this time Open Watcom lacks several major C++ 2011 features. This includes (but is not
 limited to):
