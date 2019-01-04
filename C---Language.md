@@ -1,4 +1,3 @@
-``
 When the commercial Watcom C++ compiler was first released as open source it was significantly
 behind in the area of standards conformance. The C++ project has evolved the compiler (and its
 libraries) considerably since then, but much work remains. It is our, admittedly ambitious,
