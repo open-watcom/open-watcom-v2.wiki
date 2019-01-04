@@ -6,7 +6,7 @@ The C++ project has several long term goals, listed here as different subproject
 these subprojects are currently active. However, if you are interested in contributing to the
 C++ project, contributions in any of these areas are welcome.
 
-+ [**C++ Language**](C++ Language). It is our desire to make the C++ compiler conformant, to the
++ [**C++ Language**](https://github.com/open-watcom/open-watcom-v2/wiki/C---Language). It is our desire to make the C++ compiler conformant, to the
   greatest degree feasible, with the C++ 2011 standard.
 
 + [**C++ Library**](C++ Library). Likewise it is our desire to make the C++ library conformant,
