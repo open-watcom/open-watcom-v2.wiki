@@ -12,7 +12,7 @@ Example is for free Open Source software "com0com".
 
 Install com0com software and configure it if necessary.
 You can use default setup for COM3/COM4
-In this example COM3 is used by DOSBOX and COM4 is used by OW Debugger, you can change it if you need.
+In this example COM3 is used by DOSBOX and COM4 is used by OW Debugger, you can change it if necessary.
 
 You need to configure DOSBOX to use appropriate Windows serial port and map it to selected DOS serial port (COM1).
 Change DOSBOX configuration file for DOS COM1 serial port as
