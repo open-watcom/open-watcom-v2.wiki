@@ -24,14 +24,14 @@ serial1=directserial realport:COM3
 
 Wire schema for 32-bit DOS application.
 ```
-+-----------+ +----------+ +---+ +-----------+ +---+ +-----------+ +-----------+ +----------+     +----------+
-|  WDW.EXE  | | SER.TRP  | | C | |           | | C | |           | |  SERSERV  | | RSI.TRP  |     | APP.EXE  |
-|          / /           | | O | | nullmodem | | O | |  DOSBOX   | |  .EXE    / /           |     |          |
-|          \ \           | | M | |           | | M | |           | |          \ \           |     |          |
-|           | |          | | 4 | |           | | 3 | |  COM1     | |  COM1     | |          |     |          |
-+-----------+ +----------+ +---+ +-----------+ +---+ +-----------+ +-----------+ +----------+     +----------+
-                          |                         |
-                          +------- com0com ---------+
++---------+ +---------+ +---+ +-----------+ +---+ +--------+ +----------+ +---------+   +---------+
+| WDW.EXE | | SER.TRP | | C | |           | | C | |        | | SERSERV  | | RSI.TRP |   | APP.EXE |
+|        / /          | | O | | nullmodem | | O | | DOSBOX | | .EXE    / /          |   |         |
+|        \ \          | | M | |           | | M | |        | |         \ \          |   |         |
+|         | |         | | 4 | |           | | 3 | | COM1   | | COM1     | |         |   |         |
++---------+ +---------+ +---+ +-----------+ +---+ +--------+ +----------+ +---------+   +---------+
+                       |                         |
+                       +------- com0com ---------+
 ```
 Before start debugging for DOS 32-bit application you need copy some files to target DOSBOX.
 - DOS4GW.EXE (from OW BINW subdirectory)
@@ -53,14 +53,14 @@ wdw -trap=ser;4 "application executable name"
 
 Wire schema for 16-bit DOS application.
 ```
-+-----------+ +----------+ +---+ +-----------+ +---+ +-----------+ +-----------+ +----------+     +----------+
-|  WDW.EXE  | | SER.TRP  | | C | |           | | C | |           | |  SERSERV  | | STD.TRP  |     | APP.EXE  |
-|          / /           | | O | | nullmodem | | O | |  DOSBOX   | |  .EXE    / /           |     |          |
-|          \ \           | | M | |           | | M | |           | |          \ \           |     |          |
-|           | |          | | 4 | |           | | 3 | |  COM1     | |  COM1     | |          |     |          |
-+-----------+ +----------+ +---+ +-----------+ +---+ +-----------+ +-----------+ +----------+     +----------+
-                          |                         |
-                          +------- com0com ---------+
++---------+ +---------+ +---+ +-----------+ +---+ +--------+ +---------+ +---------+   +---------+
+| WDW.EXE | | SER.TRP | | C | |           | | C | |        | | SERSERV | | STD.TRP |   | APP.EXE |
+|        / /          | | O | | nullmodem | | O | | DOSBOX | | .EXE   / /          |   |         |
+|        \ \          | | M | |           | | M | |        | |        \ \          |   |         |
+|         | |         | | 4 | |           | | 3 | | COM1   | | COM1    | |         |   |         |
++---------+ +---------+ +---+ +-----------+ +---+ +--------+ +---------+ +---------+   +---------+
+                       |                         |
+                       +------- com0com ---------+
 ```
 Before start debugging for DOS 16-bit application you need copy some files to target DOSBOX.
 - SERSERV.EXE (from OW BINW subdirectory)
