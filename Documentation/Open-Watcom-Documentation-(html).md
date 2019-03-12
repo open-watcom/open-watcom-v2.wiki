@@ -5,7 +5,7 @@
     + [Open Watcom C Language Reference](https://open-watcom.github.io/travis-ci-ow-builds/clr.html)
     + [Open Watcom C++ Class Library Reference](https://open-watcom.github.io/travis-ci-ow-builds/cpplib.html)
     + [Open Watcom C/C++ Programmer's Guide](https://open-watcom.github.io/travis-ci-ow-builds/pguide.html)
-    + [Open Watcom C/C++ Tools User's Guide](https://open-watcom.github.io/travis-ci-ow-builds/tools.html)
+    + [Open Watcom C/C++ Tools User's Guide](https://open-watcom.github.io/travis-ci-ow-builds/ctools.html)
 
 * FORTRAN Documentation
     + [Open Watcom FORTRAN 77 Getting Started](https://open-watcom.github.io/travis-ci-ow-builds/f_readme.html)
