@@ -124,7 +124,7 @@ is called `builder`. See [`Builder DOC (bld/builder/builder.doc)`](https://raw.g
 
 Each project has a `builder.ctl` builder script file. If you go to a project directory and run
 `builder`, it will make only that project; if you go to `bld` and run `builder`, it will build
-everything. The overall build uses `bld\builder.ctl` which includes all of the individual
+everything. The overall build uses `bld/builder.ctl` which includes all of the individual
 project `builder.ctl` files. Note that `builder` will traverse directories upward until it finds
 a `builder.ctl`.
 
@@ -170,7 +170,7 @@ builder buildtest
     individual project testing during development.
 ```
 Many of the projects use the `pmake` features of builder (see `builder.doc`) to determine what
-to build. The `pmake` source is in `bld\pmake`.
+to build. The `pmake` source is in `bld/pmake`.
 
 Each `makefile` has a comment line at the top of the file which is read by `pmake`. Most of our
 `builder.ctl` files will have a line similar to this:
@@ -190,7 +190,7 @@ For example:
 will build only the NT (32 bit Windows) version of the tools.
 
 It is generally possible to build specific binaries or libraries by going to their directory and
-running `wmake`. For instance to build the OS/2 version of `wlink` you can go to `bld\wl\os2386`
+running `wmake`. For instance to build the OS/2 version of `wlink` you can go to `bld/wl/os2386`
 and run `wmake` there (note that the process won't successfully finish unless several required
 libraries are already built). Builder is useful for making full builds while running `wmake` in
 the right spot is handy during development.
@@ -282,7 +282,7 @@ Even More Details
 -----------------
 
 This information and much more is in the Open Watcom Developer's Guide. To produce a PostScript
-version go to `docs\ps` and run
+version go to `docs/ps` and run
 
     wmake hbook=devguide
 
