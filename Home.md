@@ -15,15 +15,18 @@ We owe a debt of thanks for all the work done on Open Watcom over the years by c
 numerous to name here. Without their efforts Open Watcom would not be where it is today. We hope
 to continue developing and improving Open Watcom in the same tradition.
 
-[`Current binary build`](https://github.com/open-watcom/travis-ci-ow-builds) is created after each change in OW Git repository. It is build by 
-[`Travis-CI`](https://travis-ci.org/open-watcom/open-watcom-v2/builds) site. If it succeed then
-copy of OW build binaries is put back into 
-[`OW binary build repository`](https://github.com/open-watcom/travis-ci-ow-builds/tree/master).
-If it fails then only build log files are transfered back.
+This project uses automated build infrastructure of GitHub and Azure Pipelines.
+New build is started after each change in OW Git repository. It is build on
+[`Azure Pipelines`](https://dev.azure.com/open-watcom/open-watcom-v2/_build) site. 
 
-[`Binary installers`](http://sourceforge.net/projects/openwatcom/) of this version of Open Watcom
-can be downloaded from SourceForge. The binaries are refreshed on an irregular schedule. Bug
-reports, enhancement requests, and related discussion should be done on the GitHub site issues
+One per day if any change
+[`OW Current Build Release`](https://github.com/open-watcom/open-watcom-v2/releases)
+is created. It contains appropriate sources, all installers and full OW build snapshot for download.
+
+Older [`Binary installers`](https://sourceforge.net/projects/openwatcom/files/) of this version of Open Watcom
+can be downloaded from SourceForge. The binaries are refreshed on an irregular schedule. 
+
+Bug reports, enhancement requests, and related discussion should be done on the GitHub site issues
 list.
 
 Static code analysis is done by [`Coverity Scan`](https://scan.coverity.com/projects/open-watcom-open-watcom-v2).
