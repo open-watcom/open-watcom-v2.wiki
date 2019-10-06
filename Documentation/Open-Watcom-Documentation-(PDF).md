@@ -6,6 +6,8 @@
     + [Open Watcom C++ Class Library Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/cpplib.pdf)
     + [Open Watcom C/C++ Programmer's Guide](https://open-watcom.github.io/open-watcom-v2-wikidocs/pguide.pdf)
     + [Open Watcom C/C++ Tools User's Guide](https://open-watcom.github.io/open-watcom-v2-wikidocs/ctools.pdf)
+    + [Open Watcom C Diagnostic Messages](https://open-watcom.github.io/open-watcom-v2-wikidocs/wccerrs.pdf)
+    + [Open Watcom C++ Diagnostic Messages](https://open-watcom.github.io/open-watcom-v2-wikidocs/wpperrs.pdf)
 
 * FORTRAN Documentation
     + [Open Watcom FORTRAN 77 Getting Started](https://open-watcom.github.io/open-watcom-v2-wikidocs/f_readme.pdf)
