@@ -21,8 +21,10 @@ To ensure OW 2.0 works with both versions, OW 2.0 doesn't use any setup for DOS4
 Therefore DOS4GW banner is displayed by default.
 If you want to suppress DOS4GW banner then you must configure following environment variable.
 
-DOS4GW 1.97
+For DOS4GW version 1.97 or lower
+
 `set DOS4G=QUIET`
 
-DOS4GW 2.0x
+For DOS4GW 2.0x
+
 `set DOS4G=STARTUPBANNER:1`
