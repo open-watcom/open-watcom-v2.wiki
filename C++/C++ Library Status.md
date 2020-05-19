@@ -36,58 +36,59 @@ other algorithms as specified by the 2011 standard should be present.
 
 #### Sorting and Related Operations
 
-    stable_sort( RandomAccess, RandomAccess )
-    stable_sort( RandomAccess, RandomAccess, Compare )
-    partial_sort( RandomAccess, RandomAccess, RandomAccess )
-    partial_sort( RandomAccess, RandomAccess, RandomAccess, Compare )
-    partial_sort_copy( Input, Input, RandomAccess, RandomAccess )
-    partial_sort_copy( Input, Input, RandomAccess, RandomAccess, Compare )
-    is_sorted( Forward, Forward )
-    is_sorted( Forward, Forward, Compare )
-    is_sorted_until( Forward, Forward )
-    is_sorted_until( Forward, Forward, Compare )
-    nth_element( RandomAccess, RandomAccess, RandomAccess )
-    nth_element( RandomAccess, RandomAccess, RandomAccess, Compare )
-    lower_bound( Forward, Forward, const T& )
-    lower_bound( Forward, Forward, const T&, Compare )
-    upper_bound( Forward, Forward, const T& )
-    upper_bound( Forward, Forward, const T& , Compare )
     equal_range( Forward, Forward, const T& )
     equal_range( Forward, Forward, const T&, Compare )
-    merge( Input1, Input1, Input2, Input2, Output result )
-    merge( Input1, Input1, Input2, Input2, Output result, Compare )
-    inplace_merge( Bidirectional, Bidirectional, Bidirectional )
-    inplace_merge( Bidirectional, Bidirectional, Bidirectional, Compare )
     includes( Input1, Input1, Input2, Input )
     includes( Input1, Input1, Input2, Input2, Compare )
-    set_union( Input1, Input1, Input2, Input2, Output )
-    set_union( Input1, Input1, Input2, Input2, Output, Compare )
-    set_intersection( Input1, Input1, Input2, Input2, Output )
-    set_intersection( Input1, Input1, Input2, Input2, Output, Compare )
-    set_difference( Input1, Input1, Input2, Input2, Output )
-    set_difference( Input1, Input1, Input2, Input2, Output, Compare )
-    set_symmetric_difference( Input1, Input1, Input2, Input2, Output )
-    set_symmetric_difference( Input1, Input1, Input2, Input2, Output, Compare )
+    inplace_merge( Bidirectional, Bidirectional, Bidirectional )
+    inplace_merge( Bidirectional, Bidirectional, Bidirectional, Compare )
     is_heap( RandomAccess, RandomAccess )
     is_heap( RandomAccess, RandomAccess, Compare )
     is_heap_until( RandomAccess, RandomAccess )
     is_heap_until( RandomAccess, RandomAccess, Compare )
-    min( initializer_list )
-    min( initializer_list, Compare )
+    is_sorted( Forward, Forward )
+    is_sorted( Forward, Forward, Compare )
+    is_sorted_until( Forward, Forward )
+    is_sorted_until( Forward, Forward, Compare )
+    lower_bound( Forward, Forward, const T& )
+    lower_bound( Forward, Forward, const T&, Compare )
     max( initializer_list )
     max( initializer_list, Compare )
+    merge( Input1, Input1, Input2, Input2, Output result )
+    merge( Input1, Input1, Input2, Input2, Output result, Compare )
+    min( initializer_list )
+    min( initializer_list, Compare )
     minmax( const T& )
     minmax( const T&, Compare )
     minmax( initializer_list )
     minmax( initializer_list, Compare )
     minmax_element( Forward, Forward )
     minmax_element( Forward, Forward, Compare )
+    nth_element( RandomAccess, RandomAccess, RandomAccess )
+    nth_element( RandomAccess, RandomAccess, RandomAccess, Compare )
+    partial_sort( RandomAccess, RandomAccess, RandomAccess )
+    partial_sort( RandomAccess, RandomAccess, RandomAccess, Compare )
+    partial_sort_copy( Input, Input, RandomAccess, RandomAccess )
+    partial_sort_copy( Input, Input, RandomAccess, RandomAccess, Compare )
+    set_difference( Input1, Input1, Input2, Input2, Output )
+    set_difference( Input1, Input1, Input2, Input2, Output, Compare )
+    set_intersection( Input1, Input1, Input2, Input2, Output )
+    set_intersection( Input1, Input1, Input2, Input2, Output, Compare )
+    set_symmetric_difference( Input1, Input1, Input2, Input2, Output )
+    set_symmetric_difference( Input1, Input1, Input2, Input2, Output, Compare )
+    set_union( Input1, Input1, Input2, Input2, Output )
+    set_union( Input1, Input1, Input2, Input2, Output, Compare )
+    stable_sort( RandomAccess, RandomAccess )
+    stable_sort( RandomAccess, RandomAccess, Compare )
+    upper_bound( Forward, Forward, const T& )
+    upper_bound( Forward, Forward, const T& , Compare )
 
 The OWCPPLIB implementation of `unique` does not follow the precise letter of the 1998 standard.
-This is common since the standard is defective in this regard. See
-["Unique effects unclear when predicate not an equivalence relation"](http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#202)
-in the WG21 library defects list. The Open Watcom library follows the proposed resolution in the
-defect report. For maximum portability avoid using unique with a non-equivalence relation.
+This is common since the standard is defective in this regard. See ["Unique effects unclear when
+predicate not an equivalence
+relation"](http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#202) in the WG21 library
+defects list. The Open Watcom library follows the proposed resolution in the defect report. For
+maximum portability avoid using unique with a non-equivalence relation.
 
 The OWCPPLIB's implementation of `sort` uses a QuickSort with a median-of-three pivioting
 scheme. It is recursive and thus uses O(log(N)) stack space (in the average case).
@@ -125,20 +126,18 @@ Not implemented.
 ### `<deque>`
 
 Partially complete. Enough functionality exists to be useful but many member functions are
-missing. Version 1.8 contains an updated implementaion that guarantees references will not be
-invalidated when inserting at front and back, as required by the standard. The following methods
-are missing:
+missing. The following methods are missing:
 
-    deque(InputIterator, InputIterator, const Allocator&)
-    operator=(const deque&)
-    template assign(InputIterator, InputIterator)
     assign(size_type, const T& )
+    clear()
+    deque(InputIterator, InputIterator, const Allocator&)
+    erase(iterator, iterator)
     insert(iterator, const T&)
     insert(iterator, size_type, const T&)
-    template insert (iterator, InputIterator, InputIterator)
-    erase(iterator, iterator)
+    operator=(const deque&)
     swap(deque&)
-    clear()
+    template assign(InputIterator, InputIterator)
+    template insert (iterator, InputIterator, InputIterator)
 
 ### `<exception>`
 
@@ -201,15 +200,15 @@ are automatically applied to limits as well.
 
 Partially complete. Enough functionality exists to be useful. The following methods are missing:
 
+    back( ) const;
+    front( ) const;
+    max_size( ) const
+    merge( list& , Compare )
+    remove_if( Predicate )
+    resize(size_type, T = T())
     template <InputIterator> ctor
-    size_type max_size() const
-    void resize(size_type, T = T())
-    const_reference front() const;
-    const_reference back() const;
-    void remove_if( Predicate )
-    void unique()
-    void unique( BinaryPredicate )
-    void merge( list& , Compare )
+    unique( BinaryPredicate )
+    unique( )
 
 ### `<locale>`
 
@@ -219,19 +218,21 @@ Not implemented.
 
 Partially complete. Enough functionality exists to be useful. The following methods are missing:
 
-    template<InputIterator> ctor
-    reverse_iterator
     const_reverse_iterator		
-    rend() and rend() const		
-    rbegin() and rbegin() const		
-    max_size()		
-    erase( iterator first, iterator last )		
-    swap		
-    key_comp()		
-    value_comp()		
-    find( key_type ) const		
-    count()		
+    count( )		
     equal_range( key_type ) and equal_range( key_type ) const		
+    erase( iterator first, iterator last )		
+    find( key_type ) const		
+    key_comp( )		
+    max_size( )		
+    rbegin( )
+    rbegin( ) const		
+    rend( )
+    rend( ) const		
+    reverse_iterator
+    swap		
+    template<InputIterator> ctor
+    value_comp( )		
 
 ### `<memory>`
 

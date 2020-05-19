@@ -10,7 +10,7 @@ and goals for the Open Watcom C++ library (OWCPPLIB).
 Currently OWCPPLIB is in an unfinished, immature state. Relative to the C++ 2011 standard maybe
 only 1/3 of the required library components are available. Also, due to limitations in the Open
 Watcom C++ compiler, many library components can only be partial implemented or, in some cases,
-not implemented at all. For example the lack of rvalue reference support in the compiler means
+not implemented at all. For example, the lack of rvalue reference support in the compiler means
 all move constructors and move assignment operators are not yet implemented. Producing a fully
 standard comformant library will thus require enhancements to the compiler.
 
@@ -70,7 +70,7 @@ Although this is a work in progress, we intend to upgrade Open Watcom's IOStream
 that it will conform to the standard. The approach we are taking is to, in effect, rewrite the
 entire library from scratch. In particular, we will build the new library in a temporary name
 space so that it does not interfer with the existing library while it is under construction.
-Although the new library will be written "from scratch" we expect (hope) to be able to borrow
+Although the new library will be written "from scratch" we expect to be able to borrow
 significant sections of logic, if not actual code, from the existing IOStreams library.
 
 When the new library is ready the name spaces will be renamed to swap the new library into

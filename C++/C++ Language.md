@@ -1,3 +1,4 @@
+
 When the commercial Watcom C++ compiler was first released as open source it was significantly
 behind in the area of standards conformance. The C++ project has evolved the compiler (and its
 libraries) considerably since then, but much work remains. It is our, admittedly ambitious,
@@ -8,7 +9,8 @@ library implementation (for example `type_traits`).
 
 Here we document unimplemented language features to chart the progress towards C++ 2011
 conformance. We break the work on standards conformance into the following sections. Information
-about the [C++ library](https://github.com/open-watcom/open-watcom-v2/wiki/C---Library) is in a separate document.
+about the [C++ library](https://github.com/open-watcom/open-watcom-v2/wiki/C---Library) is in a
+separate document.
 
 At this time Open Watcom lacks several major C++ 2011 features. This includes (but is not
 limited to):
