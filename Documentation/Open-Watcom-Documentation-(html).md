@@ -16,6 +16,7 @@
     + [Open Watcom FORTRAN 77 Programmer's Guide](https://open-watcom.github.io/open-watcom-v2-wikidocs/fpguide.html)
     + [Open Watcom FORTRAN 77 Tools User's Guide](https://open-watcom.github.io/open-watcom-v2-wikidocs/ftools.html)
     + [Open Watcom FORTRAN 77 User's Guide](https://open-watcom.github.io/open-watcom-v2-wikidocs/fuguide.html)
+    + [Open Watcom FORTRAN 77 Diagnostic Messages](https://open-watcom.github.io/open-watcom-v2-wikidocs/wfcerrs.html)
 
 * Tools Documentation
     + [Open Watcom Graphical Tools User's Guide](https://open-watcom.github.io/open-watcom-v2-wikidocs/guitool.html)
