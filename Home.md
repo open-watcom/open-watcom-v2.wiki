@@ -23,6 +23,9 @@ One per day if any change
 [`OW Current Build Release`](https://github.com/open-watcom/open-watcom-v2/releases)
 is created. It contains appropriate sources, all installers and full OW build snapshot for download.
 
+One per month releases (if any change) is stored on Github
+[`OW Monthly Release`](https://github.com/open-watcom/open-watcom-v2/releases)
+
 Older [`Binary installers`](https://sourceforge.net/projects/openwatcom/files/) of this version of Open Watcom
 can be downloaded from SourceForge. The binaries are refreshed on an irregular schedule. 
 
