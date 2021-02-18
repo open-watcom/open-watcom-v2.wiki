@@ -1,8 +1,10 @@
 - [Home](Home)
 - [Build](Build)
-- [Source Code Style Guidelines](Source-Code-Style-Guidelines)
+- [Debugging](Debugging)
+- [Notes](Notes)
 - [Open Watcom Documentation (html)](Open-Watcom-Documentation-(html))
 - [Open Watcom Documentation (PDF)](Open-Watcom-Documentation-(PDF))
+- [Source Code Style Guidelines](Source-Code-Style-Guidelines)
 <details>
 <summary>C++</summary>
 
