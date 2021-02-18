@@ -5,16 +5,14 @@
 - [Open Watcom Documentation (html)](Open-Watcom-Documentation-(html))
 - [Open Watcom Documentation (PDF)](Open-Watcom-Documentation-(PDF))
 - [Source Code Style Guidelines](Source-Code-Style-Guidelines)
-<details>
-<summary>C++</summary>
+<details><summary>C++</summary>
 
 - [C++](C++)
 - [C++ Language](C++-Language)
 - [C++ Library](C++-Library)
 - [C++ Library Status](C++-Library-Status)
 </details>
-<details>
-<summary>WGML Development</summary>
+<details><summary>WGML Development</summary>
 
   - [main](WGML)
   - [Augmented Devices](WGML-Augmented-Devices)
@@ -41,5 +39,4 @@
   - [System Symbol Notes](WGML-System-Symbol-Notes)
   - [Tabs and Tabbing](WGML-Tabs-and-Tabbing)
   - [Unknown Block Analysis](WGML-Unknown-Block-Analysis)
-
 </details>
