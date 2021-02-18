@@ -1,4 +1,4 @@
-- [Velcome](Home)
+- [Welcome](Home)
 - [Build](Build)
 - [Debugging](Debugging)
 - [Notes](Notes)
