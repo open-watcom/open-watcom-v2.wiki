@@ -14,6 +14,7 @@
 - [Open Watcom Documentation (html)](Open-Watcom-Documentation-(html))
 - [Open Watcom Documentation (PDF)](Open-Watcom-Documentation-(PDF))
 </details>
+
 - [Source Code Style Guidelines](Source-Code-Style-Guidelines)
 <details>
 <summary>WGML Doc</summary>
