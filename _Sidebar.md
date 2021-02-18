@@ -1,5 +1,8 @@
 - [Home](Home)
 - [Build](Build)
+- [Source Code Style Guidelines](Source-Code-Style-Guidelines)
+- [Open Watcom Documentation (html)](Open-Watcom-Documentation-(html))
+- [Open Watcom Documentation (PDF)](Open-Watcom-Documentation-(PDF))
 <details>
 <summary>C++</summary>
 
@@ -8,14 +11,6 @@
 - [C++ Library](C++-Library)
 - [C++ Library Status](C++-Library-Status)
 </details>
-<details>
-<summary>Open Watcom Documentation</summary>
-
-- [Open Watcom Documentation (html)](Open-Watcom-Documentation-(html))
-- [Open Watcom Documentation (PDF)](Open-Watcom-Documentation-(PDF))
-</details>
-
-- [Source Code Style Guidelines](Source-Code-Style-Guidelines)
 <details>
 <summary>WGML Doc</summary>
 
