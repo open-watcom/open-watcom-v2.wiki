@@ -14,7 +14,7 @@
 - [C++ Library Status](C++-Library-Status)
 </details>
 <details>
-<summary>WGML Doc</summary>
+<summary>WGML Development</summary>
 
   - [main](WGML)
   - [Augmented Devices](WGML-Augmented-Devices)
