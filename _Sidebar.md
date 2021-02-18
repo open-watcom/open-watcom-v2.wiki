@@ -3,10 +3,10 @@
 <details>
 <summary>C++</summary>
 
-- [C++](C--)
-- [C++ Language](C--Language)
-- [C++ Library](C--Library)
-- [C++ Library Status](C--Library-Status)
+- [C++](C++)
+- [C++ Language](C++ Language)
+- [C++ Library](C++ Library)
+- [C++ Library Status](C++ Library Status)
 </details>
 <details>
 <summary>Open Watcom Documentation</summary>
