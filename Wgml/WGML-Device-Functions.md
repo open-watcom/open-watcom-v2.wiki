@@ -183,7 +183,7 @@ The first condition is clear, but it is not clear why it happens. No method of p
 
 The second condition was tested with all of the Type I device functions and, depending on the block involved, with one or more of %textpass(), %ulineoff() and %ulineon() excluded per the restrictions enforced by gendev 4.1. It does not matter if the additional device functions precede or follow the device function: if any other device function is present, the value of field **lp\_flag** will be "0x00". Note that the device function %textpass() can *only* be found in :STARTVALUE blocks within :LINEPROC blocks. Also note that, if multiple copies of %ulineon() or %ulineoff() are present, the field **lp\_flag** will still have the value "0x01": it must be a *different* device function, not merely an *additional* device function for the value of the field **lp\_flag** to become "0x00".
 
-The name "lp\_flag" is short for "lineproc\_flag", since this flag can be set or not in each of the sub-blocks that can appear inside a :LINEPROC. I hypothesized that this flag mignt be used to indicate that the behavior of the ULINE fontstyle keyword documented in [WGML 4 Reference](#references) is to be done. This possibility led me to explore hypothetical device functions: %uscoreon(), %usboldon(), %ulboldon(). gendev rejected all of them, so that is probably not a valid hypothesis.
+The name "lp\_flag" is short for "lineproc\_flag", since this flag can be set or not in each of the sub-blocks that can appear inside a :LINEPROC. I hypothesized that this flag mignt be used to indicate that the behavior of the ULINE fontstyle keyword documented in [WGML 4 Reference](WGML-References#reference1) is to be done. This possibility led me to explore hypothetical device functions: %uscoreon(), %usboldon(), %ulboldon(). gendev rejected all of them, so that is probably not a valid hypothesis.
 
 The possibility that either or both of these flags do determine some aspect of the existing wgml's behavior should be kept in mind as a possible explanation for discrepancies observed when comparing what wgml 4.0 does with what our wgml does.
 
@@ -254,10 +254,3 @@ When I attempted to produce a binary file with a CodeBlock over 64K in size, thi
     SY--001: Memory exhausted!!!!!!!!!!!
 
 However, this limit only applies to *CodeBlocks*: the FunctionBlock as a whole can be larger than 64K, although for :PAUSE and :FONTPAUSE this may make one or more of the **PauseBlock.startpause**, **PauseBlock.documentpause**, **PauseBlock.docpagepause**, **PauseBlock.devpagepause**, and **Devicefont.fontpause** fields "roll over", as they are only 16-bits wide even when the value they would normally contain requires a wider field.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-

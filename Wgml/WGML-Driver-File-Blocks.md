@@ -68,7 +68,7 @@ The field **fill\_char** contains the value of the attribute **fill\_char**.
 The :ABSOLUTEADDRESS Block
 --------------------------
 
-The description in [WGML 4 Reference](#references) appears to still be correct:
+The description in [WGML 4 Reference](WGML-References#reference1) appears to still be correct:
 
     :ABSOLUTEADDRESS
        :value.
@@ -91,7 +91,7 @@ If no :ABSOLUTEADDRESS block is present in the source file, then the field **cou
 The :DBOX Block
 ---------------
 
-This appears to be exactly as described in [WGML 4 Reference](#references):
+This appears to be exactly as described in [WGML 4 Reference](WGML-References#reference1):
 
     :DBOX
        thickness
@@ -172,7 +172,7 @@ It should be kept in mind that some of these functions (in particular, %font\_ou
 The :FINISH Block
 -----------------
 
-The description in [WGML 4 Reference](#references) appears to still be correct:
+The description in [WGML 4 Reference](WGML-References#reference1) appears to still be correct:
 
     :FINISH
        place
@@ -235,7 +235,7 @@ The :FONTSTYLE Block
 
 The :FONTSTYLE block, as such, is not documented.
 
-In [WGML 4 Reference](#references) there are two error messages (SN-084 and SN-088) referencing :FONTSTYLE. In the READ ME file produceable from the [WGML 3.33 Update](#references) there is a note "\[c\]hanges to device driver source with the addition of new control structures called :FONTSTYLE and the removal of :BOLDEND, :BOLDSTART, :UNDERSTART and :UNDEREND". The replaced blocks are documented, but consist entirely of a :VALUE block, and so this is not very helpful.
+In [WGML 4 Reference](WGML-References#reference1) there are two error messages (SN-084 and SN-088) referencing :FONTSTYLE. In the READ ME file produceable from the [WGML 3.33 Update](WGML-References#reference2) there is a note "\[c\]hanges to device driver source with the addition of new control structures called :FONTSTYLE and the removal of :BOLDEND, :BOLDSTART, :UNDERSTART and :UNDEREND". The replaced blocks are documented, but consist entirely of a :VALUE block, and so this is not very helpful.
 
 The :DRIVER blocks found in the .PCD files available show this structure:
 
@@ -492,7 +492,7 @@ As discussed in [CodeBlock Structure](WGML-Device-Functions#CodeBlock-Structure)
 The :FONTSWITCH Block
 ---------------------
 
-This appears to be exactly as described in [WGML 4 Reference](#references):
+This appears to be exactly as described in [WGML 4 Reference](WGML-References#reference1):
 
     :FONTSWITCH
        type
@@ -561,7 +561,7 @@ If no :FONTSWITCH block is present in the source file, then a FontswitchFuncs in
 The :HLINE Block
 ----------------
 
-This appears to be exactly as described in [WGML 4 Reference](#references):
+This appears to be exactly as described in [WGML 4 Reference](WGML-References#reference1):
 
     :HLINE
        thickness
@@ -600,7 +600,7 @@ If no :HLINE block is present in the source file then the field **functions.coun
 The :HTAB Block
 ---------------
 
-This appears to be exactly as described in [WGML 4 Reference](#references):
+This appears to be exactly as described in [WGML 4 Reference](WGML-References#reference1):
 
     :HTAB
        :value.
@@ -627,7 +627,7 @@ If no :HTAB block is present in the source file, then the field **count** of the
 The :INIT Block
 ---------------
 
-The description in [WGML 4 Reference](#references) appears to still be correct:
+The description in [WGML 4 Reference](WGML-References#reference1) appears to still be correct:
 
     :INIT
        place
@@ -696,7 +696,7 @@ Examination of the available :INIT blocks shows these results:
 The :NEWLINE Block
 ------------------
 
-This appears to be exactly as described in [WGML 4 Reference](#references):
+This appears to be exactly as described in [WGML 4 Reference](WGML-References#reference1):
 
     :NEWLINE
        advance
@@ -705,7 +705,7 @@ This appears to be exactly as described in [WGML 4 Reference](#references):
        :evalue.
     :eNEWLINE.
 
-If no :ABSOLUTEADDRESS block exists in the source file, then a :NEWLINE block with the value of the attribute **advance** set to "1" must be present. This is the only change noted in the README file produceable from the [WGML 3.33 Update](#references); this is a change from [WGML 4 Reference](#references), which states that "\[a\] newline block with an advance value of one must be specified".
+If no :ABSOLUTEADDRESS block exists in the source file, then a :NEWLINE block with the value of the attribute **advance** set to "1" must be present. This is the only change noted in the README file produceable from the [WGML 3.33 Update](WGML-References#reference2); this is a change from [WGML 4 Reference](WGML-References#reference1), which states that "\[a\] newline block with an advance value of one must be specified".
 
 If a :NEWLINE block is present, then the attribute **advance** is required.
 
@@ -757,7 +757,7 @@ If no :NEWLINE block is present in the source file, then then the field **count*
 The :NEWPAGE Block
 ------------------
 
-This appears to be exactly as described in [WGML 4 Reference](#references):
+This appears to be exactly as described in [WGML 4 Reference](WGML-References#reference1):
 
     :NEWPAGE
        :value.
@@ -780,7 +780,7 @@ The field **count** of the FunctionsBlock will be "0x0001" because the :NEWPAGE 
 The :PAGEADDRESS Block
 ----------------------
 
-This appears to be exactly as described in the[WGML 4 Reference](#references):
+This appears to be exactly as described in the[WGML 4 Reference](WGML-References#reference1):
 
     :PAGEADDRESS
        x_positive
@@ -844,7 +844,7 @@ The field **thickness** is a two- or four-byte unsigned integer containing the v
 The :VLINE Block
 ----------------
 
-This appears to be exactly as described in [WGML 4 Reference](#references):
+This appears to be exactly as described in [WGML 4 Reference](WGML-References#reference1):
 
     :VLINE
        thickness
@@ -879,10 +879,3 @@ If the :VLINE block is present in the source file then, since exactly one :VALUE
 The field **thickness** is a [ThicknessBlock](#The-ThicknessBlock).
 
 If no :VLINE block is present in the source file then the field **functions.count** will be "0x0000" and there will be no [ThicknessBlock](#The-ThicknessBlock) at all -- the next P-buffer will follow immediately.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-

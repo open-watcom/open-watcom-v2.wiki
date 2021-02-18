@@ -82,7 +82,7 @@
 Introduction
 ------------
 
-This page is intended to accumulate notes on how wgml 4.0 uses the various tags. The information presented here should be used to update the [WGML 4 Reference](#references) so that it actually describes wgml 4.0.
+This page is intended to accumulate notes on how wgml 4.0 uses the various tags. The information presented here should be used to update the [WGML 4 Reference](WGML-References#reference1) so that it actually describes wgml 4.0.
 
 Since I have been working with those tags used with the device library, the entries will include and may well be dominated by those tags. It might be wondered how the information here differs from that presented in discussing the device library.
 
@@ -91,7 +91,7 @@ The pages which deal with the device library are concerned primarily with where 
 Attribute/Value Pairs
 ---------------------
 
-This section is based on research done for tags :BINCLUDE and :GRAPHIC, but is believed to apply to all tags, or, at least, to all non-LAYOUT tags. The rules presented are consistent with the [WGML 4 Reference](#references) and the behavior of wgml 4.0.
+This section is based on research done for tags :BINCLUDE and :GRAPHIC, but is believed to apply to all tags, or, at least, to all non-LAYOUT tags. The rules presented are consistent with the [WGML 4 Reference](WGML-References#reference1) and the behavior of wgml 4.0.
 
 The values used with control words appear to have different rules. In particular, control word .tb is said to allow "/" as a delimiter.
 
@@ -114,9 +114,9 @@ Function get\_att\_value() implements these rules.
 Odd and Even
 ------------
 
-This section discusses the terms "odd" and "even" as used in the [WGML 4 Reference](#references).
+This section discusses the terms "odd" and "even" as used in the [WGML 4 Reference](WGML-References#reference1).
 
-The [WGML 4 Reference](#references) describes the use of "odd" and "even" as values of attribute **page\_eject**, used by such sections as ABSTRACT, in this way:
+The [WGML 4 Reference](WGML-References#reference1) describes the use of "odd" and "even" as values of attribute **page\_eject**, used by such sections as ABSTRACT, in this way:
 
     The values odd and even will place the heading on a new page if the
     parity (odd or even) of the current page number does not match the
@@ -177,7 +177,7 @@ When the BMP file was used with tag GRAPHIC with device PS, this error message r
 
 Otherwise, the behavior is the same as is discussed [below](#GRAPHIC).
 
-The [WGML 4 Reference](#references) has this to say about tag GRAPHIC:
+The [WGML 4 Reference](WGML-References#reference1) has this to say about tag GRAPHIC:
 
     If the image file is not a PostScript graphic, a special validity check is performed on the file to 
     determine if it is a WATCOM GKS PXA image file. If it is not a PXA file, it is assumed to be a 
@@ -346,7 +346,7 @@ For those elements produced by the BINCLUDE tag that are the first element on th
 
 When positioning occurs, it is done using the usual methods: the ABSOLUTEADDRESS block for the PS device, and the appropriate NEWLINE block and perhaps the TAB block for character devices. When resetting to the left margin of the same line, a character device will treat this as an overprint.
 
-The third step, that is, output of the input file, depends on whether or not a record type is provided, as described in the [WGML 4 Reference](#references):
+The third step, that is, output of the input file, depends on whether or not a record type is provided, as described in the [WGML 4 Reference](WGML-References#reference1):
 
     The required attribute file specifies the name of the file to include. The value of the
     attribute is a character string, and may be any valid file name. The input file is
@@ -439,7 +439,7 @@ The output produced by the GRAPHIC tag can be divided into four steps:
 
 The first step simply ensures that all text occurring before the GRAPHIC tag is written to the output file before the GRAPHIC tag writes any.
 
-For character mode devices, the space which the image would occupy in the PS device is skipped. This is documented in the [WGML 4 Reference](#references):
+For character mode devices, the space which the image would occupy in the PS device is skipped. This is documented in the [WGML 4 Reference](WGML-References#reference1):
 
     Documents can be proofed on devices which are not supported by the graphic tag. If the device is 
     not supported, the appropriate amount of white space is left for the graphic. All space value 
@@ -531,7 +531,7 @@ Attribute **depth** is required for PostScript but not for the Watcom GKS PXA fo
 
     SN--087: The GRAPHIC depth must be greater than zero
 
-The [WGML 4 Reference](#references) also describes what happens if the value of attribute **depth** is not as large as the image:
+The [WGML 4 Reference](WGML-References#reference1) also describes what happens if the value of attribute **depth** is not as large as the image:
 
     If the specified depth is less than the size of the actual graphic, the difference in size is taken 
     off the top of the graphic image.
@@ -540,7 +540,7 @@ Testing confirmed that, when the value of attribute **depth** is less than '5.71
 
 #### Optional Attributes
 
-Attribute **width** is described in the [WGML 4 Reference](#references), in relevant part, in this way:
+Attribute **width** is described in the [WGML 4 Reference](WGML-References#reference1), in relevant part, in this way:
 
     The width attribute allows you to specify the width of the graphic. The attribute value
     page specifies that the graphic will be as wide as the page, even if the document is
@@ -566,9 +566,9 @@ The Open Watcom documents do not, so far as I can tell, use attribute **width**.
 
     SN--093: The GRAPHIC width must be greater than zero
 
-It appears that the values "page" and "column" are superfluous in wgml 4.0: either of them or no value at all are treated as "column" is said to behave in the the [WGML 4 Reference](#references). Except, of course, for the image being cut off, since the image does not appear, this applies to character devices as well as to the PS device.
+It appears that the values "page" and "column" are superfluous in wgml 4.0: either of them or no value at all are treated as "column" is said to behave in the the [WGML 4 Reference](WGML-References#reference1). Except, of course, for the image being cut off, since the image does not appear, this applies to character devices as well as to the PS device.
 
-Attribute **scale** works as documented in the [WGML 4 Reference](#references): it is taken as the numerator of a fraction whose denominator is "100". Thus, if it is omitted, the image is reproduced at full size. If "0" is used, it is passed to the PostScript interpreter, and the image does not appear (the space is still reserved). This error message:
+Attribute **scale** works as documented in the [WGML 4 Reference](WGML-References#reference1): it is taken as the numerator of a fraction whose denominator is "100". Thus, if it is omitted, the image is reproduced at full size. If "0" is used, it is passed to the PostScript interpreter, and the image does not appear (the space is still reserved). This error message:
 
     SN--001: Number is too large or contains invalid characters
 
@@ -582,7 +582,7 @@ The third situation can also be expressed as: the value, taken as a 32-bit signe
 
 For values of attribute **scale** over "100", the image is clipped on the top and right side to the depth and width of the image given to the graphhead macro by the PS interpreter.
 
-Attributes **xoff** and **yoff** are documented this way in the [WGML 4 Reference](#references):
+Attributes **xoff** and **yoff** are documented this way in the [WGML 4 Reference](WGML-References#reference1):
 
     The xoff and yoff attributes specify an offset into the graphic. Some images are saved
     so that they will print in the middle of a blank page. By specifying the amount of space
@@ -704,7 +704,7 @@ Each line in the FIGLIST can be treated as a text line; the entire list can be t
 FONTPAUSE
 ---------
 
-The [WGML 4 Reference](#references) states in section 15.10.3.3 FONTPAUSE Attribute:
+The [WGML 4 Reference](WGML-References#reference1) states in section 15.10.3.3 FONTPAUSE Attribute:
 
     The fontpause attribute specifies a character value which is the 
     font pausing method to be used when switching into the font.
@@ -770,7 +770,7 @@ The situations in which a font switch does not actually occur when called for ar
 FONTSTYLE
 ---------
 
-This block is not documented in the [WGML 4 Reference](#references). As a result, a detailed examination of how it and each of its sub-blocks is used is unavoidable. This may take some time to assemble and organize properly.
+This block is not documented in the [WGML 4 Reference](WGML-References#reference1). As a result, a detailed examination of how it and each of its sub-blocks is used is unavoidable. This may take some time to assemble and organize properly.
 
 ### The STARTVALUE Block
 
@@ -1314,10 +1314,3 @@ Thus, if TOCH1 has non-zero values for both pre\_skip and skip, then skip is alw
 -   Since TOCH6, when displayed in the TOC, is always the lowest level displayed, it's attribute **post\_skip** is always treated as as if the value were "0".
 
 This is quite a mess; finding attribute **skip** being used as if it were attribute **pre\_skip** was a bit of a shock. The key organizing principle appears to be the heading level, that is, which of the Hn tags was used to generate the heading (and so the TOC entry), with H0 being the highest level and H6 the lowest. The default LAYOUT uses indents (literally -- the TOCHn attribute is **indent**) to show these levels, and the behavior probably makes more sense when that is done than it did in the testing, which used a flat structure to keep it as simple as possible.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-

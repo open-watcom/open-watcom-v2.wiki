@@ -31,7 +31,7 @@
 Introduction
 ------------
 
-This page discusses tabbing, a topic not covered in the [WGML 4 Reference](#references) (it does have some error messages that refer to tabs and tabbing; however, the actual use of tab stops is not mentioned and the error messages are used with such control words as TB.)
+This page discusses tabbing, a topic not covered in the [WGML 4 Reference](WGML-References#reference1) (it does have some error messages that refer to tabs and tabbing; however, the actual use of tab stops is not mentioned and the error messages are used with such control words as TB.)
 
 There are three ways to introduce a character into a document which wgml 4.0 will treat as indicating a tab:
 
@@ -139,14 +139,14 @@ Of course, our wgml does not, at least initially, need to reproduce wgml 4.0's o
 
 The Open Watcom document build system does use keyboard tabs; it uses them to format the parameters to the FONT option in various option files. However, that use has already been accomodated in the command option tokenizer. It is not clear that keyboard tabs are used in the document specifications themselves.
 
-If doing nothing works, then our wgml will treat keyboard tabs as if they were wgml tabs. This appears to represent a return to the behavior documented in [Waterloo SCRIPT](#references), under the title "Fill-String Processing", which starts by stating:
+If doing nothing works, then our wgml will treat keyboard tabs as if they were wgml tabs. This appears to represent a return to the behavior documented in [Waterloo SCRIPT](WGML-References#reference3), under the title "Fill-String Processing", which starts by stating:
 
     Tab Characters present in text input lines are expanded by SCRIPT into one or more "fill" 
     characters (blanks, if not specified) to the next defined tab-stop position on the output line. 
 
 This is definitely not happening in wgml 4.0: the "next defined tab-stop position on the output line" is, in fact, being ignored.
 
-It must, however, be admitted that the final example in the discussion of .tr in [Waterloo SCRIPT](#references) contains this note:
+It must, however, be admitted that the final example in the discussion of .tr in [Waterloo SCRIPT](WGML-References#reference3) contains this note:
 
     .TR 05 40
     This is an unsuccessful attempt to remove all TAB characters from the input and replace them 
@@ -155,12 +155,12 @@ It must, however, be admitted that the final example in the discussion of .tr in
 
 And that summarizes the problem neatly: the keyboard tabs are expanded during input processing, and yet they are somehow intended to use the output tab stops, which cannot be located until the text fitting on the output line containing the keyboard tab has been identified. It is, then, possible that the effects shown above existed in Script itself.
 
-This section, then, may turn out to be of use only in updating the [WGML 4 Reference](#references).
+This section, then, may turn out to be of use only in updating the [WGML 4 Reference](WGML-References#reference1).
 
 wgml Tabbing
 ------------
 
-While the [WGML 4 Reference](#references) says nothing about tabs in the context of processing document specfications into documents, the document [Waterloo SCRIPT](#references) has a great deal to say about them. However, [Waterloo SCRIPT](#references) describes an older version of Script, and so is not entirely accurate. For example, it treats 0x05 as the keyboard tab character (and also as the default user-defined tab character); this was, perhaps, true for EBCDIC and/or the mainframes and terminals targeted by this version of Script, but for ASCII-based computers running, say, Windows or OS/2 or Linux or even DOS, the keyboard tab is 0x09, and the default user-defined tab character is 0x09 as well. That this is the case can be seen by looking at the value of the system variables &systb and &systab, which both contain 0x09.
+While the [WGML 4 Reference](WGML-References#reference1) says nothing about tabs in the context of processing document specfications into documents, the document [Waterloo SCRIPT](WGML-References#reference3) has a great deal to say about them. However, [Waterloo SCRIPT](WGML-References#reference3) describes an older version of Script, and so is not entirely accurate. For example, it treats 0x05 as the keyboard tab character (and also as the default user-defined tab character); this was, perhaps, true for EBCDIC and/or the mainframes and terminals targeted by this version of Script, but for ASCII-based computers running, say, Windows or OS/2 or Linux or even DOS, the keyboard tab is 0x09, and the default user-defined tab character is 0x09 as well. That this is the case can be seen by looking at the value of the system variables &systb and &systab, which both contain 0x09.
 
 The effects of wgml tabbing on the output are the same whether "script", "wscript" or "noscript" is in effect. Of course, to be used with "noscript" the device must define an INTRANS block mapping some character to 0x09 and the document LAYOUT must define an input translation prefix character, since control words (such as TI or TB) will be treated as text and so have no effect.
 
@@ -221,7 +221,7 @@ and these do not affect the tab stop positions at all, although they do affect w
 
 Control word IN is the only one used in the Open Watcom documents. It is, however, clear that the wgml tab stops should be stored with values based on a left margin of "0", and then adjusted to the actual margin since that value can change during document processing.
 
-One result of this is that the statement in the document [Waterloo SCRIPT](#references) in the discussions of TB and TP that
+One result of this is that the statement in the document [Waterloo SCRIPT](WGML-References#reference3) in the discussions of TB and TP that
 
     At the start of SCRIPT processing, tab-stop positions are initially defined as 6, 11, 16, ..., 
     and 81. 
@@ -433,7 +433,7 @@ So, user-specified tab stops only replace default tab stops from the first defau
 
 This section discusses the tab stop format. It is intended to provide a conceptual framework for investigating and implements the effects of a tab stop.
 
-The full tab stop format in the document [Waterloo SCRIPT](#references) is quite complicated:
+The full tab stop format in the document [Waterloo SCRIPT](WGML-References#reference3) is quite complicated:
 
     <'string'|char/>n<L|R|C|'char'>: the complete specification of a tab-stop position, including both 
     the fill string or character and the alignment type. Each of the tab-stop positions on the .TB
@@ -485,7 +485,7 @@ Detailed work with the PS device was actually done with a test device using the 
 
 The default tabs do not specify an alignment. This is documented to make them behave as if the alignment was "left". This has been confirmed by many tests.
 
-Alignment "left" behaves exactly as described [above](#User-Specified-Tab-Stops): the text starts at the tab stop position. This is implicit in how the tab stop position is computed, and appears to be what the document [Waterloo SCRIPT](#references) refers to as "left aligning in the standard typewriter fashion", that is "with the character following a tab being placed in the column specified".
+Alignment "left" behaves exactly as described [above](#User-Specified-Tab-Stops): the text starts at the tab stop position. This is implicit in how the tab stop position is computed, and appears to be what the document [Waterloo SCRIPT](WGML-References#reference3) refers to as "left aligning in the standard typewriter fashion", that is "with the character following a tab being placed in the column specified".
 
 Alignment "center" is done by subtracting one-half of the width of the text from the tab stop position used with alignment "left". For a character device, if the width of the text is an odd number, then the mid-point will fall on this position; otherwise, the second half will start at this position. The same computation is used for the PS device, but the mid-point will rarely fall at the start of a character.
 
@@ -520,7 +520,7 @@ The default tabs do not specify a fill character. This is documented to make the
 
 When the fill character is the default space character, the print position is simply set to the desired location. As discussed [here](WGML-Sequencing#Horizontal-Positioning), this may or may not result in space characters being emitted. When the fill character is specified as, for example, '.', then a string of these characters is output controlled by its own text\_chars, that is, as as a unit separate from the text before or the text after the fill characters.
 
-The same algorithm is used for all devices. It is not what might be expected by examining character devices; in fact, the document [Waterloo SCRIPT](#references) describes the algorithm but as being used for fill *strings* rather than fill characters:
+The same algorithm is used for all devices. It is not what might be expected by examining character devices; in fact, the document [Waterloo SCRIPT](WGML-References#reference3) describes the algorithm but as being used for fill *strings* rather than fill characters:
 
     The fill string is propagated in an internal workarea, and the particular column bounds of the 
     tabulation gap are then used to extract the portion required to fill the tabulation gap. For 
@@ -684,7 +684,7 @@ The discussion of wgml 4.0 sequencing behavior found [here](WGML-Sequencing#Insi
 
 ### Tab-based Tables
 
-Implicit in the examples of the use of control word TB in the document [Waterloo SCRIPT](#references) is the ability of user-defined tab stops to create tables.
+Implicit in the examples of the use of control word TB in the document [Waterloo SCRIPT](WGML-References#reference3) is the ability of user-defined tab stops to create tables.
 
 This is easily overlooked because the results shown would be quite expected when concatenation is OFF, but the effects apply even when concatenation is ON.
 
@@ -920,13 +920,4 @@ are found. Examining the output shows that these are treated as normal text line
 
 and convert that to a text\_line as usual, relying on the tabbing implementation to create the "..." bits. An additional tab stop with alignment "right" would be effective in positioning the page number.
 
-And adding documentation of tabbing to the [WGML 4 Reference](#references) should be done at some point.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-
-[Waterloo SCRIPT](https://github.com/open-watcom/open-watcom-v2/blob/master/docs/gml/manuals/script-tso.txt) - Waterloo SCRIPT Version 88.1 (87DEC11) Reference Manual
-
+And adding documentation of tabbing to the [WGML 4 Reference](WGML-References#reference1) should be done at some point.

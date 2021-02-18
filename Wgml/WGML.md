@@ -104,13 +104,13 @@ Preliminary Notes
 
 ### Existing Documentation
 
-The oldest documentation I have found for wgml/gendev is located [here](http://ftp.uga.edu/pub/doc/ids). The document [Waterloo SCRIPT](#references) is the only documentation of most of the control words supported (or not) by wgml. This is for version 88.1, which is dated "87DEC11".
+The oldest documentation I have found for wgml/gendev is located [here](WGML-References#reference4). The document [Waterloo SCRIPT](WGML-References#reference3) is the only documentation of most of the control words supported (or not) by wgml. This is for version 88.1, which is dated "87DEC11".
 
 The other files in that directory with names beginning with "script" document the state of wgml, including how to use various printers, in 1988. While interesting historically, they are not of much (if any) use in understanding and recreating the source for wgml 4.0 and gendev 4.1.
 
-The primary documentation for wgml/gendev is the [WGML 4 Reference](#references), which clearly states that it is based on version 90.1 of Waterloo Script. This document is copyrighted 1992.
+The primary documentation for wgml/gendev is the [WGML 4 Reference](WGML-References#reference1), which clearly states that it is based on version 90.1 of Waterloo Script. This document is copyrighted 1992.
 
-The [WGML 3.33 Update](#references), when installed, includes a README directory with which wgml may be used to create a README document. This document is dated September 1992 and documents several new and changed features of wgml/gendev, which are present in wgml 4.0 and gendev 4.1.
+The [WGML 3.33 Update](WGML-References#reference2), when installed, includes a README directory with which wgml may be used to create a README document. This document is dated September 1992 and documents several new and changed features of wgml/gendev, which are present in wgml 4.0 and gendev 4.1.
 
 In terms of documentation, then, we have three documents which, together, provide a great deal of information about how earlier versions of Script, the GML tags, wgml, and gendev worked. As it happens, most of this information does apply to wgml 4.0 and gendev 4.1, but not all of it. A fair amount of the effort recorded here was expended in determining exactly how gendev 4.1, and then wgml 4.0, actually behaved.
 
@@ -122,17 +122,17 @@ These notes are provided to help clarify some of the terminlogy used in this pro
 
 The entire purpose of gendev is to create and maintain *binary device libraries*. These consist in a set of *binary device files* encoding various :DEVICE, :DRIVER, and :FONT blocks plus the *directory file* "wgmlst.cop". wgml uses this information to produce, from the document specification, an output stream (usually written to a file rather than directly to the device) which will cause the device to produce the document.
 
-On the computers currently targeted by Open Watcom, these binary device libraries take the form of a directory in which the binary device files are found. Examination of the [WGML 4 Reference](#references) suggests that, originally, there was exactly one binary device library, and it used an OS-defined and OS-provided "library" to hold the data.
+On the computers currently targeted by Open Watcom, these binary device libraries take the form of a directory in which the binary device files are found. Examination of the [WGML 4 Reference](WGML-References#reference1) suggests that, originally, there was exactly one binary device library, and it used an OS-defined and OS-provided "library" to hold the data.
 
 Thus, the term "directory file" was originally unambiguous because the term "library" referred to the location of the data. When gendev/wgml were ported to the PC, the term "library" became purely conceptual, and the term "directory" then applied both to the location of the data and (as part of "directory file") to file "wgmlst.cop". In this Wiki, the term "directory file" always refers to the file "wgmlst.cop", and the term "directory" usually refers to a file system directory, but occasional instances where it refers to a "directory file" may yet be found. Corrections to those instances are ongoing.
 
-The extension ".COP" was frequently used where "binary device file" was meant; this is also undergoing correction, and the older useage may be still be found. The reason for this is historic: all of the binary device files available to me, whether in the Open Watcom repository or in the [WGML 3.33 Update](#references), use the extension ".COP". Indeed, the only way to produce a different extension is to provide it as part of the attribute **member\_name** of a :DEVICE, :DRIVER, or :FONT block. Because the natural term to use for a binary file encoding a :DEVICE block is also "binary device file", a more detailed useage is found (and explained) in the discussion of [Device Library Member Files](WGML-Binary-Device-Files#Device-Library-Member-Files).
+The extension ".COP" was frequently used where "binary device file" was meant; this is also undergoing correction, and the older useage may be still be found. The reason for this is historic: all of the binary device files available to me, whether in the Open Watcom repository or in the [WGML 3.33 Update](WGML-References#reference2), use the extension ".COP". Indeed, the only way to produce a different extension is to provide it as part of the attribute **member\_name** of a :DEVICE, :DRIVER, or :FONT block. Because the natural term to use for a binary file encoding a :DEVICE block is also "binary device file", a more detailed useage is found (and explained) in the discussion of [Device Library Member Files](WGML-Binary-Device-Files#Device-Library-Member-Files).
 
 #### Empty Strings and NULL
 
 The term "NULL" is used exclusively to refer to **NULL pointers**.
 
-The term **empty string** is used in place of the term **null string**, which is used in the [WGML 4 Reference](#references), to avoid confusion with the use of NULL. An empty string in a source file has one of two forms:
+The term **empty string** is used in place of the term **null string**, which is used in the [WGML 4 Reference](WGML-References#reference1), to avoid confusion with the use of NULL. An empty string in a source file has one of two forms:
 
     '' or ""
 
@@ -209,7 +209,7 @@ It is not clear if this is a problem or not. It is recorded here simply as somet
 
 ### Note to Big-Endian Implementors
 
-All binary device files available to me, whether part of the Open Watcom documentation build system or of the [WGML 3.33 Update](#references) are little-endian. This is quite obvious when the two-byte and four-byte values in the source files are compared with the values encoded by gendev in the binary files.
+All binary device files available to me, whether part of the Open Watcom documentation build system or of the [WGML 3.33 Update](WGML-References#reference2) are little-endian. This is quite obvious when the two-byte and four-byte values in the source files are compared with the values encoded by gendev in the binary files.
 
 The code itself is also little-endian, since Open Watcom supports (at present) only the little-endian 80x86 processor family. The build system, however, does contain code generators (untouched, I gather from the newsgroup, for 20+ years) for other processors, some of which, I believe, are big-endian.
 
@@ -278,7 +278,7 @@ This is intended to be a list of high-level or summary notes. The links given ab
 2.  When exploring the binary device file format, it was observed that gendev adds new files to the *front* of the list in the directory file. Although only one file of each type (device, driver and font) was added, if this observation holds true, then it means that the file entry order in the directory file is (probably) not important, that is, that neither gendev nor wgml depend on it being in any particular order.
 3.  When multiple files are processed at once (using the :INCLUDE tag) in an empty directory, then if one of the files named in an :INCLUDE tag is not found, no directory file is created: this implies that gendev creates/modifies "wgmlst.cop" after processing the source files and producing the binary device files.
 4.  When exploring the binary file format, it was observed that each file is processed separately: processing a device file *does not* automatically result in the associated driver file and font file(s) being processed (unless, of course, the :INCLUDE tag is used to produce this result).
-5.  When exploring both :DEVICE blocks and :DRIVER blocks, several cases of items mentioned in the [WGML 4 Reference](#references) were found to have been dropped or altered as shown by the by the README file produceable from the [WGML 3.33 Update](#references). The implication is that the documentation is for a version *prior to version 3.33* and that we do not have documentation for version 4.1 of gendev or version 4.0 of wgml.
+5.  When exploring both :DEVICE blocks and :DRIVER blocks, several cases of items mentioned in the [WGML 4 Reference](WGML-References#reference1) were found to have been dropped or altered as shown by the by the README file produceable from the [WGML 3.33 Update](WGML-References#reference2). The implication is that the documentation is for a version *prior to version 3.33* and that we do not have documentation for version 4.1 of gendev or version 4.0 of wgml.
 6.  When exploring the device file format, it became clear that the 3.33 and 4.1 versions do have different limits for some values. Thus, there were some changes between the two versions.
 7.  When exploring the :DEVICEFONT block, it was found that "Sally" in a :DEVICEFONT did not match "Sally" in a :DEFAULTFONT but rather "sally" in the :DEVICEFONT did. The possibility that some, but not all, attribute values must be lower case needs to be examined.
 8.  When exploring both :DEVICE and :DRIVER blocks, as noted on the pages [Device File Blocks](WGML-Device-File-Blocks) and [Driver File Blocks](WGML-Driver-File-Blocks) in various places, gendev 3.33 enforces certain limits that 4.1 does not (the limits themselves are the same for both versions). However, this does not mean that 4.1 actually encodes the larger values: rather, they are allowed to wrap (or GP-fault 4.1). Our version should enforce these limits, just as 3.33 does, since there is no point in allowing out-of-range inputs to be accepted and mis-coded.
@@ -526,7 +526,7 @@ The Open Watcom repository contains only a few devices (WHELP, HELP, PS, TASA, T
 
 At least for Windows and, presumably, OS/2 and Linux, the freely-available GhostScript/GSView program can be used to print PS files to any printer supported by the OS. (Examination of the download page shows several versions for GhostScript, with a variety of available packages, but it appears that binaries for OS/2 as well as 32-bit and 64-bit Windows can be found, not always of the same or the latest version, and that Linux users are expected to make do with source code. GSView shows binaries for OS/2 and both 32-bit and 64-bit Windows and a source code package for Linux users.)
 
-Doing this greatly simplifies the program, albeit at the cost of no longer supporting many of the devices found in the [WGML 3.33 Update](#references). This support can, of course, be added if needed in the future. A list of known restrictions and unsupported devices is given here.
+Doing this greatly simplifies the program, albeit at the cost of no longer supporting many of the devices found in the [WGML 3.33 Update](WGML-References#reference2). This support can, of course, be added if needed in the future. A list of known restrictions and unsupported devices is given here.
 
 Restricting record specifications to those starting with "t:" plus a number removes support for two groups of devices:
 
@@ -640,7 +640,7 @@ copparse.exe will accept "" and treats it the same as an empty string. Our wgml 
 
 #### The Error Message Quandry
 
-The [WGML 4 Reference](#references) lists these error messages for both wgml and gendev:
+The [WGML 4 Reference](WGML-References#reference1) lists these error messages for both wgml and gendev:
 
     LI--001 %s %nis not a library file or a directory
     LI--002 %s %nis incompatible with this version of the library manager
@@ -977,12 +977,3 @@ Functions complying with other standards will be used if no C Standard function 
 Functions specific to Watcom and available for all targets, including Linux, will be used if no standard function exists.
 
 The attempt to smooth out header file discrepancies between Linux and the other targets represented by lhdirect.h/.c will continue as needed. All my code will compile and link for all four targets. Whether it works when executed under Linux is something I cannot verify and so will not concern myself with.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-
-[Waterloo SCRIPT](https://github.com/open-watcom/open-watcom-v2/blob/master/docs/gml/manuals/script-tso.txt) - Waterloo SCRIPT Version 88.1 (87DEC11) Reference Manual
-

@@ -289,7 +289,7 @@ of course, what it *does* uniformly is to hang wgml 4.0.
 
 ### Functions Not Treated Uniformly
 
-As is, in fact, documented in the [WGML 4 Reference](#references), these functions work as expected in the :DEVICE block and are completely ignored (have no effect whatsoever) in the :DRIVER block:
+As is, in fact, documented in the [WGML 4 Reference](WGML-References#reference1), these functions work as expected in the :DEVICE block and are completely ignored (have no effect whatsoever) in the :DRIVER block:
 
     %clear3270()
     %clearPC()
@@ -656,7 +656,7 @@ Device function %pages() returns:
 
 which should be easy enough to implement.
 
-Device function %tab\_width() is documented in the [WGML 4 Reference](#references) Section 15.7.30 TAB\_WIDTH in part as:
+Device function %tab\_width() is documented in the [WGML 4 Reference](WGML-References#reference1) Section 15.7.30 TAB\_WIDTH in part as:
 
     When WATCOM Script/GML uses tabbing to produce white space in a 
     horizontal direction, the result of this device function is a 
@@ -704,7 +704,7 @@ Device function %x\_address() returns:
     -   If the :ABSOLUTEADDRESS block is defined, or if it is not but the :HTAB block is present and defined and used, then the value returned by %x\_address() will reflect the initial horizontal positioning.
     -   As the text\_chars instances are processed, the behavior is essentially the same as above. Of course, some text\_chars instances may be tabbed over because they do not have a :LINEPROC for the current line pass.
 
-Device functions %thickness(), %x\_size(), and %y\_size() are associated with "special symbols" in the [WGML 4 Reference](#references); for example, Section 15.9.14 HLINE Block states in part:
+Device functions %thickness(), %x\_size(), and %y\_size() are associated with "special symbols" in the [WGML 4 Reference](WGML-References#reference1); for example, Section 15.9.14 HLINE Block states in part:
 
     The special symbols %x_size and %thickness are defined prior to 
     processing the hline block.
@@ -772,7 +772,7 @@ Currently, the only "context" is the device function name. This is still better 
 
 ### Output Records
 
-The [WGML 4 Reference](#references) has a lot of information on input records, and some information about output records.
+The [WGML 4 Reference](WGML-References#reference1) has a lot of information on input records, and some information about output records.
 
 Section 15.7.26 RECORDBREAK:
 
@@ -791,7 +791,7 @@ Section 15.9.1.3 REC\_SPEC Attribute:
     device. The attribute value must be a valid record specification 
     (see "Files" on page 281).
 
-It might be thought that page 281 contains an intelligible discussion of record specifications, but this is not the case. For example, no example of a record specification for the "Text" record type is provided, although examples are not hard to find, since this type is used in some drivers. From the driver source files and the examples given in the [WGML 4 Reference](#references), this appears to be the situation:
+It might be thought that page 281 contains an intelligible discussion of record specifications, but this is not the case. For example, no example of a record specification for the "Text" record type is provided, although examples are not hard to find, since this type is used in some drivers. From the driver source files and the examples given in the [WGML 4 Reference](WGML-References#reference1), this appears to be the situation:
 
 -   Record type "Text" is indicated by "t" (source files).
 -   Record type "Fixed" is indicated by "F" (manual) or "f" (source files).
@@ -881,7 +881,7 @@ This section discusses these device functions:
 
 These device functions are documented to return the values of the attributes **page\_depth** and **page\_width** in the :DEVICE block.
 
-The [WGML 4 Reference](#references), in Sections 15.10.1.6 PAGE\_WIDTH Attribute and 15.10.1.7 PAGE\_DEPTH Attribute states that the layout can specify a value smaller than the value of the **page\_width** attribute, and either smaller or larger than the value of the **page\_depth** attribute. It also states:
+The [WGML 4 Reference](WGML-References#reference1), in Sections 15.10.1.6 PAGE\_WIDTH Attribute and 15.10.1.7 PAGE\_DEPTH Attribute states that the layout can specify a value smaller than the value of the **page\_width** attribute, and either smaller or larger than the value of the **page\_depth** attribute. It also states:
 
     If the page depth in the document layout is larger than this value,
     WATCOM Script/GML will produce one document page over several of 
@@ -912,7 +912,7 @@ This section discusses these functions:
 
     %getnumsymbol() %getstrsymbol() %setsymbol()
 
-The only documentation of these functions is in the README file produceable from the [WGML 3.33 Update](#references):
+The only documentation of these functions is in the README file produceable from the [WGML 3.33 Update](WGML-References#reference2):
 
     %getstrsymbol(p1) - returns the string value of the symbol passed
     %getnumsymbol(p1) - returns the number value of the symbol passed 
@@ -926,7 +926,7 @@ One consequence of this is that a function block like this:
 
 will produce a result of "0", since the numeric parameter is treated as providing no value for the symbol at all, just as an empty string is.
 
-Symbols are documented, in several locations, in the [WGML 4 Reference](#references). The focus here is on how the device functions affected actually work. This is a broader topic than it may appear to be initially.
+Symbols are documented, in several locations, in the [WGML 4 Reference](WGML-References#reference1). The focus here is on how the device functions affected actually work. This is a broader topic than it may appear to be initially.
 
 First, some terminology:
 
@@ -938,7 +938,7 @@ The general situation is quite clear:
 -   A symbol defined in a document specification can be accessed in a device library file.
 -   A symbol defined in a device library file can be accessed in a document specification.
 
-There are, however, some restrictions on the general situation. For example, consider this statement from the [WGML 4 Reference](#references):
+There are, however, some restrictions on the general situation. For example, consider this statement from the [WGML 4 Reference](WGML-References#reference1):
 
     If an asterisk is specified immediately before the symbol name (ie 
     symbol=’*prodname’ or &*prodname.), then the symbol is local. Local 
@@ -946,7 +946,7 @@ There are, however, some restrictions on the general situation. For example, con
     they are defined. If an undefined local symbol is referenced in a 
     macro, it is replaced with an empty value.
 
-Now we have "local" symbols and, by tradition if not by usage in the [WGML 4 Reference](#references), "global" symbols.
+Now we have "local" symbols and, by tradition if not by usage in the [WGML 4 Reference](WGML-References#reference1), "global" symbols.
 
 Testing shows this:
 
@@ -957,7 +957,7 @@ Testing shows this:
     SN--073: For the symbol '*devtestsym'
              The character '*' is not valid
 
-This reflects a general pattern: gendev 4.1 does not check symbol names for validity, but wgml 4.0 enforces the rules given in the [WGML 4 Reference](#references).
+This reflects a general pattern: gendev 4.1 does not check symbol names for validity, but wgml 4.0 enforces the rules given in the [WGML 4 Reference](WGML-References#reference1).
 
 -   If a "local" symbol (one starting with "\*") is used with device functions %getnumsymbol() and %getstrsymbol(), then neither gendev 4.1 nor wgml 4.0 objects in any way; however, even if the document specification has defined such a symbol, its value is not available to the device library file.
 
@@ -965,7 +965,7 @@ So, the net result is that the general situation only applies to *global* symbol
 
 Some uses of some symbols are very strange and explored elsewhere; thus, the symbols **date** and **time** are explored [here](#Systemic-Functions) because of their alleged relation to device functions %date() and %time().
 
-The [WGML 4 Reference](#references), in Section 8.6 Symbolic Substitution, contains this paragraph:
+The [WGML 4 Reference](WGML-References#reference1), in Section 8.6 Symbolic Substitution, contains this paragraph:
 
     The symbol name should not have a length greater than ten 
     characters, and may only contain letters, numbers, and the 
@@ -1015,7 +1015,7 @@ This section discusses these functions:
 
 They are "systemic" in the sense that they return a value that, by default, is established independently of the document specification, device library, or command line.
 
-The [WGML 4 Reference](#references) Section 15.7.8 DATE describes device function %date() in this way:
+The [WGML 4 Reference](WGML-References#reference1) Section 15.7.8 DATE describes device function %date() in this way:
 
     The result of this device function is a character value 
     representing the current date. If the symbol &date is defined, the 
@@ -1110,7 +1110,7 @@ and this related topic:
 
 all of which relate to text output.
 
-The [WGML 4 Reference](#references) provides some information on two of these device functions:
+The [WGML 4 Reference](WGML-References#reference1) provides some information on two of these device functions:
 
 Section 15.7.20 IMAGE
 
@@ -1138,7 +1138,7 @@ Testing to determine which font's :OUTTRANS table was used with %text() in the :
 
 Although the very name of device function %textpass(), and the appearance of (output-tranlated) text in the output file would suggest that %textpass() actually translates and outputs text, this turns out not to be quite true. When :FONTSTYLE "plain" was implemented explicitly with a :LINEPROC 1 block :STARTVALUE block containing not only a %textpass() but also with %image(':') preceding %textpass() and %image(';') following it, it turned out that the entire :STARTVALUE block is interpreted before any text output appears; that is, ":;" appeared before the text for that text segment appeared.
 
-So, if %textpass() were documented in the [WGML 4 Reference](#references) (which it is not), this is what might be found:
+So, if %textpass() were documented in the [WGML 4 Reference](WGML-References#reference1) (which it is not), this is what might be found:
 
     This device function takes no parameter. This device function 
     tells wgml that the current segment of document text is to be
@@ -1304,7 +1304,7 @@ This section discusses the effects of these device functions:
 
 As noted [here](WGML-Device-Function-Language#textpass-ulineoff-and-ulineon), these functions can only appear in certain places.
 
-The effect of %ulineon() and %ulineoff() is reminiscent of the behavior documented in the [WGML 4 Reference](#references) for the keyword font styles "underline/uline" and "underscore/uscore".
+The effect of %ulineon() and %ulineoff() is reminiscent of the behavior documented in the [WGML 4 Reference](WGML-References#reference1) for the keyword font styles "underline/uline" and "underscore/uscore".
 
 The examples that follow are based on these conditions:
 
@@ -1408,7 +1408,7 @@ This section gathers together those device functions that fall into no other cat
 
 #### %cancel() Implementation
 
-The [WGML 4 Reference](#references), section 15.7.5 CANCEL, has this to say about device function %cancel():
+The [WGML 4 Reference](WGML-References#reference1), section 15.7.5 CANCEL, has this to say about device function %cancel():
 
     Some devices may cancel more than one operation with a single 
     control sequence. For example, some devices may stop underlining 
@@ -1532,7 +1532,7 @@ The device function itself was implemented to ignore its parameter and invoke fb
 
 #### %flushpage() Implementation
 
-The [WGML 4 Reference](#references), section 15.7.12 FLUSHPAGE, has this to say about device function %flushpage():
+The [WGML 4 Reference](WGML-References#reference1), section 15.7.12 FLUSHPAGE, has this to say about device function %flushpage():
 
     This device function causes WATCOM Script/GML to flush the current 
     page to the output device. The page flush is obtained by printing 
@@ -1637,10 +1637,3 @@ However, the problem in wgml 4.0 at least may be related to bad coding on the pa
 This device function was originally implemented to overcome gendev 4.1's mistake and extract the parameter. Unfortunately, it turned out that, if that parameter itself has a parameter, the offset to the parameter's parameter will be wrong. Since it is not possible to correct for this without adding a great deal of code to the existing functions, this device function now uses the offset provided. This will cause "FF" to be picked up as a byte code, and that will trigger an error message, since it is out-of-bounds. This is certainly better than the looping seen in wgml 4.0!
 
 The C Library function sleep() was used to implement its functionality. Before the implementation was changed to work similarly to all the others (and so to fail because of gendev 4.1's mistake), it was tested and does work as intended.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-

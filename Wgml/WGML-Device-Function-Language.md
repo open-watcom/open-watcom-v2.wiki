@@ -58,7 +58,7 @@ However, considered by itself, this page will do much more than document a part 
 -   a description of the language they form: how they are grouped, how they interact, how they can be used; and
 -   a description of the compiled form of these functions.
 
-All of the statements made here were confirmed by actual test. Many of them match statements made in the [WGML 4 Reference](#references) or the README file produceable from the [WGML 3.33 Update](#references) and should be taken as confirming the documentation, not as new discoveries. Those which contradict the documentation or which provide information not included in the documentation are new discoveries.
+All of the statements made here were confirmed by actual test. Many of them match statements made in the [WGML 4 Reference](WGML-References#reference1) or the README file produceable from the [WGML 3.33 Update](WGML-References#reference2) and should be taken as confirming the documentation, not as new discoveries. Those which contradict the documentation or which provide information not included in the documentation are new discoveries.
 
 Definitions
 -----------
@@ -126,7 +126,7 @@ Some device functions have similar names and are occasionally referred to as a g
 Device Function List
 --------------------
 
-The device functions given in the [WGML 4 Reference](#references) are:
+The device functions given in the [WGML 4 Reference](WGML-References#reference1) are:
 
     %add() %binary1() %binary2() %binary4() %cancel() %clear3270() 
     %clearPC() %date() %decimal() %default_width() %divide()
@@ -137,7 +137,7 @@ The device functions given in the [WGML 4 Reference](#references) are:
     %tab_width() %text() %thickness() %time() %wait() %wgml_header()
     %x_address() %x_size() %y_address() %y_size()
 
-The additional device functions given in the README file produceable from the [WGML 3.33 Update](#references) are:
+The additional device functions given in the README file produceable from the [WGML 3.33 Update](WGML-References#reference2) are:
 
     %endif() %getnumsymbol() %getstrsymbol() %ifeqn() %ifeqs() %ifnen()
     %ifnes() %lower() %setsymbol()
@@ -167,11 +167,11 @@ I am using (or abusing) the term "grammar" to refer to all aspects of the source
 
 ### Available Documentation
 
-The [WGML 4 Reference](#references) provides basic information about the device functions it documents.
+The [WGML 4 Reference](WGML-References#reference1) provides basic information about the device functions it documents.
 
-The README file produceable from the [WGML 3.33 Update](#references) provides one-line descriptions of the additional device functions it lists.
+The README file produceable from the [WGML 3.33 Update](WGML-References#reference2) provides one-line descriptions of the additional device functions it lists.
 
-Additional sources of documentation do exist. The first source consists of error messages listed in The [WGML 4 Reference](#references). The second source consists of :CMT. lines in the various source files available to me.
+Additional sources of documentation do exist. The first source consists of error messages listed in The [WGML 4 Reference](WGML-References#reference1). The second source consists of :CMT. lines in the various source files available to me.
 
 ### Orthography
 
@@ -248,7 +248,7 @@ It is, of course, true that rules 8 and 9 may reflect the fact that none of the 
 
 ### Device Function Types
 
-The [WGML 4 Reference](#references) distinguishes two types of device functions with respect to whether or not they directly produce output to the device:
+The [WGML 4 Reference](WGML-References#reference1) distinguishes two types of device functions with respect to whether or not they directly produce output to the device:
 
     The result of some device functions will be used as final values
     for the sequence being defined. A final value is sent directly to
@@ -287,7 +287,7 @@ which leaves functions without an explicit grouping:
 
 although they could be considered "control functions".
 
-The [WGML 4 Reference](#references) then makes this statement:
+The [WGML 4 Reference](WGML-References#reference1) then makes this statement:
 
     Prior to transmitting the device function sequences to the output 
     device, WATCOM Script/GML translates each character of the sequence 
@@ -311,7 +311,7 @@ Investigation of the Type II device functions suggests these sub-types:
 -   **Type IIc** device functions provide formatting.
 -   **Type IId** device functions do various other things.
 
-To categorize all of the functions, not just those given in the [WGML 4 Reference](#references), I took advantage of the fact that wgml executes the CodeBlocks produced from the :INIT block with the value "start" for the attribute **place** almost immediately, even before looking for the document specification file. wgml can thus be used to produce the output of any device function or combination of device functions allowed in an :INIT block very easily.
+To categorize all of the functions, not just those given in the [WGML 4 Reference](WGML-References#reference1), I took advantage of the fact that wgml executes the CodeBlocks produced from the :INIT block with the value "start" for the attribute **place** almost immediately, even before looking for the document specification file. wgml can thus be used to produce the output of any device function or combination of device functions allowed in an :INIT block very easily.
 
 Starting with a complete list of all device functions, these caused gendev to emit this message:
 
@@ -749,7 +749,7 @@ Although the exact process cannot be reconstructed, it can be conceptualized as 
 
 This preprocessing of literals by gendev extends to several other cases. Note: although all tests were performed with %image(), %text() very likely behaves the same way.
 
-The Type II device function %lower() is documented in the README file produceable from the [WGML 3.33 Update](#references) by the statement "returns the lower case of the string" (where "the string" is its parameter). When the parameter is a literal string, this is actually done by gendev, so that both of these invocations:
+The Type II device function %lower() is documented in the README file produceable from the [WGML 3.33 Update](WGML-References#reference2) by the statement "returns the lower case of the string" (where "the string" is its parameter). When the parameter is a literal string, this is actually done by gendev, so that both of these invocations:
 
     %image(%lower("SUZY"))
     %image("suzy")
@@ -1028,10 +1028,3 @@ Projected Code for wgml
 -----------------------
 
 This section has been moved and reformatted because the output code has advanced far beyond the point reached in this section.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-

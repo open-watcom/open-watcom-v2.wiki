@@ -67,7 +67,7 @@ When gendev and wgml are implemented, it will be necessary to further explore th
 The :INTRANS Block
 ------------------
 
-The description of the :INTRANS block given in the [WGML 4 Reference](#references) is still correct:
+The description of the :INTRANS block given in the [WGML 4 Reference](WGML-References#reference1) is still correct:
 
     :INTRANS.
        font-character input-translation
@@ -148,7 +148,7 @@ The IntransBlock, when present, is part of the [TranslationBlock](WGML-Device-Fi
 The :OUTTRANS Block
 -------------------
 
-The description of the :OUTTRANS block given in [WGML 4 Reference](#references) is still correct:
+The description of the :OUTTRANS block given in [WGML 4 Reference](WGML-References#reference1) is still correct:
 
     :OUTTRANS.
        font-character output-translation
@@ -259,10 +259,3 @@ What happens is that all entries in field **translations** but the last entry fo
 It is unclear why this sort of entry is needed. Since it is four bytes in length, the data area and all affected offsets must be adjusted if the former output-translation had either more or less than 4 bytes, so why not just replace it with the new value? Or remove it entirely and put the new one at the end of the table?
 
 The OuttransBlock, when present, is part of the [TranslationBlock](WGML-Device-File-Blocks#The-TranslationBlock-Structure) (for binary device files) or the [CharacterDescriptionBlock](WGML-Font-File-Blocks#The-CharacterDescriptionBlock-Structure) (for binary font files). It has the structure shown above in either case.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-

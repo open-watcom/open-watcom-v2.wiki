@@ -73,7 +73,7 @@ Testing confirms that, under certain conditions, wgml 4.0 will direct its output
 -   the value of attribute **output\_name** is a device name; or
 -   the value used with command-line option OUTPUT is a device name.
 
-The [WGML 4 Reference](#references) implies that the value of attribute **output\_suffix** must be an empty string for this to happen, but limited testing suggests that it depends on what the operating system will accept: if the device name plus extension is acceptable as a device name, the output goes to a device; if not, it goes to a file. If certainty is desired, then the value of attribute **output\_suffix** should be an empty string. Also, it is probably not a good idea to use a device name as a file name, even if an extension is provided as well.
+The [WGML 4 Reference](WGML-References#reference1) implies that the value of attribute **output\_suffix** must be an empty string for this to happen, but limited testing suggests that it depends on what the operating system will accept: if the device name plus extension is acceptable as a device name, the output goes to a device; if not, it goes to a file. If certainty is desired, then the value of attribute **output\_suffix** should be an empty string. Also, it is probably not a good idea to use a device name as a file name, even if an extension is provided as well.
 
 The numerical attributes all have a minimum value of "0". Negative values are not allowed, producing this error message:
 
@@ -129,7 +129,7 @@ The designators are used to determine which structure is present in the binary f
 The :BOX Block
 --------------
 
-The :BOX block was changed from that shown in [WGML 4 Reference](#references) by the README file produceable from the [WGML 3.33 Update](#references). The current source file format is:
+The :BOX block was changed from that shown in [WGML 4 Reference](WGML-References#reference1) by the README file produceable from the [WGML 3.33 Update](WGML-References#reference2). The current source file format is:
 
     :BOX
        font
@@ -192,7 +192,7 @@ The remaining fields contain the character specified in the corresponding attrib
 The :DEFAULTFONT Block
 ----------------------
 
-The description of the :DEFAULTFONT block given in [WGML 4 Reference](#references) is still correct:
+The description of the :DEFAULTFONT block given in [WGML 4 Reference](WGML-References#reference1) is still correct:
 
     :DEFAULTFONT
        font
@@ -235,7 +235,7 @@ The attributes **font\_height** and **font\_space** are entered in points, of wh
 
 even for $1, which is certainly not too large! These attributes are limited to the range \[0..72\], that is, the attributes can specify a value no larger than 1 inch or the same error message results.
 
-The value of the attribute **fontstyle** is a character string. It does not have to be unique; the same value can be used with more than one :DEFAULTFONT block. It is not restricted to the set of "keyword values" given in [WGML 4 Reference](#references): any string may be used, so long as it does not contain embedded spaces. A string with embedded spaces produces this error message:
+The value of the attribute **fontstyle** is a character string. It does not have to be unique; the same value can be used with more than one :DEFAULTFONT block. It is not restricted to the set of "keyword values" given in [WGML 4 Reference](WGML-References#reference1): any string may be used, so long as it does not contain embedded spaces. A string with embedded spaces produces this error message:
 
     SN--094: Font style name may not contain spaces
 
@@ -303,7 +303,7 @@ This implies that wgml must either access the DefaultFont instances in a way tha
 The :DEVICEFONT Block
 ---------------------
 
-The description of the :DEVICEFONT block given in [WGML 4 Reference](#references) is still correct:
+The description of the :DEVICEFONT block given in [WGML 4 Reference](WGML-References#reference1) is still correct:
 
     :DEVICEFONT
        fontname
@@ -415,7 +415,7 @@ The field **designator** can be used to tell which version of FontAttribute is p
 The :FONTPAUSE Block
 --------------------
 
-Since no :FONTPAUSE blocks occur in any of the available source files, I cannot say that the description of the :FONTPAUSE block given in [WGML 4 Reference](#references) is still correct (it is possible that the block actually has additional new features), but I can say that the description works:
+Since no :FONTPAUSE blocks occur in any of the available source files, I cannot say that the description of the :FONTPAUSE block given in [WGML 4 Reference](WGML-References#reference1) is still correct (it is possible that the block actually has additional new features), but I can say that the description works:
 
     :FONTPAUSE
        type = ’character string’
@@ -482,7 +482,7 @@ The fields **x\_offset** and **y\_offset** encode the attributes **x\_start** an
 The :PAGEOFFSET Block
 ---------------------
 
-This block is not documented in either [WGML 4 Reference](#references) or in the README file produceable from the [WGML 3.33 Update](#references). An error message, SN--079, referencing a missing :ePAGEOFFSET tag, is the only documentation other than :CMT. lines in the existing source files.
+This block is not documented in either [WGML 4 Reference](WGML-References#reference1) or in the README file produceable from the [WGML 3.33 Update](WGML-References#reference2). An error message, SN--079, referencing a missing :ePAGEOFFSET tag, is the only documentation other than :CMT. lines in the existing source files.
 
 This is the format shown in :DEVICE blocks where it is used:
 
@@ -521,7 +521,7 @@ which, as noted above, is the only documentation available.
 The :PAGESTART Block
 --------------------
 
-The description of the :PAGESTART block given in [WGML 4 Reference](#references) is still correct :
+The description of the :PAGESTART block given in [WGML 4 Reference](WGML-References#reference1) is still correct :
 
     :PAGESTART
        x_start
@@ -552,7 +552,7 @@ The attribute **x\_start** is placed in the PagegeometryBlock as the field **x\_
 The :PAUSE Block
 ----------------
 
-The description of the :PAUSE block given in [WGML 4 Reference](#references) is still correct:
+The description of the :PAUSE block given in [WGML 4 Reference](WGML-References#reference1) is still correct:
 
     :PAUSE
        place
@@ -684,7 +684,7 @@ An IntransBlock contains 0x102 bytes. An OuttransBlock contains either 0x102 byt
 The :UNDERSCORE Block
 ---------------------
 
-The description of the :UNDERSCORE block given in the [WGML 4 Reference](#references) is still correct:
+The description of the :UNDERSCORE block given in the [WGML 4 Reference](WGML-References#reference1) is still correct:
 
     :UNDERSCORE
        font
@@ -725,21 +725,14 @@ which is:
 -   the field **underscore\_char** with value "0x5f" (**\_**); and
 -   the four nulls.
 
-This is consistent with the [WGML 4 Reference](#references), which documents the use of "\_" if the block is omitted.
+This is consistent with the [WGML 4 Reference](WGML-References#reference1), which documents the use of "\_" if the block is omitted.
 
-Interestingly, if an empty string is provided for the value of attribute **font**, the same pattern occurs (provided, of course, that "\_" is specified as the value of attribute **underscore\_char**). This suggests the possibility that, if no font is specified for the underscore character, then whatever font is currently in use is used. There are statements in the [WGML 4 Reference](#references) which support this possibility without explicitly confirming it. Unfortunately, those statements appear to be referring to the pre-3.33 version of wgml, not to version 4.0.
+Interestingly, if an empty string is provided for the value of attribute **font**, the same pattern occurs (provided, of course, that "\_" is specified as the value of attribute **underscore\_char**). This suggests the possibility that, if no font is specified for the underscore character, then whatever font is currently in use is used. There are statements in the [WGML 4 Reference](WGML-References#reference1) which support this possibility without explicitly confirming it. Unfortunately, those statements appear to be referring to the pre-3.33 version of wgml, not to version 4.0.
 
 Preliminary testing revealed this interesting facts:
 
 -   Neither "uscore" nor "underscore" is treated by wgml as a built-in font style: if they are to be used, they must be defined in a :FONTSTYLE block. This is probably why :FONTSTYLE blocks exist for "uscore" and "uline" rather than "underscore" and "underline": the former are used with the FONT command-line option, and now they must match a :FONTSTYLE block, while the latter are shown only with :DEFAULTFONT blocks in the manual.
--   The word to be underscored is not printed automatically. Removing the :STARTVALUE block that generates a CodeBlock of type "0x05" does not cause the text to be printed; thus, whatever the value "0x101" discussed [here](WGML-Unknown-Block-Analysis#Provisional-Conclusions) may signify to wgml, it does *not* tell wgml to print the text itself. Removing all interior blocks, that is, reducing the style definition to just the style name, does cause the text to appear -- but it is not underscored. Indeed, there is no indication that any CodeBlocks are executed before or after the emphasized text as such at all (the text in which it is embedded does, of course, show the execution of appropriate CodeBlocks). Part of the investigation of the [Device Function Language](WGML-Device-Function-Language) will involve determining more precisely when and how text is actually printed.
+-   The word to be underscored is not printed automatically. Removing the :STARTVALUE block that generates a CodeBlock of type "0x05" does not cause the text to be printed; thus, whatever the value "0x101" discussed [here](WGML-Device-Function-Notes#Provisional-Conclusions) may signify to wgml, it does *not* tell wgml to print the text itself. Removing all interior blocks, that is, reducing the style definition to just the style name, does cause the text to appear -- but it is not underscored. Indeed, there is no indication that any CodeBlocks are executed before or after the emphasized text as such at all (the text in which it is embedded does, of course, show the execution of appropriate CodeBlocks). Part of the investigation of the [Device Function Language](WGML-Device-Function-Language) will involve determining more precisely when and how text is actually printed.
 -   All of the CodeBlocks from the :FONTSTYLE block appear to be done before the text would be printed (a blank space is seen in the output). It is not clear how this actually works.
 -   Extensive testing of situations where different fonts were and were not specified by the :UNDERSCORE block and the :DEFAULTFONT block involved (easily identifiable if it is the only :DEFAULTFONT block that uses the font style "underscore") showed no indication that the :FONTSWITCH block CodeBlocks are invoked under any (tested) conditions whatsoever. This included using an empty string or a number for the value of attribute **font** in the :UNDERSCORE block as well as specifying a different font name.
 -   However, when the device functions %ulineon() and %unlineoff() were being tested for categorization, a :LINEPROC with %ulineon() in the :STARTVALUE and %ulineoff() in the :ENDVALUE not only resulted in underscores being inserted into the file but also showed the font changing. So, wgml will need to distinguish between an empty string and a numerical value for attribute **font**.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-

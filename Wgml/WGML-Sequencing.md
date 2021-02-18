@@ -415,7 +415,7 @@ And it might be wondered just how necessary that is -- that is, it might be wond
 
 ### Possible Future Research
 
-The [WGML 4 Reference](#references) discusses the various values of the various **place** attributes in terms of when the function blocks are interpreted, and the terminology poses some questions that may need to looked at in the future. Consider this table, where the third column summarizes the event which causes the corresponding block to be interpreted:
+The [WGML 4 Reference](WGML-References#reference1) discusses the various values of the various **place** attributes in terms of when the function blocks are interpreted, and the terminology poses some questions that may need to looked at in the future. Consider this table, where the third column summarizes the event which causes the corresponding block to be interpreted:
 
     Block    Place          Location
     :INIT    START          wgml starts processing the input source
@@ -443,7 +443,7 @@ And it has long been known (see the discussion toward the end of [this](WGML-Dri
 
 So, since the order of events is known, it is not clear that this question needs to be further examined either. Only time will tell how important it is to investigate these issues.
 
-Turning now to DOCUMENT\_PAGE and DEVICE\_PAGE, the distinction between "document page" and "device page" is also a question that may or may not require further study. The [WGML 4 Reference](#references) defines a document page in this way in Section 15.10.2.1 PLACE Attribute:
+Turning now to DOCUMENT\_PAGE and DEVICE\_PAGE, the distinction between "document page" and "device page" is also a question that may or may not require further study. The [WGML 4 Reference](WGML-References#reference1) defines a document page in this way in Section 15.10.2.1 PLACE Attribute:
 
     A document page is the amount of output that WATCOM Script/GML 
     formats for a page in the document. The document page may be 
@@ -550,7 +550,7 @@ The fields in struct text\_chars are used in this way:
 -   **text\_chars.font\_number** contains the number of the available [font](WGML-Fonts#The-wgml-4.0-Font) to be used with the text controlled by this text\_chars instance.
 -   **text\_chars.text** is an array of **length** bytes, which starts with first character in the text controlled by this text\_chars instance.
 
-It might seem that the field **text\_chars.text** could be a pointer into a buffer containing (potentially) the entire text of the document. However, it turned out that isolating each "word" (as the [WGML 4 Reference](#references) puts it) and doing the input translation were inextricably linked, requiring the text to be copied to a different buffer anyway. That being the case, and since each text\_line is a composite of multiple text\_chars instances, it makes more sense to have the "different buffer" be specific to the text\_chars instance rather than separate from it.
+It might seem that the field **text\_chars.text** could be a pointer into a buffer containing (potentially) the entire text of the document. However, it turned out that isolating each "word" (as the [WGML 4 Reference](WGML-References#reference1) puts it) and doing the input translation were inextricably linked, requiring the text to be copied to a different buffer anyway. That being the case, and since each text\_line is a composite of multiple text\_chars instances, it makes more sense to have the "different buffer" be specific to the text\_chars instance rather than separate from it.
 
 Character strings are not used because the input translation mechanism can be used to insert any byte at all, including a null byte, into the text.
 
@@ -586,7 +586,7 @@ First, ".co off" itself with option "script" without tabbing but with justificat
 2.  Inline tags, such as :HP3., in addition to changing the font, end the current input record and start another one: a simple case will produce three text\_chars instances: one containing all text before the phrase, one containing all text in the phrase, and one containing all text after the phrase. Justification does not occur even though more than one text\_chars instance is present in the text\_line.
 3.  It appeared that the end-of-line indicator was treated as a break, and this was said to be the main effect of ".co off". However, considering how the control words work and the way in which an input record is processed, it makes more sense to say that a break occurs at the *start* of each line -- affecting, as all breaks do, the last output text line processed.
 
-Under the same conditions, with option "wscript", this "extension", documented in section "14.3.33 WSCRIPT" of the [WGML 4 Reference](#references), was seen to occur:
+Under the same conditions, with option "wscript", this "extension", documented in section "14.3.33 WSCRIPT" of the [WGML 4 Reference](WGML-References#reference1), was seen to occur:
 
     When .CO OFF is set, lines which exceed the line length are split into two lines.
 
@@ -604,7 +604,7 @@ Blank lines (actually, any blank logical input record) are treated differently:
 -   With option "script", a blank line acts very much like an ".sk" control word: a break occurs and a line is skipped.
 -   With option "wscript", a blank line is ignored. Concatentation continues.
 
-This "extension", documented in section "14.3.33 WSCRIPT" of the [WGML 4 Reference](#references), probably applies:
+This "extension", documented in section "14.3.33 WSCRIPT" of the [WGML 4 Reference](WGML-References#reference1), probably applies:
 
     Extra blanks between words are suppressed in concatenate mode.
 
@@ -889,7 +889,7 @@ The value returned by device function %pages() must not be altered when a new de
 
 #### :NEWPAGE and :PAUSE
 
-The [WGML 4 Reference](#references) states in section 15.10.2 PAUSE Block (in part):
+The [WGML 4 Reference](WGML-References#reference1) states in section 15.10.2 PAUSE Block (in part):
 
     DOCUMENT_PAGE
 
@@ -1402,7 +1402,7 @@ The :FONTSTYLE sub-blocks were included because including them in this sequence
 
 ### Evaluating Function Blocks
 
-The [WGML 4 Reference](#references) states in part in Section 15.9.11.2 STARTVALUE Section:
+The [WGML 4 Reference](WGML-References#reference1) states in part in Section 15.9.11.2 STARTVALUE Section:
 
     When a switch between two fonts is necessary, the startvalue 
     sections of the two fonts are evaluated. The font switch is only 
@@ -1475,10 +1475,3 @@ This method of evaluation, by avoiding actually interpreting the blocks, also av
 When the character provided by the :UNDERSCORE block is used with device functions %ulineon() and %ulineoff(), then, as noted [here](#TheLINEPROC-Block-With-ulineonulineoff) if a font name is given for use with the underscore character, then the font switch sequence changes: the last step of the switch-to method, the interpretation of the :FONTSTYLE block :STARTVALUE block, does *not* occur.
 
 Since all known devices use the default :UNDERSCORE block, and so use the current font for the underscore characters, this has not been implemented in our wgml, as it is not needed.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-

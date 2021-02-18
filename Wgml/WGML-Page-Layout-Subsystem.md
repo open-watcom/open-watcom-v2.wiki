@@ -88,7 +88,7 @@ The parenthesized values in the last column are the defaults placed in the binar
 
 These values must interact with any number of wgml tags dealing with headers, footers, pagination, and so forth. All of this will need to be explored in some way.
 
-The :PAGEADDRESS block is documented in the [WGML 4 Reference](#references) Section 15.9.12 thusly:
+The :PAGEADDRESS block is documented in the [WGML 4 Reference](WGML-References#reference1) Section 15.9.12 thusly:
 
     As text is placed on the output page, the X and Y components of the 
     address are adjusted to make a new address. With some output 
@@ -132,14 +132,14 @@ is suggestive, but hardly complete -- and some of the uses of the attributes of 
 Lines and Columns
 -----------------
 
-Vertical and horizontal space is measured in many different ways in wgml 4.0, as shown in the [WGML 4 Reference](#references) and the document [Waterloo SCRIPT](#references). Most of these are absolute: inch, millimeter, centimeter, cicero, pica. Others vary by font or device.
+Vertical and horizontal space is measured in many different ways in wgml 4.0, as shown in the [WGML 4 Reference](WGML-References#reference1) and the document [Waterloo SCRIPT](WGML-References#reference3). Most of these are absolute: inch, millimeter, centimeter, cicero, pica. Others vary by font or device.
 
-The "Em" unit, in the document [Waterloo SCRIPT](#references), is described this way:
+The "Em" unit, in the document [Waterloo SCRIPT](WGML-References#reference3), is described this way:
 
     [T]he "Em" unit is the character width of one blank character. It is the same as a pure numeric 
     argument.
 
-In the [WGML 4 Reference](#references), it has apparently become three different units:
+In the [WGML 4 Reference](WGML-References#reference1), it has apparently become three different units:
 
 -   Characters, described as:
 
@@ -183,7 +183,7 @@ and the relative units are:
 
 "Characters" and "pure numeric argument" are one and the same, and are discussed in the next section.
 
-As is usually the case with wgml 4.0 and gendev 4.1, although the [WGML 4 Reference](#references) shows the units are shown in all capital letters, each letter can be upper or lower case: thus, in addition to "CM", wgml 4.0 also accepts "cM", "Cm", and "cm".
+As is usually the case with wgml 4.0 and gendev 4.1, although the [WGML 4 Reference](WGML-References#reference1) shows the units are shown in all capital letters, each letter can be upper or lower case: thus, in addition to "CM", wgml 4.0 also accepts "cM", "Cm", and "cm".
 
 wgml 4.0 imposes restrictions on the number of characters that can be used to specify the value. Here is a table summarizing them:
 
@@ -223,7 +223,7 @@ Limited testing shows what the various units actually represent:
 -   Units CM (centimeters), I (inches), and MM (millimeters) represent exactly what their names imply, converted to horizontal or vertical base units. One CM is taken to be 0.39374 I; one MM is taken to be 0.0394 I. These are not quite the values given on the <a href="http://www.digitaldutch.com/unitconverter/" class="external text" title="http://www.digitaldutch.com/unitconverter/">Web</a>, although they are very close to them.
 -   Unit DV (device units) represents horizontal or vertical base units directly. While this makes it device-dependent and so limited since it would have very different results with, say, the PS device than it would with the WHELP device, still, if a document is intended for use only with PS, it would allow very precise positioning of the various document elements. Although decimals are allowed, they are ignored, even when the value is rounded: '5.9DV' always produces the value "5". Rounding will affect negative values: '-5.9DV' produces the value "-4" when rounded.
 -   Unit M (ems) represents the value given (no decimals allowed, as stated above) multiplied by either the width of the character "M" in horizontal base units (for horizontal distances) or the line height in vertical base units (for vertical distances). Vertical distances are also multiplied by the line spacing (single-space, double-space and so on). The actual values are documented to be dependent on the current font.
--   Units C (ciceros) and P (picas) are described in the [WGML 4 Reference](#references) in the same way, yet wgml 4.0 produces different results for C than for P. Some insight can be found on <a href="http://en.wikipedia.org/wiki/Pica_(typography)" class="external text" title="http://en.wikipedia.org/wiki/Pica_(typography)">WikiPedia</a>: the pica is based on the English inch and the cicero is based on the French inch. A third pica, based on "the Anglo-Saxon compromise foot of 1959" is said to be the "contemporary computer pica". Use of a spreadsheet and multiple data points, however, shows that wgml 4.0 is doing something a bit different:
+-   Units C (ciceros) and P (picas) are described in the [WGML 4 Reference](WGML-References#reference1) in the same way, yet wgml 4.0 produces different results for C than for P. Some insight can be found on <a href="http://en.wikipedia.org/wiki/Pica_(typography)" class="external text" title="http://en.wikipedia.org/wiki/Pica_(typography)">WikiPedia</a>: the pica is based on the English inch and the cicero is based on the French inch. A third pica, based on "the Anglo-Saxon compromise foot of 1959" is said to be the "contemporary computer pica". Use of a spreadsheet and multiple data points, however, shows that wgml 4.0 is doing something a bit different:
     -   The number of picas is multiplied by 0.1663, presumably producing the value in inches.
     -   The number of ciceros is multiplied by 0.1776, presumably producing the value in inches.
     -   The resulting value is then multiplied by the number of base units per inch.
@@ -248,9 +248,9 @@ This pretty clearly matches the description of "Character" quoted above. It seem
 
 Control word TB accepts only integers (or expressions) to designate tab stops, not horizontal measurements based on units. This may be why it works differently, whether that is deliberate or a result of coding the computation of tabs separately from that for horizontal space measurements in general. Since control word BX does respond to the CPINCH command-line option, and since control words TB and BX tend to be used together to form boxed text, boxes which work with the default CPI value will not look right unless the value for CPI is "10". Indeed, testing with "CPI 20" on a sample [box](WGML-Drawing-Boxes#The-bx-Control_Word) with the PS device shows that even the horizontal lines bounding the box are not drawn correctly with "CPI 20": they are shifted slightly, but visibly, to the right. This restricts effective use of the BX command to documents produced with CPI 10, which seems to be inconsistent with allowing the CPI to vary at all.
 
-The vertical space units, in the document [Waterloo SCRIPT](#references), are described identically to the horizontal space units. In particular, "the character width of one blank character" is said to be the meaning of a pure numeric argument when vertical spacing is being specified.
+The vertical space units, in the document [Waterloo SCRIPT](WGML-References#reference3), are described identically to the horizontal space units. In particular, "the character width of one blank character" is said to be the meaning of a pure numeric argument when vertical spacing is being specified.
 
-In the [WGML 4 Reference](#references), these notes modify the descriptions given above:
+In the [WGML 4 Reference](WGML-References#reference1), these notes modify the descriptions given above:
 
     A vertical space unit is specified in the same way as a horizontal space unit. An EM space 
     specifies the number of lines, the height of a line determined by the current font, adjusted for 
@@ -330,7 +330,7 @@ For a device with 10 horizontal base units and 10 vertical base units per inch, 
 
 keeping in mind that the negative rounding shown only applies to tag attribute values.
 
-This has been tested with and found to apply to all attributes of wgml tags which take a vertical or horizontal space measurement -- whether they are used in a LAYOUT section, in the text of the document specification, or even in a letter. It has also been tested with all control words described in the document [Waterloo SCRIPT](#references) which take horizontal or vertical values.
+This has been tested with and found to apply to all attributes of wgml tags which take a vertical or horizontal space measurement -- whether they are used in a LAYOUT section, in the text of the document specification, or even in a letter. It has also been tested with all control words described in the document [Waterloo SCRIPT](WGML-References#reference3) which take horizontal or vertical values.
 
 The results of this testing can be summarized as follows:
 
@@ -592,7 +592,7 @@ Computation of the left starting position also required adjustment to use the fi
 
 ### Option BIND and Attribute **binding**
 
-Command-line option BIND is documented in the [WGML 4 Reference](#references) section 14.3.2 in this way:
+Command-line option BIND is documented in the [WGML 4 Reference](WGML-References#reference1) section 14.3.2 in this way:
 
     The two option values specify the default page margin values for the odd and even 
     pages. If the value for even margin is not specified, the first value applies to both odd
@@ -600,7 +600,7 @@ Command-line option BIND is documented in the [WGML 4 Reference](#references) se
 
 However, in wgml 4.0, the value of BIND appears to have only one use: triggering various error messages. It has no effect on either margin of any page seen in testing. It is most certainly *not* used as a "default page margin", if only because the default layout specifies a left margin. Overriding that default with the value of "0" for the attribute **left\_margin** of the PAGE block in the LAYOUT block produces a left margin based on "0" regardless of any values used with command-line option BIND.
 
-Attribute **binding** of the DEFAULT block in the LAYOUT, in contrast, *is* used to modify both the left and right margins of some pages (identified as "odd numbered") but not others, as stated in the [WGML 4 Reference](#references). It was not seen triggering any error messages in testing, even when both margins were far to the right of the right edge of the page.
+Attribute **binding** of the DEFAULT block in the LAYOUT, in contrast, *is* used to modify both the left and right margins of some pages (identified as "odd numbered") but not others, as stated in the [WGML 4 Reference](WGML-References#reference1). It was not seen triggering any error messages in testing, even when both margins were far to the right of the right edge of the page.
 
 Command-line option BIND does not appear to be used in building the Open Watcom documents. The attribute **binding** is explitly set to 0 at all occurrences except for mspslay.gml in directory wgmlref, where a line setting it to '0.25i' is commented out.
 
@@ -954,7 +954,7 @@ There are several types of vertical line skips used in wgml 4.0 (the terms used 
 
 It is possible that others exist but have not yet been identified. The attributes, which apply to many tags in the LAYOUT section, will be treated as part of the "element" which a give tag in the LAYOUT section describes. On the page, this means that the skip (to the extent that it is used) will precede or follow whatever that element produces in the output file. To a great extent, this section is about the conditions under which, and the extent to which, a skip is actually used in producing the output file.
 
-The [WGML 4 Reference](#references) distinguishes pre-skip, pre-top-skip, and post-skip in this way:
+The [WGML 4 Reference](WGML-References#reference1) distinguishes pre-skip, pre-top-skip, and post-skip in this way:
 
 -   Attribute **post\_skip** follows the element, but is ignored at the end of the page.
 -   Attribute **pre\_skip** precedes the element, but is ignored at the top of the page.
@@ -966,7 +966,7 @@ It also describes int-skip in this way:
 
 -   Attribute **skip** is used between repeated instances of those elements using it.
 
-Nothing is said about how sk-skip and sp-skip are treated, although the [Waterloo SCRIPT](#references) document does explain how they worked in Script 88.1.
+Nothing is said about how sk-skip and sp-skip are treated, although the [Waterloo SCRIPT](WGML-References#reference3) document does explain how they worked in Script 88.1.
 
 Nor is anything said about how pre-skip and pre-top-skip interact. This might seem either superfluous or obvious; that is, it might be thought that one of these conditions applied:
 
@@ -1030,7 +1030,7 @@ When the value of attribute **spacing** is greater than "1", it is the value giv
 
 with the value "2" for the relevant attribute **spacing**, the skip used would be "6".
 
-This behavior differs from what is documentated in the [Waterloo SCRIPT](#references) document in these ways:
+This behavior differs from what is documentated in the [Waterloo SCRIPT](WGML-References#reference3) document in these ways:
 
 -   The same rules apply when "C" or "COND" is present; that is, this operand has no effect.
 -   For the subsequent non-banner elements, SK and SP do not behave identically.
@@ -1260,7 +1260,7 @@ Similarly, with the PS device, when blank lines occur in the middle of a page, w
 Vertical Line Spacing
 ---------------------
 
-This section discusses how the value of attribute **spacing** of several tags in the LAYOUT section is used. The [WGML 4 Reference](#references) describes the use of these attributes in this way:
+This section discusses how the value of attribute **spacing** of several tags in the LAYOUT section is used. The [WGML 4 Reference](WGML-References#reference1) describes the use of these attributes in this way:
 
     This attribute accepts a positive integer number. The spacing
     determines the number of blank lines that are output between text
@@ -1336,12 +1336,3 @@ Within a section, a page is "full" when the main part of the page is full, that 
 However, at the end of a section (including the end of the document) there will be no more elements from the document specification until the new section starts (at the end of the document, there won't be any more at all). A page is "full" in this situation as long as *any* element, for *any* part of the page or last column, is still deferred.
 
 Thus, if multiple FIGs with place TOP and width PAGE are placed in a short document section, enough pages containing the banners and exactly one such FIG will be produced at the end of that section. This is most obvious when the next section forces a new page; when it does not, preliminary testing suggests that multiple "pages" may be combined into one. Clearly, this point requires more investigation.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-
-[Waterloo SCRIPT](https://github.com/open-watcom/open-watcom-v2/blob/master/docs/gml/manuals/script-tso.txt) - Waterloo SCRIPT Version 88.1 (87DEC11) Reference Manual
-

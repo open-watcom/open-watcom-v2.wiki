@@ -33,14 +33,14 @@
 Introduction
 ------------
 
-The [WGML 4 Reference](#references) uses the term "font" in several different contexts:
+The [WGML 4 Reference](WGML-References#reference1) uses the term "font" in several different contexts:
 
 -   The :FONT block, which is said to "define" a font.
 -   The :DEVICEFONT block.
 -   The :DEFAULTFONT block.
 -   The :FONTPAUSE block.
 -   The :FONTSWITCH block.
--   The :FONTSTYLE block (not actually in the [WGML 4 Reference](#references), but clearly related).
+-   The :FONTSTYLE block (not actually in the [WGML 4 Reference](WGML-References#reference1), but clearly related).
 -   The FONT command-line option.
 -   A set of available or selected fonts.
 
@@ -48,7 +48,7 @@ The question, then, is: just what is a "font" in wgml 4.0?
 
 ### The :DEFAULTFONT Block
 
-The [WGML 4 Reference](#references) Tutorial, in section 3.2.6 Selecting Device Information, has this informative statement:
+The [WGML 4 Reference](WGML-References#reference1) Tutorial, in section 3.2.6 Selecting Device Information, has this informative statement:
 
     The set of fonts define the character sets and their attributes 
     used to produce the text in the document. The fonts numbered zero 
@@ -70,7 +70,7 @@ always have the value shown as a number and are normally described as:
 
 Every device is required to provide a :DEFAULTFONT block with the value "0" for its **font** attribute.
 
-The [WGML 4 Reference](#references) Section 14.3.9 FONT states:
+The [WGML 4 Reference](WGML-References#reference1) Section 14.3.9 FONT states:
 
     The specified font-number is assigned a particular font. The font 
     numbers zero through three correspond to the highlight-phrase 
@@ -86,9 +86,9 @@ The [WGML 4 Reference](#references) Section 14.3.9 FONT states:
     font. If the font attribute is not specified, the attribute PLAIN 
     is set. 
 
-This refers to an "attribute" because the [WGML 4 Reference](#references) predates the :FONTSTYLE block. For wgml 4.0, the font-attribute value must name a :FONTSTYLE block.
+This refers to an "attribute" because the [WGML 4 Reference](WGML-References#reference1) predates the :FONTSTYLE block. For wgml 4.0, the font-attribute value must name a :FONTSTYLE block.
 
-In the context of the device library, the [WGML 4 Reference](#references) Section 15.10.7 BOX Block describes the attribute **font** in part this way:
+In the context of the device library, the [WGML 4 Reference](WGML-References#reference1) Section 15.10.7 BOX Block describes the attribute **font** in part this way:
 
     The font attribute may be either a non-negative integer number or a 
     character value. If a number is specified, the font of the box will 
@@ -110,7 +110,7 @@ But it does not quite work, and the proof of that is the result of exploring the
 
 ### Multiple :FONTVALUE Block Instances
 
-The [WGML 4 Reference](#references), in Section 15.9.2.3 FONTVALUE Section states, in part:
+The [WGML 4 Reference](WGML-References#reference1), in Section 15.9.2.3 FONTVALUE Section states, in part:
 
     WATCOM Script/GML selects the fonts being used in the document. For 
     each of the selected fonts, the fontvalue section is evaluated. 
@@ -159,13 +159,13 @@ They cannot be a font\_style and a font\_height because a font\_space of one sor
 
 -   If there are three additional values, then, of course, they are the font\_style, font\_space, and font\_height, in that order.
 
-The font\_space may be entered as "0" (or, as seen in the Open Watcom document build option files, ".0" or as an empty string,"''" (which is documented in the [WGML 4 Reference](#references). Either produces a font\_space of "0" and allows the next value to be interpreted as the font\_height.
+The font\_space may be entered as "0" (or, as seen in the Open Watcom document build option files, ".0" or as an empty string,"''" (which is documented in the [WGML 4 Reference](WGML-References#reference1). Either produces a font\_space of "0" and allows the next value to be interpreted as the font\_height.
 
 ### Non-contiguous Font Numbers
 
 Nothing forces the font numbers to be contiguous; gaps can be introduced in the source file, as discussed [here](WGML-Device-File-Blocks#TheDEFAULTFONT-Block), and also by the font-number values used with command-line option [FONT](#The-FONT-Command-Line-Option). This is not, however, how they are intended to be used.
 
-The [WGML 4 Reference](#references) states in many locations that
+The [WGML 4 Reference](WGML-References#reference1) states in many locations that
 
     If a font number is used for which no font has been defined, 
     WATCOM Script/GML will use font zero.
@@ -232,7 +232,7 @@ The field **outtrans** points to the correct table specified by an :OUTTRANS blo
 
 The field **default\_width** is computed as explained [below](#Computing-the-Default-Width). It may or may not contain the same value as the attribute char\_width. If this wgml\_font is being created from a BoxBlock or an UnderscoreBlock, then this field will have the value "1".
 
-The field **em\_base** contain the width, in horizontal\_base\_units, of the character capital M ("M"), which is the basis for the Horizontal Space Unit and "Em", as stated in section 8.2 of the [WGML 4 Reference](#references).
+The field **em\_base** contain the width, in horizontal\_base\_units, of the character capital M ("M"), which is the basis for the Horizontal Space Unit and "Em", as stated in section 8.2 of the [WGML 4 Reference](WGML-References#reference1).
 
 The field **font\_height** contains the value of the field **DefaultFont.font\_height**, or the FONT command-line option value "font-height", or the value "0" if this wgml\_font is being created from a BoxBlock or an UnderscoreBlock or no other value was specified.
 
@@ -252,7 +252,7 @@ It is, of course, at the point that the wgml\_font instances are created that an
 
 #### Computing Line Heights
 
-This section attempts to relate the material in several sections of the [WGML 4 Reference](#references) (15.7.13 FONT\_HEIGHT, 15.7.14 FONT\_SPACE, 15.7.21 LINE\_HEIGHT, 15.7.22 LINE\_SPACE, 15.8.1.4 LINE\_HEIGHT Attribute, 15.8.1.5 LINE\_SPACE Attribute, 15.8.1.6 SCALE\_BASIS Attribute, 15.10.1.9 VERTICAL\_BASE\_UNITS Attribute, 15.10.4.3 FONT\_HEIGHT Attribute, and 15.10.4.4 FONT\_SPACE Attribute) and the documented relation of 72 points per inch produces to the actual behavior of wgml 4.0 so that it can be duplicated by our wgml when the array of wgml fonts (that is, the array of "available fonts") is initialized during the loading of the binary device library.
+This section attempts to relate the material in several sections of the [WGML 4 Reference](WGML-References#reference1) (15.7.13 FONT\_HEIGHT, 15.7.14 FONT\_SPACE, 15.7.21 LINE\_HEIGHT, 15.7.22 LINE\_SPACE, 15.8.1.4 LINE\_HEIGHT Attribute, 15.8.1.5 LINE\_SPACE Attribute, 15.8.1.6 SCALE\_BASIS Attribute, 15.10.1.9 VERTICAL\_BASE\_UNITS Attribute, 15.10.4.3 FONT\_HEIGHT Attribute, and 15.10.4.4 FONT\_SPACE Attribute) and the documented relation of 72 points per inch produces to the actual behavior of wgml 4.0 so that it can be duplicated by our wgml when the array of wgml fonts (that is, the array of "available fonts") is initialized during the loading of the binary device library.
 
 The value of attribute **vertical\_base\_units** is specified in the :DEVICE block; that of attribute **scale\_basis**, if given, is specified in the :FONT block. Neither appears to be altered in any way by wgml 4.0.
 
@@ -351,7 +351,7 @@ Investigation of fonts generated as a result of using a font name with the :BOX 
 
 #### Computing Character Widths
 
-This section, like that [above](#Computing-Line-Heights), attempts to relate the material in several sections of the [WGML 4 Reference](#references) (15.7.10 DEFAULT\_WIDTH, 15.7.13 FONT\_HEIGHT, 15.7.14 FONT\_SPACE, 15.7.21, 15.8.1.6 SCALE\_BASIS Attribute, 15.8.1.9 CHAR\_WIDTH Attribute, 15.10.1.8 HORIZONTAL\_BASE\_UNITS Attribute, 15.10.4.3 FONT\_HEIGHT Attribute, and 15.10.4.4 FONT\_SPACE Attribute) and the documented relation of 72 points per inch produces to the actual behavior of wgml 4.0 so that it can be duplicated by our wgml when the array of wgml fonts (that is, the array of "available fonts") is initialized during the loading of the binary device library.
+This section, like that [above](#Computing-Line-Heights), attempts to relate the material in several sections of the [WGML 4 Reference](WGML-References#reference1) (15.7.10 DEFAULT\_WIDTH, 15.7.13 FONT\_HEIGHT, 15.7.14 FONT\_SPACE, 15.7.21, 15.8.1.6 SCALE\_BASIS Attribute, 15.8.1.9 CHAR\_WIDTH Attribute, 15.10.1.8 HORIZONTAL\_BASE\_UNITS Attribute, 15.10.4.3 FONT\_HEIGHT Attribute, and 15.10.4.4 FONT\_SPACE Attribute) and the documented relation of 72 points per inch produces to the actual behavior of wgml 4.0 so that it can be duplicated by our wgml when the array of wgml fonts (that is, the array of "available fonts") is initialized during the loading of the binary device library.
 
 The explanation of device function %default\_width() provides a useful starting point. It states that
 
@@ -428,11 +428,11 @@ If the font\_height was reduced to "1", then, to four decimal places, each digit
 
 Since the behavior of wgml 4.0 clearly showed that the criterion for rounding up must be greater than 0.06 and less than or equal to 0.11, it must fall within the range of values shown. Further testing placed the point of rounding between .0972 and .1111. In the code, 0.1 is used: values with decimal parts less than 0.1 are left as-is (rounded down); those with decimal parts greater than or equal to 0.1 are incremented (rounded up). Since only one font was investigated, it is possible that further refinement of the rounding criterion will be needed when other fonts come into play,
 
-It is worth observing that, for the PS device, the value of attribute **char\_width** is clearly in scale basis units, while that returned by device function %default\_width() is clearly in horizontal\_base\_units. For the test devices, the value of attribute **char\_width** is clearly in horizontal\_base\_units. This ambiguity is, of course, exactly how the [WGML 4 Reference](#references) describes the situation, and it applies to the :WIDTH table as well.
+It is worth observing that, for the PS device, the value of attribute **char\_width** is clearly in scale basis units, while that returned by device function %default\_width() is clearly in horizontal\_base\_units. For the test devices, the value of attribute **char\_width** is clearly in horizontal\_base\_units. This ambiguity is, of course, exactly how the [WGML 4 Reference](WGML-References#reference1) describes the situation, and it applies to the :WIDTH table as well.
 
 ### Control Words .TI and .TR
 
-This section discusses apparent differences between the descriptions of these control words in the document [Waterloo SCRIPT](#references) and their behavior as observed when investigating their effects on the :INTRANS block and the :OUTTRANS block.
+This section discusses apparent differences between the descriptions of these control words in the document [Waterloo SCRIPT](WGML-References#reference3) and their behavior as observed when investigating their effects on the :INTRANS block and the :OUTTRANS block.
 
 Some items are puzzling but correct: thus, in the discussion of .DC, we read:
 
@@ -474,7 +474,7 @@ produces this error message:
     SC--049: A single character or a two character hexadecimal
              value must be specified
 
-Using "&lt;t|u&gt;" in place of "t|u" does not improve matters. Separating the characters with spaces avoids the error; however, wgml 4.0 treats this as mapping "t" to "t" and "|" to "u", hardly the effect desired. When these control words are added to the [WGML 4 Reference](#references), this variant should be omitted or listed as not supported.
+Using "&lt;t|u&gt;" in place of "t|u" does not improve matters. Separating the characters with spaces avoids the error; however, wgml 4.0 treats this as mapping "t" to "t" and "|" to "u", hardly the effect desired. When these control words are added to the [WGML 4 Reference](WGML-References#reference1), this variant should be omitted or listed as not supported.
 
 The documentation of .TR includes some information on the character translation list, which includes this statement:
 
@@ -530,7 +530,7 @@ Further testing with .TI showed clearly that the input translation table associa
 
 However, the implementation of the merger is actually done by first looking the character up in the table associated with .TI and then, if not found, in the table in the :FONT block and then, if not found, in the table in the :DEVICE block.
 
-This greatly simplifies things: a simple lookup can be used by wgml only when the input translation escape character appears. When to use it would be hard to determine through testing, but, fortunately, the [WGML 4 Reference](#references) clearly states when it is done in Section 8.8 Input Translation:
+This greatly simplifies things: a simple lookup can be used by wgml only when the input translation escape character appears. When to use it would be hard to determine through testing, but, fortunately, the [WGML 4 Reference](WGML-References#reference1) clearly states when it is done in Section 8.8 Input Translation:
 
     Input translation is performed when text is separated into words. 
     The translated character is not examined during these operations, 
@@ -607,7 +607,7 @@ A function has been implemented which takes takes a pointer to one or more chara
 
 ### Font Styles
 
-Because the :FONTSTYLE block is not documented in the [WGML 4 Reference](#references), some notes on how they are used may be appropriate.
+Because the :FONTSTYLE block is not documented in the [WGML 4 Reference](WGML-References#reference1), some notes on how they are used may be appropriate.
 
 Testing confirms that the value of the attribute **type** of the :FONTSTYLE block is matched to either of two items:
 
@@ -626,7 +626,7 @@ These restrictions, found by testing, on the value of the **type** field of the 
 
 Testing shows that the font style name is converted to all-lower-case, at least in :FONTSTYLE blocks.
 
-It is clear from the [WGML 4 Reference](#references) that, prior to version 3.33, wgml used a defined set of keywords for font styles:
+It is clear from the [WGML 4 Reference](WGML-References#reference1) that, prior to version 3.33, wgml used a defined set of keywords for font styles:
 
     in :DEFAULTFONT   in FONT
       PLAIN             PLAIN
@@ -646,12 +646,3 @@ The separation of the document specification from the device library and the pro
 -   The FONT command-line option can be used to change the font style used by a specific document specification with a specific device. This does require that the command lines used with different devices differ.
 
 A specific site, such as the Open Watcom build system, may use only a few devices (WHELP, PS) for all of its output. If the system is elaborate enough (if it uses batch files or make files to select command-line option files for instance), then the command-line options may vary depending on both the device and the document specification to produce the desired use of font styles.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-
-[Waterloo SCRIPT](https://github.com/open-watcom/open-watcom-v2/blob/master/docs/gml/manuals/script-tso.txt) - Waterloo SCRIPT Version 88.1 (87DEC11) Reference Manual
-

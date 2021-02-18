@@ -63,7 +63,7 @@ The binary device file format is used for two distinct purposes:
 1.  To encode :DEVICE, :DRIVER, and :FONT blocks.
 2.  To provide a directory file.
 
-The directory file is used to allow device names of up to 78 characters to be used, even on file systems which restrict file name length (*i.e.*, FAT). The 78-character limit is documented in the [WGML 4 Reference](#references).
+The directory file is used to allow device names of up to 78 characters to be used, even on file systems which restrict file name length (*i.e.*, FAT). The 78-character limit is documented in the [WGML 4 Reference](WGML-References#reference1).
 
 The attributes that are used to build the entries in the directory file are discussed in [Common Attributes](WGML-Common-File-Blocks#Common-Attributes).
 
@@ -88,7 +88,7 @@ The last two cases are distinguishable: struct names start with capital letters,
 
 Many of the discussions of the specifics of the binary device file format include notes on the actual form of the source code accepted by gendev 3.33 and gendev 4.1. This section is intended to summarize common rules discovered governing that form, so that they need not be repeated in each section and sub-section.
 
-All of the statements made here were confirmed by actual test. Many of them match statements made in the [WGML 4 Reference](#references) or the README file produceable from the [WGML 3.33 Update](#references) and should be taken as confirming the documentation, not as new discoveries. Those which contradict the documentation or which provide information not included in the documentation are new discoveries.
+All of the statements made here were confirmed by actual test. Many of them match statements made in the [WGML 4 Reference](WGML-References#reference1) or the README file produceable from the [WGML 3.33 Update](WGML-References#reference2) and should be taken as confirming the documentation, not as new discoveries. Those which contradict the documentation or which provide information not included in the documentation are new discoveries.
 
 #### Block Structure
 
@@ -426,7 +426,7 @@ The discriminator, then, can be treated as a final sanity check: if it is the va
 
 ##### The Source Format
 
-The :DEVICE block was changed from the description in [WGML 4 Reference](#references) by the README file produceable from the [WGML 3.33 Update](#references). The result of this is rather disjointed, so I will be exploring the source file format as well as the binary file format.
+The :DEVICE block was changed from the description in [WGML 4 Reference](WGML-References#reference1) by the README file produceable from the [WGML 3.33 Update](WGML-References#reference2). The result of this is rather disjointed, so I will be exploring the source file format as well as the binary file format.
 
 All of the statements made describing the requirements imposed on the :DEVICE block by gendev were confirmed by actual test. Many of them match statements made in the documentation or the README and should be taken as confirming the documentation, not as new discoveries.
 
@@ -452,7 +452,7 @@ This is the :DEVICE block:
 
 [Device File Blocks](WGML-Device-File-Blocks) uses the tags (or "Attributes") to identify the blocks.
 
-The README documents the removal of the :RULE block, which used the tags :RULE and :eRULE and which is no longer allowed, and the changes to the :BOX block (using the tag :DBOX instead of :BOX, which is confusing since :DBOX is a valid tag used in :DRIVER blocks), but the presence of the :PAGEOFFSET block, :INTRANS block, and :OUTTRANS block is not documented in either the [WGML 4 Reference](#references) or in the wgml 3.33 README as possible blocks inside a :DEVICE block; instead, they were discovered by examining existing source files containing :DEVICE blocks. The structure of the :INTRANS block and of the :OUTTRANS block are documented as part of the :FONT block. The :PAGEOFFSET block is not documented at all (except for an error message for a missing :ePAGEOFFSET tag).
+The README documents the removal of the :RULE block, which used the tags :RULE and :eRULE and which is no longer allowed, and the changes to the :BOX block (using the tag :DBOX instead of :BOX, which is confusing since :DBOX is a valid tag used in :DRIVER blocks), but the presence of the :PAGEOFFSET block, :INTRANS block, and :OUTTRANS block is not documented in either the [WGML 4 Reference](WGML-References#reference1) or in the wgml 3.33 README as possible blocks inside a :DEVICE block; instead, they were discovered by examining existing source files containing :DEVICE blocks. The structure of the :INTRANS block and of the :OUTTRANS block are documented as part of the :FONT block. The :PAGEOFFSET block is not documented at all (except for an error message for a missing :ePAGEOFFSET tag).
 
 These included blocks are required (the error triggered by each if absent is also shown):
 
@@ -677,7 +677,7 @@ This table shows the number of bytes allocated for the cop\_device object, the n
     TERM         2048             686    720
     WHELP        2048             531    560
 
-This table shows the number of bytes allocated for the cop\_device object, the number of bytes actually used, and the size of each binary device file produced by gendev 4.1 from the source files provided in the [WGML 3.33 Update](#references):
+This table shows the number of bytes allocated for the cop\_device object, the number of bytes actually used, and the size of each binary device file produced by gendev 4.1 from the source files provided in the [WGML 3.33 Update](WGML-References#reference2):
 
     Device File:   Allocated   Used    File Size
     ASA             2048             529    560
@@ -707,7 +707,7 @@ The code currently begins by allocating 2048 bytes and then increases the block,
 
 ##### The Source Format
 
-The :DRIVER block was changed from the description in [WGML 4 Reference](#references) by the README file produceable from the [WGML 3.33 Update](#references). The result of this is rather disjointed, so I will be exploring the source file format as well as the binary file format.
+The :DRIVER block was changed from the description in [WGML 4 Reference](WGML-References#reference1) by the README file produceable from the [WGML 3.33 Update](WGML-References#reference2). The result of this is rather disjointed, so I will be exploring the source file format as well as the binary file format.
 
 All of the statements made describing the requirements imposed on the :DRIVER block by gendev were confirmed by actual test. Many of them match statements made in the documentation or the README and should be taken as confirming the documentation, not as new discoveries.
 
@@ -781,7 +781,7 @@ The :FINISH block and the :INIT block can have at most two instances; the others
 
 Extensive tests of block ordering show these results:
 
--   Although the [WGML 4 Reference](#references) states that "\[w\]hen \[the blocks\] are specified, they must be in the order shown in \[the figure showing the structure\]", exhaustive (and exhausting) testing shows that the blocks can, in fact, occur in any order whatsoever, so long as they are all placed after the Attributes.
+-   Although the [WGML 4 Reference](WGML-References#reference1) states that "\[w\]hen \[the blocks\] are specified, they must be in the order shown in \[the figure showing the structure\]", exhaustive (and exhausting) testing shows that the blocks can, in fact, occur in any order whatsoever, so long as they are all placed after the Attributes.
 
 The phrase "any order whatsoever" means exactly what it says:
 
@@ -925,7 +925,7 @@ This table shows the number of bytes allocated for the cop\_driver object, the n
     TERMDRV        2048             325    1600
     WHELPDRV       3072            2586    3920
 
-This table shows the number of bytes allocated for the cop\_driver object, the number of bytes actually used, and the size of each binary driver file produced by gendev 4.1 from the source files provided in the [WGML 3.33 Update](#references):
+This table shows the number of bytes allocated for the cop\_driver object, the number of bytes actually used, and the size of each binary driver file produced by gendev 4.1 from the source files provided in the [WGML 3.33 Update](WGML-References#reference2):
 
     Device File:   Allocated   Used    File Size
     ASADRV         2048             856    1840
@@ -952,7 +952,7 @@ The code currently begins by allocating 2048 bytes and then increases the block,
 
 ##### The Source Format
 
-The :FONT block was changed from the description in [WGML 4 Reference](#references) by the README file produceable from the [WGML 3.33 Update](#references). Although the :FONT block is so simple that the result of this can not really be called "disjointed", I will still be exploring the source file format as well as the binary file format.
+The :FONT block was changed from the description in [WGML 4 Reference](WGML-References#reference1) by the README file produceable from the [WGML 3.33 Update](WGML-References#reference2). Although the :FONT block is so simple that the result of this can not really be called "disjointed", I will still be exploring the source file format as well as the binary file format.
 
 All of the statements made describing the requirements imposed on the :FONT block by gendev were confirmed by actual test. Many of them match statements made in the documentation or the README and should be taken as confirming the documentation, not as new discoveries.
 
@@ -1039,7 +1039,7 @@ This table shows the number of bytes allocated for the cop\_font object, the num
     PSTRI           2048            1089   1120
     PSZAP           2048            1089   1120
 
-This table shows the number of bytes allocated for the cop\_font object, the number of bytes actually used, and the size of each binary font file produced by gendev 4.1 from the source files provided in the [WGML 3.33 Update](#references):
+This table shows the number of bytes allocated for the cop\_font object, the number of bytes actually used, and the size of each binary font file produced by gendev 4.1 from the source files provided in the [WGML 3.33 Update](WGML-References#reference2):
 
     Font File:  Allocated   Used   File Size
     DIAPROP         2048            1076    320
@@ -1461,10 +1461,3 @@ The code currently begins by allocating 2048 bytes and then increases the block,
 ### Padding
 
 All available binary device files (in general, that is, including both directory files and binary member files) have been checked by the research program cfcheck.exe and have a length which is a multiple of 16. This is true for both version 3.33 and version 4.1 files. Whether this is necessary (that is, whether wgml requires it) is not yet known.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-

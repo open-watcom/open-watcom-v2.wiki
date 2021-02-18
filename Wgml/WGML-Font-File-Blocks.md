@@ -21,11 +21,11 @@
 The Attributes
 --------------
 
-The description of the attribtures in the [WGML 4 Reference](#references) is modified by the README file produceable from the [WGML 3.33 Update](#references) with only one note:
+The description of the attribtures in the [WGML 4 Reference](WGML-References#reference1) is modified by the README file produceable from the [WGML 3.33 Update](WGML-References#reference2) with only one note:
 
     The mono_space_width attribute in :FONT has been removed.
 
-All of the other attributes listed in [WGML 4 Reference](#references) were observed in existing :FONT blocks.
+All of the other attributes listed in [WGML 4 Reference](WGML-References#reference1) were observed in existing :FONT blocks.
 
 Thus, the Attributes are:
 
@@ -40,7 +40,7 @@ Thus, the Attributes are:
     scale_max
     char_width
 
-Although the [WGML 4 Reference](#references) states:
+Although the [WGML 4 Reference](WGML-References#reference1) states:
 
     The attributes of the font block must all be specified.
 
@@ -327,7 +327,7 @@ This block is described in [The :OUTTRANS Block](WGML-Common-File-Blocks#TheOUTT
 The :WIDTH Block
 ----------------
 
-The description of the :WIDTH block given in [WGML 4 Reference](#references) is still correct:
+The description of the :WIDTH block given in [WGML 4 Reference](WGML-References#reference1) is still correct:
 
     :WIDTH.
        font-character character-width
@@ -449,10 +449,3 @@ The 4-byte WidthBlock is used under these conditions:
 -   Either the value of the attribute **char\_width** or at least one value of **character\_width** will not fit into a single byte and the value is no greater than 2147483647 (0x7FFFFFFF).
 
 The table is only present when at least one non-empty :WIDTH block is found in the source file. When it is present, entries not listed in any :WIDTH block use the full four-byte value of attribute **char\_width** (which has a maximum value of $7FFFFFFF).
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-

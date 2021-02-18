@@ -104,7 +104,7 @@ Two obvious deductions can be drawn:
 -   An :ABSOLUTEADDRESS block is a prerequisite the other three blocks.
 -   The :HLINE and :VLINE blocks always appear together.
 
-Section "15.9.15 VLINE Block" of the [WGML 4 Reference](#references) describes the intended context of :VLINE in this way:
+Section "15.9.15 VLINE Block" of the [WGML 4 Reference](WGML-References#reference1) describes the intended context of :VLINE in this way:
 
     The special symbols %y_size and %thickness are defined prior to 
     processing the vline block. The symbol %y_size is set to the height 
@@ -1285,10 +1285,3 @@ while wgml 4.0 was producing
 That is, it was merging the first two horizontally-separated lines but not the third.
 
 Actually, looking above, this may not be quite the problem I originally thought it was, and more research will be needed on BX ON versus BX in certain situations. This behavior might even be correct, in the sense of resulting naturally from the difference between BX and BX ON.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-

@@ -49,7 +49,7 @@ This page concerns search paths in wgml and gendev. As such, it will explore sev
 Documented Search Paths
 -----------------------
 
-This is what the [WGML 4 Reference](#references) has to say:
+This is what the [WGML 4 Reference](WGML-References#reference1) has to say:
 
 Section 9.55 INCLUDE (wgml) and Section 15.6.2 INCLUDE (gendev):
 
@@ -71,7 +71,7 @@ This defines the intended use of the environment variable GMLINC: it is intended
 
 Note that "include path list" here refers to the contents of GMLINC.
 
-The README file produceable from the [WGML 3.33 Update](#references) has this note relating to this path in section "4.4 New GML Features":
+The README file produceable from the [WGML 3.33 Update](WGML-References#reference2) has this note relating to this path in section "4.4 New GML Features":
 
     The device library is now searched before the DOS PATH 
     when trying to open and include file.
@@ -234,7 +234,7 @@ If we remove the duplicates from the second set, then we have:
     the directories given in GMLINC
     the directories given in PATH
 
-Interestingly, the filenames given on the command lines to gendev and wgml were not mentioned in any section found in the [WGML 4 Reference](#references) by searching on "path". Direct investigation finds this information:
+Interestingly, the filenames given on the command lines to gendev and wgml were not mentioned in any section found in the [WGML 4 Reference](WGML-References#reference1) by searching on "path". Direct investigation finds this information:
 
 Section 14 Running WATCOM Script/GML:
 
@@ -301,7 +301,7 @@ but using "FILE" as an option produces the error:
 
     CL--001: Invalid option in command line
 
-and no gendev command line option for a command file is documented in the [WGML 4 Reference](#references). The implication is that gendev 4.1 does not use user-supplied option files.
+and no gendev command line option for a command file is documented in the [WGML 4 Reference](WGML-References#reference1). The implication is that gendev 4.1 does not use user-supplied option files.
 
 To investigate whether or not gendev 4.1 searches for a file named "default.opt", I first invoked gendev with "( incl", which is documented to cause it to list each file as it is included. The file used had no :INCLUDE statements, but was itself listed when "incl" was given, and not listed when it was not. I then placed the command line into a "default.opt" file in the same directory that gendev 4.1 was invoked in. The results clearly showed that the file was not found, which implies that it is not searched for.
 
@@ -349,7 +349,7 @@ The result shown for wgml/cop using the current directory only appears to be cor
              be that the DOS SET symbol GMLLIB has not been
              correctly set to point to the device library.
 
-which is consistent with this statement in the [WGML 4 Reference](#references):
+which is consistent with this statement in the [WGML 4 Reference](WGML-References#reference1):
 
     To locate the library, WATCOM Script/GML and WATCOM GENDEV
     must have a list of library directories. This list is defined
@@ -359,14 +359,14 @@ This applies not only to the directory file but to the device, driver and font f
 
 The device is also found when GMLLIB does not exist but GMLINC contains the directory of a library the directory file of which contains an entry for the defined name of the device. So the current directory is, in fact, skipped, and not checked automatically. In ow\\docs\\mif\\onebook.mif, the value assigned to GMLINC for the help file build (as opposed to PS) starts with ".;", thus ensuring that the current directory is always searched.
 
-The tag :BINCLUDE was tested with a text binary file and worked as described in the [WGML 4 Reference](#references). The last line was included whether it ended with a newline character or not.
+The tag :BINCLUDE was tested with a text binary file and worked as described in the [WGML 4 Reference](WGML-References#reference1). The last line was included whether it ended with a newline character or not.
 
 The tag :GRAPHIC was tested using the PS device and an EPS graphic file created from a .BMP file. It took a while to get a file that GhostView was happy with:
 
 1.  the :BINCLUDE tag had to be commented out; apparently, the file it included had lines so long that they made the PS invalid;
 2.  the file EZAMBLE.PS had to be (copied to the test directory and) prepended to the output file; otherwise, GhostScript regarded the file as an EPS file.
 
-The second point, however, only applies to the PS device from the [WGML 3.33 Update](#references). When GMLLIB was pointed at ow\\docs\\gml\\syslib, wgml produced a file which GhostView not only recognized as a PS file but which it could convert to a PDF file which Acrobat could display.
+The second point, however, only applies to the PS device from the [WGML 3.33 Update](WGML-References#reference2). When GMLLIB was pointed at ow\\docs\\gml\\syslib, wgml produced a file which GhostView not only recognized as a PS file but which it could convert to a PDF file which Acrobat could display.
 
 The results shown for gendev/source and gendev/include for GMLLIB and PATH are surprising: they suggest that neither GMLLIB nor PATH is searched by gendev for these files.
 
@@ -444,7 +444,7 @@ Note: The DOS version of wgml 4.0, at least, imposes a limit on the length of th
 
 This is the most common use: the search path is followed until a file whose name matches the filename given is found. This will normally be the *first* match, and it will hide any other matches in locations further down the path.
 
-Both gendev and wgml allow the use of multiple extensions. The [WGML 4 Reference](#references) discusses this topic in several locations.
+Both gendev and wgml allow the use of multiple extensions. The [WGML 4 Reference](WGML-References#reference1) discusses this topic in several locations.
 
 To start with, these lists are given of default extensions:
 
@@ -474,7 +474,7 @@ Since the mail-merge/correspondence capabilities of wgml are not being recreated
     FON         font definition source files
     COP         binary device definition files
 
-Using this list, it is possible to make the other statements in the [WGML 4 Reference](#references) clearer.
+Using this list, it is possible to make the other statements in the [WGML 4 Reference](WGML-References#reference1) clearer.
 
 The first source file sought is the one given on the command line:
 
@@ -517,7 +517,7 @@ or
 -   the extension .PCD
 -   the alternate extension (which defaults to .FON)
 
-Although, as shown above, there are at least four ways to include a source file, the only discussions in the [WGML 4 Reference](#references) are for files named by the :INCLUDE tag:
+Although, as shown above, there are at least four ways to include a source file, the only discussions in the [WGML 4 Reference](WGML-References#reference1) are for files named by the :INCLUDE tag:
 
 Section 9.55 INCLUDE:
 
@@ -848,7 +848,7 @@ There are two types of path information that may be prepended to the filename:
 -   an absolute path; and
 -   a relative path.
 
-The [WGML 4 Reference](#references) does not address this issue, nor does the README file produceable from the [WGML 3.33 Update](#references). This leaves testing as the only source of information.
+The [WGML 4 Reference](WGML-References#reference1) does not address this issue, nor does the README file produceable from the [WGML 3.33 Update](WGML-References#reference2). This leaves testing as the only source of information.
 
 These are the file types discussed [here](#Search-Targets) whose filenames can include path information:
 
@@ -902,7 +902,7 @@ It is, of course, hardly possible at present to be certain about the meaning of 
 
 It is not possible to both implement the search procedures as documented and to replicate the behavior of wgml 4.0 and gendev 4.1, for these are not consistent with each other. It might be helpful to build a model of how wgml was originally used. This model is, of course, speculative.
 
-If the non-PC sections of the [WGML 4 Reference](#references) and such documents as [Waterloo SCRIPT](#references) are considered, then it becomes apparent that, originally, wgml and gendev were intended to be used on IBM VM/CMS and DEC VAX/VMS computers. In the IBM VM/CMS environment, GMLLIB was not an environment variable, but the name of something called a "MACLIB", or, alternately, was created with the "MACLIB" command. The same applies to the DEC VAX/VMS environment, except that the command used was "LIBRARY". The net effect was that there could only be one device library, and its *name* was GMLLIB.
+If the non-PC sections of the [WGML 4 Reference](WGML-References#reference1) and such documents as [Waterloo SCRIPT](WGML-References#reference3) are considered, then it becomes apparent that, originally, wgml and gendev were intended to be used on IBM VM/CMS and DEC VAX/VMS computers. In the IBM VM/CMS environment, GMLLIB was not an environment variable, but the name of something called a "MACLIB", or, alternately, was created with the "MACLIB" command. The same applies to the DEC VAX/VMS environment, except that the command used was "LIBRARY". The net effect was that there could only be one device library, and its *name* was GMLLIB.
 
 When wgml and gendev were ported to the PC, GMLLIB became an environment variable giving the dirctory of the device library. This immediately created the possibility of having *more than one* device library, since an environment variable can list several directories.
 
@@ -927,12 +927,3 @@ The issue of filenames which do contain path information is currently handled qu
 3.  If def\_path is not empty, and the filename sought does not have an absolute path, search the def\_path first and any relative path given as part of the filename.
 4.  In terms of the existing code, this can be done by creating directory\_list object(s) containing the path(s) to be used, either instead of (wgml) or before (gendev) the normal search pattern.
 5.  If absolute paths are always followed, then identifying filenames incorporating them and searching only that path for only that filename separately from the rest of the code might be an easy simplification.
-
-### References
-
-[WGML 4 Reference](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) - WATCOM Script/GML V4 Tutorial and Reference Manual
-
-[WGML 3.33 Update](http://www.openwatcom.org/ftp/devel/wgml33.zip) - WATCOM Script/GML V3.33 Beta 1992, PC Installation Disk
-
-[Waterloo SCRIPT](https://github.com/open-watcom/open-watcom-v2/blob/master/docs/gml/manuals/script-tso.txt) - Waterloo SCRIPT Version 88.1 (87DEC11) Reference Manual
-
