@@ -1,4 +1,4 @@
-<details><summary>Table of Contents</summary><h3>
+<h1><details><summary>Table of Contents</summary><h3>
 
 - [Justification](#Justification)
 - [Apologia](#Apologia)
