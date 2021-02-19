@@ -1,5 +1,4 @@
-#
-<details><summary>Table of Contents</summary>
+<details><h1><summary>Table of Contents</summary></h1>
 
 - [Justification](#Justification)
 - [Apologia](#Apologia)
@@ -52,6 +51,7 @@
   - [Safer C](#Safer-C)
   - [Which Functions to Use](#Which-Functions-to-Use)
 </details>
+#
 
 Justification
 -------------
