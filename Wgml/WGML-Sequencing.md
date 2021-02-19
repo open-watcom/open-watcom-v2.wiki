@@ -526,7 +526,7 @@ through this procedure:
 5.  If justification is to be done, do it now.
 6.  Output the text line to the device.
 
-Additional insights into the layout procedure can be found [here](#Insights-Into-wgml-4.0-Layout).
+Additional insights into the layout procedure can be found [here](#Insights-Into-wgml-40-Layout).
 
 Devices that do not define the :ABSOLUTEADDRESS block should have the same value for wgml\_font field **line\_height** in each wgml\_font instance and in the text\_line field as well. As noted [here](#:ABSOLUTEADDRESS-andNEWLINE), this condition is satisfied by WHELP, and, given the complexity reflected [here](WGML#NEWLINE-and-Varying-Line-Heights), imposing it greatly simplifies the implementation.
 

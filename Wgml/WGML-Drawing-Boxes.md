@@ -923,7 +923,7 @@ There are, of course, many other options possible, all of which the layout code 
 Text Line Formatting
 --------------------
 
-While exploring how text lines were output by wgml 4.0, boxing was tested using each of control word BX and tags FIG and IXHEAD. This produced results which turned out to be more generally applicable, and which are discussed to a very limited extent [here](WGML-Sequencing#Insights-Into-wgml-4.0-Layout); however, this section will accumulate more details as they are discovered.
+While exploring how text lines were output by wgml 4.0, boxing was tested using each of control word BX and tags FIG and IXHEAD. This produced results which turned out to be more generally applicable, and which are discussed to a very limited extent [here](WGML-Sequencing#Insights-Into-wgml-40-Layout); however, this section will accumulate more details as they are discovered.
 
 If the box is drawn using BOX block characters then, whether the box is created by control word BX, tag FIG, or tag IXHEAD, each vertical line BOX block character added to the text is placed in its own text\_chars instance. Horizontal lines containing no spaces are placed in a single text\_chars instance.
 

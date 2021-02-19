@@ -680,7 +680,7 @@ Finally, the case where space characters, but no text, occurs before, between, o
 2.  If enough are placed between two tab characters, then that alone can cause a tab top to be skipped. The number required varies with the alignment of the tab stop involved.
 3.  If placed after the last tab character before the next break, there is no effect.
 
-The discussion of wgml 4.0 sequencing behavior found [here](WGML-Sequencing#Insights-Into-wgml-4.0-Layout) includes some information of tabs, based on observations of default tabs, which may be explained by the rules identified here.
+The discussion of wgml 4.0 sequencing behavior found [here](WGML-Sequencing#Insights-Into-wgml-40-Layout) includes some information of tabs, based on observations of default tabs, which may be explained by the rules identified here.
 
 ### Tab-based Tables
 
@@ -868,7 +868,7 @@ Default tabbing has been implemented. This involved:
 -   implementing a function to handle default tab stops and integrating its invocations into input-text processing
 -   exploring the interaction between default tab stops and overlong words
 
-Note that the last item was not completely implemented, as noted [here](WGML-Sequencing#Insights-Into-wgml-4.0-Layout) (toward the bottom). In retrospect, this was the first sign that tab stop scoping was not as simple as I thought.
+Note that the last item was not completely implemented, as noted [here](WGML-Sequencing#Insights-Into-wgml-40-Layout) (toward the bottom). In retrospect, this was the first sign that tab stop scoping was not as simple as I thought.
 
 User-defined tabs are currently being implemented. This has been done so far:
 
