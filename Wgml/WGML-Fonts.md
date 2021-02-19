@@ -601,7 +601,7 @@ There is only one :WIDTH block in the compiled file, since, as noted [here](WGML
 
 The binary :WIDTH block can be created by gendev 4.1 in various sizes, however, the binary form provided by our parser is always an array of 4-byte values since wgml will have to accomodate 4-byte values and it makes little sense to use more than one size of variable for the same purpose in wgml.
 
-Both the field **width** in the struct [text_chars](WGML-Sequencing#Text-Line-Model) and the fields **em\_base**, **dv\_base**, and **spc\_width** of typedef struct [wgml_font](#The-wgml-4.0-Font) require the use of the :WIDTH block. The material presented [here](#Computing-the-Default-Width) on computing the value returned by device function %default\_width() suggests that this is not necessarily a straightforward operation.
+Both the field **width** in the struct [text_chars](WGML-Sequencing#Text-Line-Model) and the fields **em\_base**, **dv\_base**, and **spc\_width** of typedef struct [wgml_font](#The-wgml-40-Font) require the use of the :WIDTH block. The material presented [here](#Computing-the-Default-Width) on computing the value returned by device function %default\_width() suggests that this is not necessarily a straightforward operation.
 
 A function has been implemented which takes takes a pointer to one or more characters, a count of the number of characters involved, and the number of the wgml\_font involved, and returns the correct result of adding up the values from the :WIDTH table and, if the attribute **scale\_basis** has a non-zero value, converting the result to horizontal base units.
 

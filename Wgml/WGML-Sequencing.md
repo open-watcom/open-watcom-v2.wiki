@@ -547,7 +547,7 @@ The fields in struct text\_chars are used in this way:
 -   **text\_chars.count** contains the number of characters in the text controlled by this text\_chars instance.
 -   **text\_chars.length** contains the number of characters in the buffer allocated by this text\_chars instance.
 -   **text\_chars.type** contains a value from an enum indicating the type of processing to be used with this text\_chars instance. Current values are: "norm", for normal processing; "sub", for subscript processing, and "sup", for superscript processing.
--   **text\_chars.font\_number** contains the number of the available [font](WGML-Fonts#The-wgml-4.0-Font) to be used with the text controlled by this text\_chars instance.
+-   **text\_chars.font\_number** contains the number of the available [font](WGML-Fonts#The-wgml-40-Font) to be used with the text controlled by this text\_chars instance.
 -   **text\_chars.text** is an array of **length** bytes, which starts with first character in the text controlled by this text\_chars instance.
 
 It might seem that the field **text\_chars.text** could be a pointer into a buffer containing (potentially) the entire text of the document. However, it turned out that isolating each "word" (as the [WGML 4 Reference](WGML-References#reference1) puts it) and doing the input translation were inextricably linked, requiring the text to be copied to a different buffer anyway. That being the case, and since each text\_line is a composite of multiple text\_chars instances, it makes more sense to have the "different buffer" be specific to the text\_chars instance rather than separate from it.
@@ -1445,7 +1445,7 @@ Device functions %getnumsymbol()and %getstrsymbol(), when tested in contexts whe
 
 As to the Type I functions, those that do not take parameters clearly cannot behave differently and those that do take parameters take precisely those functions whose presence is indicated by the 21 flags.
 
-Since these evaluations are only done if the same :FONTSWITCH block :STARTVALUE block is used by both the "from" font and the "to" font, and the only difference is the font number (that is, the available [font](WGML-Fonts#The-wgml-4.0-Font) and its related :FONT block), it follows that the only device functions that can differ are those discussed [here](WGML-Device-Function-Notes#Font-Values), each of which is associated with a specific one of the [21 flags](WGML-Driver-File-Blocks#The-Device-Function-Flags):
+Since these evaluations are only done if the same :FONTSWITCH block :STARTVALUE block is used by both the "from" font and the "to" font, and the only difference is the font number (that is, the available [font](WGML-Fonts#The-wgml-40-Font) and its related :FONT block), it follows that the only device functions that can differ are those discussed [here](WGML-Device-Function-Notes#Font-Values), each of which is associated with a specific one of the [21 flags](WGML-Driver-File-Blocks#The-Device-Function-Flags):
 
     Flag   Device Function
     01     %font_outname1()

@@ -742,7 +742,7 @@ This device function returns a value based on the value of the corresponding att
 
     %font_resident() 
 
-This device function returns the value "n" if the value of the attribute was "no", and "y" if it was "yes". Since the value of the attribute **font\_resident** is encoded as a number in the binary file, as discussed [here](WGML-Device-File-Blocks#TheDEVICEFONT-Block), this involves some translation, which is done when the [wgml_font](WGML-Fonts#The-wgml-4.0-Font) instance is initialized.
+This device function returns the value "n" if the value of the attribute was "no", and "y" if it was "yes". Since the value of the attribute **font\_resident** is encoded as a number in the binary file, as discussed [here](WGML-Device-File-Blocks#TheDEVICEFONT-Block), this involves some translation, which is done when the [wgml_font](WGML-Fonts#The-wgml-40-Font) instance is initialized.
 
 The remaining device functions return values that may or may not match the values of the attributes they appear to correspond to:
 
@@ -1507,7 +1507,7 @@ and the actual invocation is
 
     %enterfont(0)
 
-This strongly suggests that it takes a numeric parameter. It's actual *behavior*, however, whether the invocation is implicit or explicit, is to interpret various blocks associated with [available font](WGML-Fonts#The-wgml_4.0_Font) "0":
+This strongly suggests that it takes a numeric parameter. It's actual *behavior*, however, whether the invocation is implicit or explicit, is to interpret various blocks associated with [available font](WGML-Fonts#The-wgml-40-Font) "0":
 
 1.  The :FONTPAUSE block.
 2.  The :FONSTSWITCH block :STARTVALUE block.
