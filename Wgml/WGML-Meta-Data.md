@@ -4,11 +4,11 @@ Table of Contents
 - [Introduction](#Introduction)
 - [Special-Tags](#Special-Tags)
   - [The :CMT. Tag](#TheCMT-Tag)
-  * [Screenshot](#screenshot)
-  * [Installation](#installation)
-        * [OR using Pathogen:](#or-using-pathogen)
-        * [OR using Vundle:](#or-using-vundle)
-  * [License](#license)
+  - [The :INCLUDE. Tag](#TheINCLUDE-Tag)
+- [Designators](#Designators)
+  - [&quot;Count&quot; Fields](#Count-Fields)
+  - [Designators](#Designators-2)
+  - [Related Items](#Related-Items)
 
 <table>
 <colgroup>
