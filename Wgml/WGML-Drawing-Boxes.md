@@ -18,7 +18,7 @@
     - [Box Stack Notes](#Box-Stack-Notes)
     - [Merging Box Lines](#Merging-Box-Lines)
     - [The Default Operand](#The-Default-Operand)
-    - [Operand ON](#Operand-ON-2)
+    - [Operand ON](#Operand-ON-1)
     - [Operand OFF (with column list)](#Operand-OFF-with-column-list)
     - [Operand NEW (and Operand SET)](#Operand-NEW-and-Operand-SET)
   - [Splitting Boxes Drawn By Control Word BX](#Splitting-Boxes-Drawn-By-Control-Word-BX)
