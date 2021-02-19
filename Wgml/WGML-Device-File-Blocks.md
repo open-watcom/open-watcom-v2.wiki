@@ -1,18 +1,18 @@
 <details><summary>Table of Contents</summary>
 
-- [The Attributes](#The-Attributes)
-- [The :BOX Block](#TheBOX-Block)
-- [The :DEFAULTFONT Block](#TheDEFAULTFONT-Block)
-- [The :DEVICEFONT Block](#TheDEVICEFONT-Block)
-- [The FontAttribute Structure](#The-FontAttribute-Structure)
-- [The :FONTPAUSE Block](#TheFONTPAUSE-Block)
-- [The :INTRANS Block](#TheINTRANS-Block)
-- [The :OUTTRANS Block](#TheOUTTRANS-Block)
-- [The PagegeometryBlock Struct](#The-PagegeometryBlock-Struct)
+- [The Attributes](#the-attributes)
+- [The :BOX Block](#the-box-block)
+- [The :DEFAULTFONT Block](#the-defaultfont-block)
+- [The :DEVICEFONT Block](#the-devicefont-block)
+- [The FontAttribute Structure](#the-fontattribute-structure)
+- [The :FONTPAUSE Block](#the-fontpause-block)
+- [The :INTRANS Block](#the-intrans-block)
+- [The :OUTTRANS Block](#the-outtrans-block)
+- [The PagegeometryBlock Struct](#the-pagegeometryblock-struct)
 - [The :PAGEOFFSET Block](#the-pageoffset-block)
 - [The :PAGESTART Block](#the-pagestart-block)
 - [The :PAUSE Block](#the-pause-block)
-- [The TranslationBlock Structure](#The-TranslationBlock-Structure)
+- [The TranslationBlock Structure](#the-translationblock-structure)
 - [The :UNDERSCORE Block](#the-underscore-block)
 </details>
 
