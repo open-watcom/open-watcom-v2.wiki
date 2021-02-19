@@ -51,7 +51,7 @@
   - [Safer C](#Safer-C)
   - [Which Functions to Use](#Which-Functions-to-Use)
 </details>
-
+#
 Justification
 -------------
 
