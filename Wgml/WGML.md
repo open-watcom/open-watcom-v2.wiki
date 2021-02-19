@@ -1,3 +1,5 @@
+<details><summary>C++</summary>
+
 Table of Contents
 =================
 
@@ -51,6 +53,7 @@ Table of Contents
 - [Coding Praxis](#Coding-Praxis)
   - [Safer C](#Safer-C)
   - [Which Functions to Use](#Which-Functions-to-Use)
+</details>
 
 Justification
 -------------
