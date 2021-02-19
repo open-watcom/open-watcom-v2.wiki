@@ -204,6 +204,7 @@ General Road Map
 2.  Recreate wgml, to the extent that it can do what we need it to do.
 3.  Test the our gendev and wgml natively on 32-bit Windows and OS/2, on at least virtual DOS, and natively on DOS and Linux if possible.
 4.  Rework the build system to use our wgml instead of the existing wgml. The existing wgml will, of course, still exist; it just won't be used in the build process.
+> **_OW 2.0:_**  The code needs to work as native 64-bit application on Windows/Linux/OSX.
 
 GENDEV Notes
 ------------
