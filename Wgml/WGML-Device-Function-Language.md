@@ -15,7 +15,7 @@
       - [Memory Protection Faults](#Memory-Protection-Faults)
     - [Binary Output Values](#Binary-Output-Values)
 - [Compiled Form](#Compiled-Form)
-  - [Introduction](#Introduction-2)
+  - [Introduction](#Introduction-1)
   - [Literal Parameters](#Literal-Parameters)
   - [Parameter Blocks](#Parameter-Blocks)
   - [Device Function Code Bytes](#Device-Function-Code-Bytes)
