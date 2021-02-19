@@ -1,33 +1,19 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#The-FunctionsBlock"><span class="tocnumber">2</span> <span class="toctext">The FunctionsBlock</span></a>
-<ul>
-<li><a href="#Common-Features"><span class="tocnumber">2.1</span> <span class="toctext">Common Features</span></a></li>
-<li><a href="#FunctionsBlock-Variant-A"><span class="tocnumber">2.2</span> <span class="toctext">FunctionsBlock Variant A</span></a></li>
-<li><a href="#FunctionsBlock-Variant-B"><span class="tocnumber">2.3</span> <span class="toctext">FunctionsBlock Variant B</span></a></li>
-<li><a href="#FunctionsBlock-Variant-C"><span class="tocnumber">2.4</span> <span class="toctext">FunctionsBlock Variant C</span></a></li>
-<li><a href="#Empty-FunctionsBlocks"><span class="tocnumber">2.5</span> <span class="toctext">Empty FunctionsBlocks</span></a></li>
-</ul></li>
-<li><a href="#The-CodeBlock"><span class="tocnumber">3</span> <span class="toctext">The CodeBlock</span></a>
-<ul>
-<li><a href="#CodeBlock-Structure"><span class="tocnumber">3.1</span> <span class="toctext">CodeBlock Structure</span></a></li>
-<li><a href="#Multiple-CodeBlocks"><span class="tocnumber">3.2</span> <span class="toctext">Multiple CodeBlocks</span></a></li>
-</ul></li>
-<li><a href="#Physical-Limit"><span class="tocnumber">4</span> <span class="toctext">Physical Limit</span></a></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [Introduction](#Introduction)
+- [The FunctionsBlock](#The-FunctionsBlock)
+  - [Common Features](#Common-Features)
+  - [FunctionsBlock Variant A](#FunctionsBlock-Variant-A)
+  - [FunctionsBlock Variant B](#FunctionsBlock-Variant-B)
+  - [FunctionsBlock Variant C](#FunctionsBlock-Variant-C)
+  - [Empty FunctionsBlocks](#Empty-FunctionsBlocks)
+- [The CodeBlock](#The-CodeBlock)
+  - [CodeBlock Structure](#CodeBlock-Structure)
+  - [Multiple CodeBlocks](#Multiple-CodeBlocks)
+- [Physical Limit](#Physical-Limit)
+</details>
+
+#
 Introduction
 ------------
 
