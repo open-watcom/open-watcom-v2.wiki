@@ -314,10 +314,10 @@ There are several items that are not parsed because I do not see a need for them
 
 -   The field **next\_codeblock** discussed in the section on the [binary device](WGML-Binary-Device-Files#The-Binary-Format) file format.
 -   The field **DriverFile.unknown** discussed in the section on the [binary driver](WGML-Binary-Device-Files#The-Binary-Format-2) file format.
--   The fields **ShortFontStyle.unknownCount** and **ShortFontStyle.nulls** discussed in the section on [:FONSTYLE blocks](WGML-Driver-File-Blocks#TheFONTSTYLE-Block).
+-   The fields **ShortFontStyle.unknownCount** and **ShortFontStyle.nulls** discussed in the section on [:FONSTYLE blocks](WGML-Driver-File-Blocks#The-FONTSTYLE-Block).
 -   The [device function flags](WGML-Driver-File-Blocks#The-Device-Function-Flags) used by :FONTSTYLE and :FONTSWITCH blocks.
 -   Several fields in the [CodeBlock structure](WGML-Device-Functions#CodeBlock-Structure).
--   The inversions in field order associated with [:LINEPROC blocks](WGML-Driver-File-Blocks#TheFONTSTYLE-Block).
+-   The inversions in field order associated with [:LINEPROC blocks](WGML-Driver-File-Blocks#The-FONTSTYLE-Block).
 -   The occasional "junk byte" associated with [multiple CodeBlocks](WGML-Device-Functions#Multiple-CodeBlocks).
 -   The [padding](WGML-Binary-Device-Files#Padding) at the end of the binary file.
 
