@@ -1,8 +1,8 @@
 <details><summary>Table of Contents</summary>
 
 - [Introduction](#Introduction)
-- [The Required :BOX Block](#The-RequiredBOX-Block)
-- [The :ABSOLUTEADDRESS, :HLINE, :VLINE, and :DBOX Blocks](#TheABSOLUTEADDRESSHLINEVLINE-andDBOX-Blocks)
+- [The Required :BOX Block](#the-required-box-block)
+- [The :ABSOLUTEADDRESS, :HLINE, :VLINE, and :DBOX Blocks](#the-absoluteaddress-hline-vline-and-dbox-blocks)
 - [Control Word BX](#Control-Word-BX)
   - [Box Scope](#Box-Scope)
   - [The Box Operands](#The-Box-Operands)
