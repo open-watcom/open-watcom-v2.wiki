@@ -2,8 +2,8 @@
 
 - [Introduction](#Introduction)
 - [Common Attributes](#Common-Attributes)
-- [The :INTRANS Block](#TheINTRANS-Block)
-- [The :OUTTRANS Block](#TheOUTTRANS-Block)
+- [The :INTRANS Block](#The-INTRANS-Block)
+- [The :OUTTRANS Block](#The-OUTTRANS-Block)
 </details>
 
 #
@@ -209,7 +209,7 @@ The value of the field **count** is always "0x00".
 
 If the field **table** is treated as an array, then, given the first mapping above, table\['b'\] would be 'c', as would table\['c'\]. The effect is to create an array of 0x100 byte values, each entry in which is equal to its index, and then, for each **font-character**, to place the **input-translation** character into table\[font-character\].
 
-This is identical to the struct used for the [IntransBlock](#TheINTRANS-Block).
+This is identical to the struct used for the [IntransBlock](#The-INTRANS-Block).
 
 If at least one line of the :OUTTRANS block contains more than one character in the **output-translation**, then the corresponding struct in the binary file is:
 
