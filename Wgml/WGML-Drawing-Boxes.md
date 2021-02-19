@@ -52,7 +52,7 @@ This initial version records what is known so far. Additional work is needed and
 The Required :BOX Block
 -----------------------
 
-The [:BOX block](WGML-Device-File-Blocks#TheBOX-Block), which is a required part of the :DEVICE block, defines the line-drawing characters and the font they are to be taken from.
+The [:BOX block](WGML-Device-File-Blocks#The-BOX-Block), which is a required part of the :DEVICE block, defines the line-drawing characters and the font they are to be taken from.
 
 The :ABSOLUTEADDRESS, :HLINE, :VLINE, and :DBOX Blocks
 ------------------------------------------------------
@@ -89,7 +89,7 @@ Section "15.9.15 VLINE Block" of the [WGML 4 Reference](WGML-References#referenc
     current point of the device is set to the top left corner of the 
     line when finished.
 
-In other words, a :VLINE block is expected to draw the line *in an upward direction*. Since a device that does not define :ABSOLUTEADDRESS has no ability to move the print position upwards (negative values of the attribute **skip** of the :NEWLINE block are not allowed, see the discussion [here](WGML-Driver-File-Blocks#TheNEWLINE-Block)), it is not surprising that attempting to use :VLINE without :ABSOLUTEADDRESS causes a problem.
+In other words, a :VLINE block is expected to draw the line *in an upward direction*. Since a device that does not define :ABSOLUTEADDRESS has no ability to move the print position upwards (negative values of the attribute **skip** of the :NEWLINE block are not allowed, see the discussion [here](WGML-Driver-File-Blocks#The-NEWLINE-Block)), it is not surprising that attempting to use :VLINE without :ABSOLUTEADDRESS causes a problem.
 
 An :HLINE block, in contrast, is expected to draw the line from left to right, and so does not require :ABSOLUTEADDRESS -- provided wgml 4.0 always starts it on the correct line and does not attempt to go back up to print out text.
 

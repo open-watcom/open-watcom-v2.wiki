@@ -1,7 +1,7 @@
 <details><summary>Table of Contents</summary>
 
 - [Introduction](#Introduction)
-  - [The :DEFAULTFONT Block](#TheDEFAULTFONT-Block)
+  - [The :DEFAULTFONT Block](#The-DEFAULTFONT-Block)
   - [Multiple :FONTVALUE Block Instances](#MultipleFONTVALUE-Block-Instances)
   - [The FONT Command-Line Option](#The-FONT-Command-Line-Option)
   - [Non-contiguous Font Numbers](#Non-contiguous-Font-Numbers)
@@ -9,9 +9,9 @@
     - [Computing Line Heights](#Computing-Line-Heights)
     - [Computing Character Widths](#Computing-Character-Widths)
   - [Control Words .TI and .TR](#Control-Words-TI-and-TR)
-  - [The :INTRANS Block](#TheINTRANS-Block)
-  - [The :OUTTRANS Block](#TheOUTTRANS-Block)
-  - [The :WIDTH Block](#TheWIDTH-Block)
+  - [The :INTRANS Block](#The-INTRANS-Block)
+  - [The :OUTTRANS Block](#The-OUTTRANS-Block)
+  - [The :WIDTH Block](#The-WIDTH-Block)
   - [Font Styles](#Font-Styles)
 </details>
 
@@ -109,9 +109,9 @@ By using distinctive values for their **font\_out\_name1** attributes and placin
 -   the font named for use in the :UNDERSCORE block, if any; and
 -   the font named for use in the :BOX block, if any.
 
-As discussed [here](WGML-Device-File-Blocks#TheUNDERSCORE-Block), not only is the :UNDERSCORE block itself entirely optional, but the value of its attribute **font** may be a font number or an empty string. The :FONTVALUE blocks, however, are only interpreted using the font for the :UNDERSCORE block if a font name is specified.
+As discussed [here](WGML-Device-File-Blocks#The-UNDERSCORE-Block), not only is the :UNDERSCORE block itself entirely optional, but the value of its attribute **font** may be a font number or an empty string. The :FONTVALUE blocks, however, are only interpreted using the font for the :UNDERSCORE block if a font name is specified.
 
-As discussed [here](WGML-Device-File-Blocks#TheBOX-Block), the :BOX block, which is mandatory, can take either a font name or a font number as the value of its attribute **font**. The :FONTVALUE blocks, however, are only interpreted using the font for the :BOX block if a font name is specified.
+As discussed [here](WGML-Device-File-Blocks#The-BOX-Block), the :BOX block, which is mandatory, can take either a font name or a font number as the value of its attribute **font**. The :FONTVALUE blocks, however, are only interpreted using the font for the :BOX block if a font name is specified.
 
 Using the same font name multiple times showed, first, that the :FONTVALUE blocks are interpreted for each :DEFAULTFONT block, even if the same font name is used in more than one :DEFAULTFONT block. This results in multiple instances with the same font's values being found in the output file.
 
@@ -121,7 +121,7 @@ Using the same font name in both the :UNDERSCORE block and the :BOX block cause 
 
 Modifying the :FONTVALUE blocks to display the value returned by device function %font\_number() showed that, if the :BOX and :UNDERSCORE blocks used different font names and if the :DEFAULTFONT blocks were numbered from "0" through "5", then the :UNDERSCORE block's font was associated with a value of "6" and the :BOX block's font was associated with a value of "7". When both the :BOX and :UNDERSCORE blocks used the same name, it was associated with a value of "6". So, the "selected fonts" consist of the :DEFAULTFONT blocks defined in the :DEVICE block plus a generated :DEFAULTFONT block for each *distinct* font name used with the :BOX or :UNDERSCORE block (if any). In the course of investigating other topics, it became apparent that the font style used for these generated :DEFAULTFONT blocks is "plain".
 
-The reference to :FONTVALUE *blocks* is a reminder that, as discussed [here](WGML-Driver-File-Blocks#TheINIT-Block), these blocks may occur within an :INIT block in any order and in any number, and will be interpreted in the order in which they appear in the :INIT block.
+The reference to :FONTVALUE *blocks* is a reminder that, as discussed [here](WGML-Driver-File-Blocks#The-INIT-Block), these blocks may occur within an :INIT block in any order and in any number, and will be interpreted in the order in which they appear in the :INIT block.
 
 ### The FONT Command-Line Option
 
@@ -149,7 +149,7 @@ The font\_space may be entered as "0" (or, as seen in the Open Watcom document b
 
 ### Non-contiguous Font Numbers
 
-Nothing forces the font numbers to be contiguous; gaps can be introduced in the source file, as discussed [here](WGML-Device-File-Blocks#TheDEFAULTFONT-Block), and also by the font-number values used with command-line option [FONT](#The-FONT-Command-Line-Option). This is not, however, how they are intended to be used.
+Nothing forces the font numbers to be contiguous; gaps can be introduced in the source file, as discussed [here](WGML-Device-File-Blocks#The-DEFAULTFONT-Block), and also by the font-number values used with command-line option [FONT](#The-FONT-Command-Line-Option). This is not, however, how they are intended to be used.
 
 The [WGML 4 Reference](WGML-References#reference1) states in many locations that
 
@@ -443,7 +443,7 @@ On the other hand, if the operand SET is used with no argument, then "the previo
 
 is encountered.
 
-Control word .TR has no effect on the width table: the width used by wgml 4.0 is the width of the *unconverted* character, which may or may not match the width of the character converted to. This issue is discussed in the context of the :OUTTRANS [block](#TheOUTTRANS-Block).
+Control word .TR has no effect on the width table: the width used by wgml 4.0 is the width of the *unconverted* character, which may or may not match the width of the character converted to. This issue is discussed in the context of the :OUTTRANS [block](#The-OUTTRANS-Block).
 
 The strangest statement, which applies to both .TI and .TR, is:
 
@@ -487,7 +487,7 @@ The default was NOTRanslate; however, if TRanslate was specified in the command-
 
 The :INTRANS block poses a problem because there can be two of them; there is also an input translation table associated with command word .TI to consider. This section will start, however, with a discussion of the :INTRANS blocks.
 
-In the source file, multiple :INTRANS blocks can exist but these are consolidated into a single compiled block as discussed [here](WGML-Common-File-Blocks#TheINTRANS-Block). This is not the problem. The problem is that both :DEVICE blocks and :FONT blocks can have an :INTRANS block, and these are not combined in their compiled form, since they are in two different blocks.
+In the source file, multiple :INTRANS blocks can exist but these are consolidated into a single compiled block as discussed [here](WGML-Common-File-Blocks#The-INTRANS-Block). This is not the problem. The problem is that both :DEVICE blocks and :FONT blocks can have an :INTRANS block, and these are not combined in their compiled form, since they are in two different blocks.
 
 To provide a concrete example, consider these :INTRANS blocks, first in the :DEVICE block:
 
@@ -537,7 +537,7 @@ Implementation note: testing with wgml 4.0 in connection with tabbing suggests t
 
 The :OUTTRANS block poses a problem because there can be two of them.
 
-In the source file, multiple :OUTTRANS blocks can exist but these are consolidated into a single compiled block as discussed [here](WGML-Common-File-Blocks#TheOUTTRANS-Block). This is not the problem. The problem is that both :DEVICE blocks and :FONT blocks can have an :OUTTRANS block, and these are not combined in their compiled form, since they are in two different blocks.
+In the source file, multiple :OUTTRANS blocks can exist but these are consolidated into a single compiled block as discussed [here](WGML-Common-File-Blocks#The-OUTTRANS-Block). This is not the problem. The problem is that both :DEVICE blocks and :FONT blocks can have an :OUTTRANS block, and these are not combined in their compiled form, since they are in two different blocks.
 
 To provide a concrete example, consider these :OUTTRANS blocks, first in the :DEVICE block:
 
@@ -583,7 +583,7 @@ The :OUTTRANS blocks take one of two forms in the binary device file; our parser
 
 ### The :WIDTH Block
 
-There is only one :WIDTH block in the compiled file, since, as noted [here](WGML-Font-File-Blocks#TheWIDTH-Block), multiple :WIDTH blocks in the source file are merged into a single block in the compiled file.
+There is only one :WIDTH block in the compiled file, since, as noted [here](WGML-Font-File-Blocks#The-WIDTH-Block), multiple :WIDTH blocks in the source file are merged into a single block in the compiled file.
 
 The binary :WIDTH block can be created by gendev 4.1 in various sizes, however, the binary form provided by our parser is always an array of 4-byte values since wgml will have to accomodate 4-byte values and it makes little sense to use more than one size of variable for the same purpose in wgml.
 
@@ -622,7 +622,7 @@ It is clear from the [WGML 4 Reference](WGML-References#reference1) that, prior 
       UNDERLINE         ULINE
       ULBOLD            ULBOLD
 
-However, it is equally clear from the discussion of the [:UNDERLINE](WGML-Device-File-Blocks#TheUNDERSCORE-Block) block that USCORE, at least, is no longer a keyword and that a :FONTSTYLE for USCORE must be defined if it is to be used.
+However, it is equally clear from the discussion of the [:UNDERLINE](WGML-Device-File-Blocks#The-UNDERSCORE-Block) block that USCORE, at least, is no longer a keyword and that a :FONTSTYLE for USCORE must be defined if it is to be used.
 
 It appears that, with version 3.33, these terms lost their keyword status, and all font styles had to be defined explicitly in the the :DRIVER blocks. Since the forms used with the command-line option FONT were likely to be embedded in existing document build systems, while those associated with the :DEFAULTFONT block were entirely contained in the source files for the binary device library, implementations for the command-line set were provided: USCORE and ULINE but not UNDERSCORE or UNDERLINE.
 

@@ -184,7 +184,7 @@ There are some differences between version 3.33 and version 4.1. This section pr
     For :DBOX, :HLINE, and :VLINE blocks:
         thickness                 (not determined)
 
--   The [:WIDTH block](WGML-Font-File-Blocks#TheWIDTH-Block) comes in two sizes, and the larger size is different in version 3.33 than it is in version 4.1.
+-   The [:WIDTH block](WGML-Font-File-Blocks#The-WIDTH-Block) comes in two sizes, and the larger size is different in version 3.33 than it is in version 4.1.
 
 ### Invariant Order
 
@@ -227,7 +227,7 @@ Attributes with numeric values were located using the decimal equivalents of suc
 
 The remaining unsigned integers are produced by gendev all on its own, so it is not possible to be certain that they are, in fact, unsigned integers. It is, perhaps, a personal bias that I identify these as integers rather than as arrays of bytes. Unless a big-endian version of one or more binary device files appears, it will never be possible to be certain that these identifications are correct.
 
-As each major type of binary device file was analyzed, the corresponding test file was reworked to form a set of test files which could be used with wgml to determine which [CodeBlocks](WGML-Device-Functions#The-CodeBlock-Structure) are invoked at what points in creating the output file. This was used to determine, for those [:INIT blocks](WGML-Driver-File-Blocks#TheINIT-Block) which produce multiple CodeBlocks, the order in which the CodeBlocks are invoked. This led to the interesting discovery that they are invoked by wgml 4.0 in the order given in the source, and that the CodeBlocks encoding :FONTVALUE blocks are invoked multiple times, which, insofar as the struct used for parsing is concerned, meant that each CodeBlock had to be identified as encoding a :VALUE block or a :FONTVALUE block as well as having their order preserved. I expect this sort of investigation to be very helpful when the time comes to produce the output side of wgml.
+As each major type of binary device file was analyzed, the corresponding test file was reworked to form a set of test files which could be used with wgml to determine which [CodeBlocks](WGML-Device-Functions#The-CodeBlock-Structure) are invoked at what points in creating the output file. This was used to determine, for those [:INIT blocks](WGML-Driver-File-Blocks#The-INIT-Block) which produce multiple CodeBlocks, the order in which the CodeBlocks are invoked. This led to the interesting discovery that they are invoked by wgml 4.0 in the order given in the source, and that the CodeBlocks encoding :FONTVALUE blocks are invoked multiple times, which, insofar as the struct used for parsing is concerned, meant that each CodeBlock had to be identified as encoding a :VALUE block or a :FONTVALUE block as well as having their order preserved. I expect this sort of investigation to be very helpful when the time comes to produce the output side of wgml.
 
 Device Library File Formats
 ---------------------------

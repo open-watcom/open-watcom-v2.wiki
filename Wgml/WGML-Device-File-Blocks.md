@@ -308,9 +308,9 @@ The attribute **fontname** is a character string giving the defined name of the 
 
     SN--006: Fontname is too long or is an empty string
 
-The attribute **fontswitch** is a character string giving the name of the [:FONTSWITCH](WGML-Driver-File-Blocks#TheFONTSWITCH-Block) block to use with this font. Since this block is located in a binary driver file, gendev cannot guarantee that it exists. An empty string can be used as the value of this attribute if there is no :FONTSWITCH block associated with this font.
+The attribute **fontswitch** is a character string giving the name of the [:FONTSWITCH](WGML-Driver-File-Blocks#The-FONTSWITCH-Block) block to use with this font. Since this block is located in a binary driver file, gendev cannot guarantee that it exists. An empty string can be used as the value of this attribute if there is no :FONTSWITCH block associated with this font.
 
-The attribute **fontpause** is a character string giving the name of the [:FONTPAUSE](#TheFONTPAUSE-Block) block to use with this font. Since this block is located in the same binary device file, gendev will produce this error message if it is not found:
+The attribute **fontpause** is a character string giving the name of the [:FONTPAUSE](#The-FONTPAUSE-Block) block to use with this font. Since this block is located in the same binary device file, gendev will produce this error message if it is not found:
 
     SN--022: The fontpause in :devicefont has no match in :fontpause. 
 
@@ -433,12 +433,12 @@ The :FONTPAUSE block is the only block in the :DEVICE block which does not have 
 The :INTRANS Block
 ------------------
 
-This block is described in [The :INTRANS Block](WGML-Common-File-Blocks#TheINTRANS-Block).
+This block is described in [The :INTRANS Block](WGML-Common-File-Blocks#The-INTRANS-Block).
 
 The :OUTTRANS Block
 -------------------
 
-This block is described in [The :OUTTRANS Block](WGML-Common-File-Blocks#TheOUTTRANS-Block).
+This block is described in [The :OUTTRANS Block](WGML-Common-File-Blocks#The-OUTTRANS-Block).
 
 The PagegeometryBlock Struct
 ----------------------------
@@ -644,7 +644,7 @@ When an IntransBlock is present, but an OuttransBlock is not, the struct in the 
         IntransBlock intrans;
     };
 
-where IntransBlock is described in [The :INTRANS Block](WGML-Common-File-Blocks#TheINTRANS-Block).
+where IntransBlock is described in [The :INTRANS Block](WGML-Common-File-Blocks#The-INTRANS-Block).
 
 When an OuttransBlock is present, but an IntransBlock is not, the struct in the binary file will be:
 
@@ -656,7 +656,7 @@ When an OuttransBlock is present, but an IntransBlock is not, the struct in the 
         OuttransBlock outtrans;
     };
 
-where OuttransBlock is described in [The :OUTTRANS Block](WGML-Common-File-Blocks#TheOUTTRANS-Block).
+where OuttransBlock is described in [The :OUTTRANS Block](WGML-Common-File-Blocks#The-OUTTRANS-Block).
 
 When both an IntransBlock and an OuttransBlock are present, the struct in the binary file will be:
 

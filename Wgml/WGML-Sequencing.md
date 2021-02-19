@@ -33,7 +33,7 @@
 - [Applying Font Styles](#Applying-Font-Styles)
   - [The First Line Pass Sequence](#The-First-Line-Pass-Sequence)
   - [The Subsequent Line Pass Sequence](#The-Subsequent-Line-Pass-Sequence)
-  - [The :LINEPROC Block With %ulineon()/%ulineoff()](#TheLINEPROC-Block-With-ulineonulineoff)
+  - [The :LINEPROC Block With %ulineon()/%ulineoff()](#The-LINEPROC-Block-With-ulineonulineoff)
   - [Drawing Lines Using Characters](#Drawing-Lines-Using-Characters)
   - [Supplemental Tests](#Supplemental-Tests-1)
   - [Horizontal Positioning](#Horizontal-Positioning)
@@ -411,7 +411,7 @@ A more interesting question is the distinction between "the input source/a sourc
 
 As far as the :PAUSE and :INIT blocks are concerned, the sequencing above suggests a straightforward interpretation: "input" includes everything wgml 4.0 uses to produce the document, including all command line options, while "document" refers to a subset of the "input", that is, the document specification itself.
 
-And it has long been known (see the discussion toward the end of [this](WGML-Driver-File-Blocks#TheFINISH-Block) section) that, if an END :FINISH block is present, any DOCUMENT :FINISH block will be ignored by wgml 4.0 -- which implies that these two events occur at the same time.
+And it has long been known (see the discussion toward the end of [this](WGML-Driver-File-Blocks#The-FINISH-Block) section) that, if an END :FINISH block is present, any DOCUMENT :FINISH block will be ignored by wgml 4.0 -- which implies that these two events occur at the same time.
 
 So, since the order of events is known, it is not clear that this question needs to be further examined either. Only time will tell how important it is to investigate these issues.
 
@@ -1158,7 +1158,7 @@ When the **font** attribute of the :UNDERSCORE block was given an empty string 
 
 Subsequent testing using a third and fourth line pass (with an empty string for the value of the **font** attribute of the :UNDERSCORE block) showed different behavior from that listed above. As noted [here](#The-Subsequent-Line-Pass-Sequence), these passes have some output peculiarities of their own. Since none of this is currently implemented, there is little point in pursuing the details.
 
-No known device defines an :UNDERSCORE block. As documented [here](WGML-Device-File-Blocks#TheUNDERSCORE-Block), the result is that the current font is used. Our wgml currently implements this case only.
+No known device defines an :UNDERSCORE block. As documented [here](WGML-Device-File-Blocks#The-UNDERSCORE-Block), the result is that the current font is used. Our wgml currently implements this case only.
 
 Our wgml does not, however, do so using any of the above behavior. Instead, it does a perfectly normal subsequent line pass but emits underscore characters instead of text at the appropriate point. The underscore characters are preceeded by the :LINEPROC block :STARTWORD block and followed by the :LINEPROC block :ENDWORD block which, for underscoring as opposed to underlining, is necessary to turn underscoring on and off for each word. The only Open Watcom device which actually uses more than one line pass is TASA; and the output to TASA from our wgml and wgml 4.0 appears, so far, to be identical. This can be changed in the future, if any part or parts of the wgml 4.0 behavior turn out to actually be necessary.
 
@@ -1444,6 +1444,6 @@ This method of evaluation, by avoiding actually interpreting the blocks, also av
 
 ### Modified Sequence Used With %ulineon()/%ulineoff()
 
-When the character provided by the :UNDERSCORE block is used with device functions %ulineon() and %ulineoff(), then, as noted [here](#TheLINEPROC-Block-With-ulineonulineoff) if a font name is given for use with the underscore character, then the font switch sequence changes: the last step of the switch-to method, the interpretation of the :FONTSTYLE block :STARTVALUE block, does *not* occur.
+When the character provided by the :UNDERSCORE block is used with device functions %ulineon() and %ulineoff(), then, as noted [here](#The-LINEPROC-Block-With-ulineonulineoff) if a font name is given for use with the underscore character, then the font switch sequence changes: the last step of the switch-to method, the interpretation of the :FONTSTYLE block :STARTVALUE block, does *not* occur.
 
 Since all known devices use the default :UNDERSCORE block, and so use the current font for the underscore characters, this has not been implemented in our wgml, as it is not needed.

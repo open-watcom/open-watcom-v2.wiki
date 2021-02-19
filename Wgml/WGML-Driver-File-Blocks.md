@@ -122,7 +122,7 @@ If no :DBOX block is present in the source file, then the field **functions.coun
 The Device Function Flags
 -------------------------
 
-The [:FONTSTYLE](#TheFONTSTYLE-Block) and [:FONTSWITCH](#TheFONTSWITCH-Block) blocks, when encoded by gendev, include a 21-byte array which, initially, appeared to be composed entirely of nulls, but upon closer examination turned out to consist of 21 flags, each indicating the presence or absence of a specific device function in the enclosed :STARTVALUE block (only).
+The [:FONTSTYLE](#The-FONTSTYLE-Block) and [:FONTSWITCH](#The-FONTSWITCH-Block) blocks, when encoded by gendev, include a 21-byte array which, initially, appeared to be composed entirely of nulls, but upon closer examination turned out to consist of 21 flags, each indicating the presence or absence of a specific device function in the enclosed :STARTVALUE block (only).
 
 Testing has confirmed that flags do not exist for these functions in any other context; specifically:
 
@@ -155,7 +155,7 @@ This table lists the flags by offset and corresponding device function:
     19     %line_space()
     20     %pages()
 
-These flags are not included in the cop\_driver struct provided by the binary device file [subsystem](#TheFONTSTYLE-Block) because they have no obvious utility. Identifying them will allow our gendev to produce them (if necessary) for use with wgml 4.0 and our wgml to use them (once the cop\_driver struct is modified to include them) if that turns out to be necessary for our wgml to reproduce the results of wgml 4.0.
+These flags are not included in the cop\_driver struct provided by the binary device file [subsystem](#The-FONTSTYLE-Block) because they have no obvious utility. Identifying them will allow our gendev to produce them (if necessary) for use with wgml 4.0 and our wgml to use them (once the cop\_driver struct is modified to include them) if that turns out to be necessary for our wgml to reproduce the results of wgml 4.0.
 
 It should be kept in mind that some of these functions (in particular, %font\_outname1()) occur in other contexts (such as the :FONTVALUE block in an :INIT block) without any flag to record its presence, and are processed correctly by wgml 4.0 every time a PostScript or Acrobat version of an Open Watcom document is produced. Thus, the flags are *not* always required for wgml to process the corresponding device function.
 

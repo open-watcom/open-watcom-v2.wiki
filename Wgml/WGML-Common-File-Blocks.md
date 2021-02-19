@@ -32,7 +32,7 @@ If the attribute **defined\_name** is an empty string, then the field **defined\
 -   as the value of the command-line option DEVICE; and
 -   as the value of the attribute **driver\_name** in a :DEVICE block.
 
-The restrictions imposed by gendev on the attributes **font** and **fontname** in all cases except the :UNDERSCORE block made it impossible to verify that an empty string for these attributes would match a font with an empty string for the value of attribute **defined\_name** (see the discussion at the end of [The :UNDERSCORE Block](WGML-Device-File-Blocks#TheUNDERSCORE-Block) for further speculation on the effect of an empty string as the value of attribute **font** in an :UNDERSCORE block).
+The restrictions imposed by gendev on the attributes **font** and **fontname** in all cases except the :UNDERSCORE block made it impossible to verify that an empty string for these attributes would match a font with an empty string for the value of attribute **defined\_name** (see the discussion at the end of [The :UNDERSCORE Block](WGML-Device-File-Blocks#The-UNDERSCORE-Block) for further speculation on the effect of an empty string as the value of attribute **font** in an :UNDERSCORE block).
 
 If the attribute **member\_name** is empty, then a gendev error occurs, so an empty field **member\_name** should never be found.
 

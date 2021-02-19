@@ -78,7 +78,7 @@ This error message also results if these upper limits are exceeded:
 -   For version 3.33 of gendev, for attributes **line\_height**, **line\_space**, and **char\_width**, values above $CCCF.
 -   For version 4.1 of gendev, for all numerical attributes, values above $7FFFFFFF.
 
-If the value of the attribute **char\_width**, in version 3.33, is greater than $FF, then only the lower-order byte will be used in any [WidthBlock](#TheWIDTH-Block). There is, then, no point in version 3.33 in specifying a value larger than $FF for this attribute.
+If the value of the attribute **char\_width**, in version 3.33, is greater than $FF, then only the lower-order byte will be used in any [WidthBlock](#The-WIDTH-Block). There is, then, no point in version 3.33 in specifying a value larger than $FF for this attribute.
 
 Regardless of their order in the source file, the attributes are encoded in the binary file this way:
 
@@ -225,7 +225,7 @@ When an IntransBlock is present, but an OuttransBlock is not and a WidthBlock is
         IntransBlock  intrans;
     };
 
-where IntransBlock is described in [The :INTRANS Block](WGML-Common-File-Blocks#TheINTRANS-Block).
+where IntransBlock is described in [The :INTRANS Block](WGML-Common-File-Blocks#The-INTRANS-Block).
 
 When an OuttransBlock is present, but an IntransBlock is not and a WidthBlock is not, the struct in the binary file will be:
 
@@ -238,7 +238,7 @@ When an OuttransBlock is present, but an IntransBlock is not and a WidthBlock is
         OuttransBlock outtrans;
     };
 
-where OuttransBlock is described in [The :OUTTRANS Block](WGML-Common-File-Blocks#TheOUTTRANS-Block).
+where OuttransBlock is described in [The :OUTTRANS Block](WGML-Common-File-Blocks#The-OUTTRANS-Block).
 
 When a WidthBlock is present, but an IntransBlock is not and an OuttransBlock is not, the struct in the binary file will be:
 
@@ -251,7 +251,7 @@ When a WidthBlock is present, but an IntransBlock is not and an OuttransBlock is
         WidthBlock    width;
     };
 
-The WidthBlock is described in [The :WIDTH Block](#TheWIDTH-Block).
+The WidthBlock is described in [The :WIDTH Block](#The-WIDTH-Block).
 
 When an IntransBlock and an OuttransBlock are present, but a WidthBlock is not present, the struct in the binary file will be:
 
@@ -307,12 +307,12 @@ An IntransBlock contains 0x102 bytes. An OuttransBlock contains either 0x102 byt
 The :INTRANS Block
 ------------------
 
-This block is described in [The :INTRANS Block](WGML-Common-File-Blocks#TheINTRANS-Block).
+This block is described in [The :INTRANS Block](WGML-Common-File-Blocks#The-INTRANS-Block).
 
 The :OUTTRANS Block
 -------------------
 
-This block is described in [The :OUTTRANS Block](WGML-Common-File-Blocks#TheOUTTRANS-Block).
+This block is described in [The :OUTTRANS Block](WGML-Common-File-Blocks#The-OUTTRANS-Block).
 
 The :WIDTH Block
 ----------------
@@ -384,9 +384,9 @@ This struct is used in the binary file for either version:
         uint8_t  table[0x100];
     };
 
-The field **designator** has the same value as the corresponding field in the [IntransBlock](WGML-Common-File-Blocks#TheINTRANS-Block).
+The field **designator** has the same value as the corresponding field in the [IntransBlock](WGML-Common-File-Blocks#The-INTRANS-Block).
 
-The field **count** has the same value as the corresponding field in the [IntransBlock](WGML-Common-File-Blocks#TheINTRANS-Block).
+The field **count** has the same value as the corresponding field in the [IntransBlock](WGML-Common-File-Blocks#The-INTRANS-Block).
 
 The field **table** is an array consisting of 100 bytes, and so this struct will be referred to as the 1-byte WidthBlock.
 
@@ -403,9 +403,9 @@ This struct is used in the binary file for version 3.33 only:
         uint16_t table[0x100];
     };
 
-The field **designator** has the same value as the corresponding field in the [OuttransBlock](WGML-Common-File-Blocks#TheOUTTRANS-Block).
+The field **designator** has the same value as the corresponding field in the [OuttransBlock](WGML-Common-File-Blocks#The-OUTTRANS-Block).
 
-The value of the field **count** is always "0x00", presumably because the WidthBlock has no field **data** as the corresponding struct does in the [OuttransBlock](WGML-Common-File-Blocks#TheOUTTRANS-Block).
+The value of the field **count** is always "0x00", presumably because the WidthBlock has no field **data** as the corresponding struct does in the [OuttransBlock](WGML-Common-File-Blocks#The-OUTTRANS-Block).
 
 The table is an array consisting of 100 pairs of bytes, and so this struct will be referred to as the 2-byte WidthBlock.
 

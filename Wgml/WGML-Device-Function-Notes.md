@@ -691,7 +691,7 @@ This device function returns a value based on the value of the corresponding att
 
     %font_resident() 
 
-This device function returns the value "n" if the value of the attribute was "no", and "y" if it was "yes". Since the value of the attribute **font\_resident** is encoded as a number in the binary file, as discussed [here](WGML-Device-File-Blocks#TheDEVICEFONT-Block), this involves some translation, which is done when the [wgml_font](WGML-Fonts#The-wgml-40-Font) instance is initialized.
+This device function returns the value "n" if the value of the attribute was "no", and "y" if it was "yes". Since the value of the attribute **font\_resident** is encoded as a number in the binary file, as discussed [here](WGML-Device-File-Blocks#The-DEVICEFONT-Block), this involves some translation, which is done when the [wgml_font](WGML-Fonts#The-wgml-40-Font) instance is initialized.
 
 The remaining device functions return values that may or may not match the values of the attributes they appear to correspond to:
 
@@ -782,7 +782,7 @@ When used in a :DRIVER block, the observed behavior is consistent with the devic
 
 From the material quoted above, it is clear that the use of device function %recordbreak() in the various function blocks will depend on the requirements of the device. The record length will also depend on the requirements of the device, as a too-small value will cause CRLF pairs to be inserted into control sequences when the output buffer reaches the specified length, and this may not work very well. No doubt the record length is intended to be the same as the length specified in the manual for the device, if a maximum is specified.
 
-As noted in the section on the [:FINISH](WGML-Driver-File-Blocks#TheFINISH-Block) block, every :DRIVER block available to me has a :FINISH block with a :VALUE block with at least %recordbreak() in it. The documentation generally states that this is intended to ensure that the last line of output is sent to the device.
+As noted in the section on the [:FINISH](WGML-Driver-File-Blocks#The-FINISH-Block) block, every :DRIVER block available to me has a :FINISH block with a :VALUE block with at least %recordbreak() in it. The documentation generally states that this is intended to ensure that the last line of output is sent to the device.
 
 #### Implementation Notes
 
@@ -1097,7 +1097,7 @@ So, if %textpass() were documented in the [WGML 4 Reference](WGML-References#ref
 
 In effect, then, %textpass() sets a flag which wgml 4.0 uses to determine whether or not the text associated with the current line pass for the current text\_chars instance is to be output or not.
 
-However, it is clearly not necessary to use %textpass() to cause text to be inserted into the output buffer. This is clear from the discussion toward the end of the [:FONTSTYLE block](WGML-Driver-File-Blocks#TheFONTSTYLE-Block) of the font style "plain": wgml 4.0 is (in all existing binary driver files) presented with an empty ShortFontStyle, yet this is the default style for any document, and wgml 4.0 clearly outputs the text assigned to it. The question, then, is: under what conditions will wgml 4.0 do an *implicit* %textpass()?
+However, it is clearly not necessary to use %textpass() to cause text to be inserted into the output buffer. This is clear from the discussion toward the end of the [:FONTSTYLE block](WGML-Driver-File-Blocks#The-FONTSTYLE-Block) of the font style "plain": wgml 4.0 is (in all existing binary driver files) presented with an empty ShortFontStyle, yet this is the default style for any document, and wgml 4.0 clearly outputs the text assigned to it. The question, then, is: under what conditions will wgml 4.0 do an *implicit* %textpass()?
 
 The answer is quite clear: whenever there are *no :LINEPROC instances*. When a :LINEPROC instance is present, then at least one of the :LINEPROC instances must contain a %textpass() in a function block. Note that the :STARTVALUE and :ENDVALUE blocks that pertain to :FONTSTYLE (that, that are not found within any :LINEPROC block) may be present (either or both), or not present, without affecting this behavior.
 

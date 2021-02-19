@@ -613,7 +613,7 @@ Also, although a detailed examination was not done, both tags were accepted by w
 
 When these tags are placed in the INDEX section, the actual Index did not start on the same page, but rather on the next page. In contrast to this, when these tags are placed between the TITLEP and TITLE tags, the TITLE tag's text appeared on the same page, below the images. The same applies to text following this tags in the APPENDIX and BACKM sections, as well as text following the ABSTRACT tag and the PREFACE tag.
 
-Both are allowed after the eGDOC tag; however, only BINCLUDE actually produced an image. If there is only one pass and a TOC or FIGLIST tag appeared, the Table of Contents and/or List of Figures appear(s) between the last part of the document (in the test file, the Index) and this image. This may provide a clue to the otherwise elusive distinction between the "END" and "DOCUMENT" [FINISH](WGML-Driver-File-Blocks#TheFINISH-Block) blocks.
+Both are allowed after the eGDOC tag; however, only BINCLUDE actually produced an image. If there is only one pass and a TOC or FIGLIST tag appeared, the Table of Contents and/or List of Figures appear(s) between the last part of the document (in the test file, the Index) and this image. This may provide a clue to the otherwise elusive distinction between the "END" and "DOCUMENT" [FINISH](WGML-Driver-File-Blocks#The-FINISH-Block) blocks.
 
 #### BINCLUDE
 
@@ -817,7 +817,7 @@ The LINEPROC block is entirely optional; if none is present, then wgml 4.0 behav
 
 #### Empty LINEPROC Instances
 
-At the very end of [this](WGML-Driver-File-Blocks#TheFONTSTYLE-Block) section, it is noted that a LINEPROC of this form:
+At the very end of [this](WGML-Driver-File-Blocks#The-FONTSTYLE-Block) section, it is noted that a LINEPROC of this form:
 
     :LINEPROC
        pass = 1
@@ -835,7 +835,7 @@ Examination of the output file shows that wgml 4.0 does not produce this error u
 
 #### Sub-block Usage
 
-Since each LINEPROC block must contain at least one sub-block, and since, as discussed [here](WGML-Driver-File-Blocks#TheFONTSTYLE-Block), each sub-block must contain at least one device function, the discussion now turns to the various sub-blocks, starting with an overview.
+Since each LINEPROC block must contain at least one sub-block, and since, as discussed [here](WGML-Driver-File-Blocks#The-FONTSTYLE-Block), each sub-block must contain at least one device function, the discussion now turns to the various sub-blocks, starting with an overview.
 
 The LINEPROC block contains five sub-blocks. Examination of the test documents show that, when a text\_chars instance is being processed, they generally appear in these positions:
 
@@ -947,7 +947,7 @@ This block is only interpreted under certain conditions. It has been observed in
 6.  Presumably as part of the sequence(s) for [boxing](WGML-Sequencing#The-Sequences-for-Boxing), although this needs more work.
 7.  As part of the "new font text\_chars instance" sequence used in the first line pass [sequence](WGML-Sequencing#The-First-Line-Pass-Sequence).
 8.  As part of the "new font text\_chars instance" sequence used in the subsequent line pass sequence as discussed [here](WGML-Sequencing#The-Subsequent-Line-Pass_Sequence).
-9.  As part of the sequence used with device function %ulineon() and %ulineoff(), as discussed [here](WGML-Sequencing#TheLINEPROC-Block-With-ulineon-ulineoff).
+9.  As part of the sequence used with device function %ulineon() and %ulineoff(), as discussed [here](WGML-Sequencing#The-LINEPROC-Block-With-ulineon-ulineoff).
 10. When a FINISH block is processed.
 11. If no FINISH block is defined, at the very end of text output.
 

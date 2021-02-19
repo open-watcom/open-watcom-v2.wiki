@@ -81,7 +81,7 @@ The :PAGEADDRESS block is documented in the [WGML 4 Reference](WGML-References#r
 
 Examination of the output intended for the PS device shows that, for that device, the values returned by device function %y\_address() *decrease* as the print position moves down the page. Thus, the effect of a "no" in attribute **y\_positive** is that the location of the next line is formed by subtraction. Presumably, a "no" value in attribute **x\_positive** would have a similar effect, although no examples exist.
 
-Another block that "should not be specified" if page addressing is not supported is the :ABSOLUTEADDRESS block. Since, as shown [here](WGML-Drawing-Boxes#TheABSOLUTEADDRESS-HLINE-VLINE-and-DBOX-Blocks) the :ABSOLUTEADDRESS block is a prerequisite to the :HLINE block, the :VLINE block, and the :DBOX block, those blocks fall under the same guideline.
+Another block that "should not be specified" if page addressing is not supported is the :ABSOLUTEADDRESS block. Since, as shown [here](WGML-Drawing-Boxes#The-ABSOLUTEADDRESS-HLINE-VLINE-and-DBOX-Blocks) the :ABSOLUTEADDRESS block is a prerequisite to the :HLINE block, the :VLINE block, and the :DBOX block, those blocks fall under the same guideline.
 
 Section 15.2 Page Addressing states:
 
