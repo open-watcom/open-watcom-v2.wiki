@@ -1,111 +1,60 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#Device-Function-Interpretation"><span class="tocnumber">2</span> <span class="toctext">Device Function Interpretation</span></a>
-<ul>
-<li><a href="#Introduction-1"><span class="tocnumber">2.1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#Functions-Restricted-by-gendev-41"><span class="tocnumber">2.2</span> <span class="toctext">Functions Restricted by gendev 4.1</span></a></li>
-<li><a href="#Type-Mis-matches"><span class="tocnumber">2.3</span> <span class="toctext">Type Mis-matches</span></a></li>
-<li><a href="#Functions-Treated-Uniformly"><span class="tocnumber">2.4</span> <span class="toctext">Functions Treated Uniformly</span></a></li>
-<li><a href="#Functions-Not-Treated-Uniformly"><span class="tocnumber">2.5</span> <span class="toctext">Functions Not Treated Uniformly</span></a></li>
-<li><a href="#Functions-Behaving-Badly"><span class="tocnumber">2.6</span> <span class="toctext">Functions Behaving Badly</span></a>
-<ul>
-<li><a href="#cancel-Usage"><span class="tocnumber">2.6.1</span> <span class="toctext">%cancel() Usage</span></a></li>
-<li><a href="#dotab-Usage"><span class="tocnumber">2.6.2</span> <span class="toctext">%dotab() Usage</span></a></li>
-<li><a href="#enterfont-Usage"><span class="tocnumber">2.6.3</span> <span class="toctext">%enterfont() Usage</span></a></li>
-<li><a href="#flushpage-Usage"><span class="tocnumber">2.6.4</span> <span class="toctext">%flushpage() Usage</span></a></li>
-</ul></li>
-</ul></li>
-<li><a href="#General-Notes"><span class="tocnumber">3</span> <span class="toctext">General Notes</span></a>
-<ul>
-<li><a href="#Introduction-2"><span class="tocnumber">3.1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#Parameter-Implementation-Notes"><span class="tocnumber">3.2</span> <span class="toctext">Parameter Implementation Notes</span></a></li>
-<li><a href="#Binary-Output"><span class="tocnumber">3.3</span> <span class="toctext">Binary Output</span></a>
-<ul>
-<li><a href="#Implementation-Notes"><span class="tocnumber">3.3.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#Conditionals"><span class="tocnumber">3.4</span> <span class="toctext">Conditionals</span></a>
-<ul>
-<li><a href="#Implementation-Notes-1"><span class="tocnumber">3.4.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#Document-Layout"><span class="tocnumber">3.5</span> <span class="toctext">Document Layout</span></a>
-<ul>
-<li><a href="#Implementation-Notes-2"><span class="tocnumber">3.5.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#Font-Values"><span class="tocnumber">3.6</span> <span class="toctext">Font Values</span></a>
-<ul>
-<li><a href="#Implementation-Notes-3"><span class="tocnumber">3.6.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#Math-Functions"><span class="tocnumber">3.7</span> <span class="toctext">Math Functions</span></a>
-<ul>
-<li><a href="#Implementation-Notes-4"><span class="tocnumber">3.7.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#Output-Records"><span class="tocnumber">3.8</span> <span class="toctext">Output Records</span></a>
-<ul>
-<li><a href="#Implementation-Notes-5"><span class="tocnumber">3.8.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#Page-Description"><span class="tocnumber">3.9</span> <span class="toctext">Page Description</span></a>
-<ul>
-<li><a href="#Implementation-Notes-6"><span class="tocnumber">3.9.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#Symbol-Table-Functions"><span class="tocnumber">3.10</span> <span class="toctext">Symbol Table Functions</span></a>
-<ul>
-<li><a href="#Implementation-Notes-7"><span class="tocnumber">3.10.1</span> <span class="toctext">Implementation Notes</span></a></li>
-<li><a href="#Uses-in-Testing"><span class="tocnumber">3.10.2</span> <span class="toctext">Uses in Testing</span></a></li>
-</ul></li>
-<li><a href="#Systemic-Functions"><span class="tocnumber">3.11</span> <span class="toctext">Systemic Functions</span></a>
-<ul>
-<li><a href="#Implementation-Notes-8"><span class="tocnumber">3.11.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#Text-Output"><span class="tocnumber">3.12</span> <span class="toctext">Text Output</span></a>
-<ul>
-<li><a href="#Implementation-Notes-9"><span class="tocnumber">3.12.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#User-Interaction-Device-Functions"><span class="tocnumber">3.13</span> <span class="toctext">User Interaction Device Functions</span></a>
-<ul>
-<li><a href="#Implementation-Notes-10"><span class="tocnumber">3.13.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#UsingUNDERSCORE"><span class="tocnumber">3.14</span> <span class="toctext">Using :UNDERSCORE</span></a>
-<ul>
-<li><a href="#Implementation-Notes-11"><span class="tocnumber">3.14.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#Other-Functions"><span class="tocnumber">3.15</span> <span class="toctext">Other Functions</span></a>
-<ul>
-<li><a href="#cancel-Implementation"><span class="tocnumber">3.15.1</span> <span class="toctext">%cancel() Implementation</span></a>
-<ul>
-<li><a href="#Implementation-Notes-12"><span class="tocnumber">3.15.1.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#dotab-Implementation"><span class="tocnumber">3.15.2</span> <span class="toctext">%dotab() Implementation</span></a>
-<ul>
-<li><a href="#Implementation-Notes-13"><span class="tocnumber">3.15.2.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#enterfont-Implementation"><span class="tocnumber">3.15.3</span> <span class="toctext">%enterfont() Implementation</span></a>
-<ul>
-<li><a href="#Implementation-Notes-14"><span class="tocnumber">3.15.3.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#flushpage-Implementation"><span class="tocnumber">3.15.4</span> <span class="toctext">%flushpage() Implementation</span></a>
-<ul>
-<li><a href="#Implementation-Notes-15"><span class="tocnumber">3.15.4.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#sleep-Implementation"><span class="tocnumber">3.15.5</span> <span class="toctext">%sleep() Implementation</span></a>
-<ul>
-<li><a href="#Implementation-Notes-16"><span class="tocnumber">3.15.5.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-</ul></li>
-</ul></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [](#)
+- [Introduction](#Introduction)
+- [Device Function Interpretation](#Device-Function-Interpretation)
+  - [Introduction](#Introduction-1)
+  - [Functions Restricted by gendev 4.1](#Functions-Restricted-by-gendev-41)
+  - [Type Mis-matches](#Type-Mis-matches)
+  - [Functions Treated Uniformly](#Functions-Treated-Uniformly)
+  - [Functions Not Treated Uniformly](#Functions-Not-Treated-Uniformly)
+  - [Functions Behaving Badly](#Functions-Behaving-Badly)
+    - [%cancel() Usage](#cancel-Usage)
+    - [%dotab() Usage](#dotab-Usage)
+    - [%enterfont() Usage](#enterfont-Usage)
+    - [%flushpage() Usage](#flushpage-Usage)
+- [General Notes](#General-Notes)
+  - [Introduction](#Introduction-2)
+  - [Parameter Implementation Notes](#Parameter-Implementation-Notes)
+  - [Binary Output](#Binary-Output)
+    - [Implementation Notes](#Implementation-Notes)
+  - [Conditionals](#Conditionals)
+    - [Implementation Notes](#Implementation-Notes-1)
+  - [Document Layout](#Document-Layout)
+    - [Implementation Notes](#Implementation-Notes-2)
+  - [Font Values](#Font-Values)
+    - [Implementation Notes](#Implementation-Notes-3)
+  - [Math Functions](#Math-Functions)
+    - [Implementation Notes](#Implementation-Notes-4)
+  - [Output Records](#Output-Records)
+    - [Implementation Notes](#Implementation-Notes-5)
+  - [Page Description](#Page-Description)
+    - [Implementation Notes](#Implementation-Notes-6)
+  - [Symbol Table Functions](#Symbol-Table-Functions)
+    - [Implementation Notes](#Implementation-Notes-7)
+    - [Uses in Testing](#Uses-in-Testing)
+  - [Systemic Functions](#Systemic-Functions)
+    - [Implementation Notes](#Implementation-Notes-8)
+  - [Text Output](#Text-Output)
+    - [Implementation Notes](#Implementation-Notes-9)
+  - [User Interaction Device Functions](#User-Interaction-Device-Functions)
+    - [Implementation Notes](#Implementation-Notes-10)
+  - [Using :UNDERSCORE](#UsingUNDERSCORE)
+    - [Implementation Notes](#Implementation-Notes-11)
+  - [Other Functions](#Other-Functions)
+    - [%cancel() Implementation](#cancel-Implementation)
+      - [Implementation Notes](#Implementation-Notes-12)
+    - [%dotab() Implementation](#dotab-Implementation)
+      - [Implementation Notes](#Implementation-Notes-13)
+    - [%enterfont() Implementation](#enterfont-Implementation)
+      - [Implementation Notes](#Implementation-Notes-14)
+    - [%flushpage() Implementation](#flushpage-Implementation)
+      - [Implementation Notes](#Implementation-Notes-15)
+    - [%sleep() Implementation](#sleep-Implementation)
+      - [Implementation Notes](#Implementation-Notes-16)
+</details>
+
+#
 Introduction
 ------------
 
