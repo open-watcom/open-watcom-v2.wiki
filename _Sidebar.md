@@ -14,7 +14,7 @@
 </details>
 <details><summary>WGML Development</summary>
 
-  - [main](WGML)
+  - [WGML](WGML)
   - [Augmented Devices](WGML-Augmented-Devices)
   - [Binary Device Files](WGML-Binary-Device-Files)
   - [Common File Blocks](WGML-Common-File-Blocks)
