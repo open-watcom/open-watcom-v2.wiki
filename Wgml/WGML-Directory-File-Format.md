@@ -1,30 +1,18 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Why-This-Page-Is-Needed"><span class="tocnumber">1</span> <span class="toctext">Why This Page Is Needed</span></a></li>
-<li><a href="#Is-There-A-Directory-File-Format"><span class="tocnumber">2</span> <span class="toctext">Is There A Directory File Format?</span></a></li>
-<li><a href="#Format-Decision-Notes"><span class="tocnumber">3</span> <span class="toctext">Format Decision Notes</span></a>
-<ul>
-<li><a href="#The-Compact-Format"><span class="tocnumber">3.1</span> <span class="toctext">The Compact Format</span></a></li>
-<li><a href="#The-Extended-Format"><span class="tocnumber">3.2</span> <span class="toctext">The Extended Format</span></a></li>
-<li><a href="#Meta-Type-Indicators"><span class="tocnumber">3.3</span> <span class="toctext">Meta-Type Indicators</span></a></li>
-</ul></li>
-<li><a href="#A-History-of-Damage"><span class="tocnumber">4</span> <span class="toctext">A History of Damage?</span></a></li>
-<li><a href="#Are-The-Extended-Entries-Used"><span class="tocnumber">5</span> <span class="toctext">Are The Extended Entries Used?</span></a></li>
-<li><a href="#Alternative-Solution"><span class="tocnumber">6</span> <span class="toctext">Alternative Solution</span></a></li>
-<li><a href="#Impact-on-CFParse"><span class="tocnumber">7</span> <span class="toctext">Impact on CFParse</span></a></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [Why This Page Is Needed](#Why-This-Page-Is-Needed)
+- [Is There A Directory File Format?](#Is-There-A-Directory-File-Format)
+- [Format Decision Notes](#Format-Decision-Notes)
+  - [The Compact Format](#The-Compact-Format)
+  - [The Extended Format](#The-Extended-Format)
+  - [Meta-Type Indicators](#Meta-Type-Indicators)
+- [A History of Damage?](#A-History-of-Damage)
+- [Are The Extended Entries Used?](#Are-The-Extended-Entries-Used)
+- [Alternative Solution](#Alternative-Solution)
+- [Impact on CFParse](#Impact-on-CFParse)
+</details>
+
+#
 Why This Page Is Needed
 -----------------------
 
