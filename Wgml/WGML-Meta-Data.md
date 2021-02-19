@@ -1,7 +1,9 @@
 Table of Contents
 =================
 
-  * [Dockerfile.vim](#dockerfilevim)
+- [Introduction](#Introduction)
+- [Special-Tags](#Special-Tags)
+  - [The :CMT. Tag](#TheCMT-Tag)
   * [Screenshot](#screenshot)
   * [Installation](#installation)
         * [OR using Pathogen:](#or-using-pathogen)
