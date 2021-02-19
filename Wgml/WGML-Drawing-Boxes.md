@@ -1,48 +1,47 @@
 <details><summary>Table of Contents</summary>
 
-- [](#)
+- [Introduction](#Introduction)
+- [The Required :BOX Block](#The-RequiredBOX-Block)
+- [The :ABSOLUTEADDRESS, :HLINE, :VLINE, and :DBOX Blocks](#TheABSOLUTEADDRESSHLINEVLINE-andDBOX-Blocks)
+- [Control Word BX](#Control-Word-BX)
+  - [Box Scope](#Box-Scope)
+  - [The Box Operands](#The-Box-Operands)
+    - [Operand Lists](#Operand-Lists)
+    - [Column/Box Terminology](#ColumnBox-Terminology)
+    - [Starting a Box](#Starting-a-Box)
+    - [Default Operand](#Default-Operand)
+    - [Operand ON](#Operand-ON)
+    - [Operand NEW](#Operand-NEW)
+    - [Operand SET](#Operand-SET)
+    - [Operand OFF](#Operand-OFF)
+    - [Operands CAN and DEL](#Operands-CAN-and-DEL)
+    - [Box Stack Notes](#Box-Stack-Notes)
+    - [Merging Box Lines](#Merging-Box-Lines)
+    - [The Default Operand](#The-Default-Operand)
+    - [Operand ON](#Operand-ON-2)
+    - [Operand OFF (with column list)](#Operand-OFF-with-column-list)
+    - [Operand NEW (and Operand SET)](#Operand-NEW-and-Operand-SET)
+  - [Splitting Boxes Drawn By Control Word BX](#Splitting-Boxes-Drawn-By-Control-Word-BX)
+- [The Layout/Document Tags](#The-LayoutDocument-Tags)
+- [Text Line Formatting](#Text-Line-Formatting)
+- [Drawing Boxes](#Drawing-Boxes)
+  - [Using the BOX Characters](#Using-the-BOX-Characters)
+  - [Using HLINE and VLINE](#Using-HLINE-and-VLINE)
+    - [Positioning the HLINE Output](#Positioning-the-HLINE-Output)
+    - [Positioning the VLINE Output](#Positioning-the-VLINE-Output)
+  - [Using DBOX](#Using-DBOX)
+- [Implementation Notes](#Implementation-Notes)
+  - [Control Word BX](#Control-Word-BX-1)
+    - [Output Patterns: TASA](#Output-Patterns-TASA)
+    - [Output Patterns: PS](#Output-Patterns-PS)
+    - [Additional Details: PS](#Additional-Details-PS)
+    - [Known Discrepancies](#Known-Discrepancies)
+      - [Use of BOX Characters](#Use-of-BOX-Characters)
+      - [Default Font Not "0"](#Default-Font-Not-0)
+      - [Aberrant BX OFF Horizontal Lines](#Aberrant-BX-OFF-Horizontal-Lines)
 </details>
 
 #
-- [](#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
-- [](#The-RequiredBOX-Block"><span class="tocnumber">2</span> <span class="toctext">The Required :BOX Block</span></a></li>
-- [The :ABSOLUTEADDRESS, :HLINE, :VLINE, and :DBOX Blocks](#TheABSOLUTEADDRESSHLINEVLINE-andDBOX-Blocks)
-- [](#Control-Word-BX"><span class="tocnumber">4</span> <span class="toctext">Control Word BX</span></a>
-- [](#Box-Scope"><span class="tocnumber">4.1</span> <span class="toctext">Box Scope</span></a></li>
-- [](#The-Box-Operands"><span class="tocnumber">4.2</span> <span class="toctext">The Box Operands</span></a>
-- [](#Operand-Lists"><span class="tocnumber">4.2.1</span> <span class="toctext">Operand Lists</span></a></li>
-- [](#ColumnBox-Terminology"><span class="tocnumber">4.2.2</span> <span class="toctext">Column/Box Terminology</span></a></li>
-- [](#Starting-a-Box"><span class="tocnumber">4.2.3</span> <span class="toctext">Starting a Box</span></a></li>
-- [](#Default-Operand"><span class="tocnumber">4.2.4</span> <span class="toctext">Default Operand</span></a></li>
-- [](#Operand-ON"><span class="tocnumber">4.2.5</span> <span class="toctext">Operand ON</span></a></li>
-- [](#Operand-NEW"><span class="tocnumber">4.2.6</span> <span class="toctext">Operand NEW</span></a></li>
-- [](#Operand-SET"><span class="tocnumber">4.2.7</span> <span class="toctext">Operand SET</span></a></li>
-<li><a href="#Operand-OFF"><span class="tocnumber">4.2.8</span> <span class="toctext">Operand OFF</span></a></li>
-<li><a href="#Operands-CAN-and-DEL"><span class="tocnumber">4.2.9</span> <span class="toctext">Operands CAN and DEL</span></a></li>
-<li><a href="#Box-Stack-Notes"><span class="tocnumber">4.2.10</span> <span class="toctext">Box Stack Notes</span></a></li>
-<li><a href="#Merging-Box-Lines"><span class="tocnumber">4.3</span> <span class="toctext">Merging Box Lines</span></a>
-<li><a href="#The-Default-Operand"><span class="tocnumber">4.3.1</span> <span class="toctext">The Default Operand</span></a></li>
-<li><a href="#Operand-ON-2"><span class="tocnumber">4.3.2</span> <span class="toctext">Operand ON</span></a></li>
-<li><a href="#Operand-OFF-with-column-list"><span class="tocnumber">4.3.3</span> <span class="toctext">Operand OFF (with column list)</span></a></li>
-<li><a href="#Operand-NEW-and-Operand-SET"><span class="tocnumber">4.3.4</span> <span class="toctext">Operand NEW (and Operand SET)</span></a></li>
-  - [Splitting Boxes Drawn By Control Word BX](#Splitting-Boxes-Drawn-By-Control-Word-BX)
-<li><a href="#The-LayoutDocument-Tags"><span class="tocnumber">5</span> <span class="toctext">The Layout/Document Tags</span></a></li>
-<li><a href="#Text-Line-Formatting"><span class="tocnumber">6</span> <span class="toctext">Text Line Formatting</span></a></li>
-<li><a href="#Drawing-Boxes"><span class="tocnumber">7</span> <span class="toctext">Drawing Boxes</span></a>
-<li><a href="#Using-the-BOX-Characters"><span class="tocnumber">7.1</span> <span class="toctext">Using the BOX Characters</span></a></li>
-<li><a href="#Using-HLINE-and-VLINE"><span class="tocnumber">7.2</span> <span class="toctext">Using HLINE and VLINE</span></a>
-<li><a href="#Positioning-the-HLINE-Output"><span class="tocnumber">7.2.1</span> <span class="toctext">Positioning the HLINE Output</span></a></li>
-<li><a href="#Positioning-the-VLINE-Output"><span class="tocnumber">7.2.2</span> <span class="toctext">Positioning the VLINE Output</span></a></li>
-<li><a href="#Using-DBOX"><span class="tocnumber">7.3</span> <span class="toctext">Using DBOX</span></a></li>
-<li><a href="#Implementation-Notes"><span class="tocnumber">8</span> <span class="toctext">Implementation Notes</span></a>
-<li><a href="#Control-Word-BX-1"><span class="tocnumber">8.1</span> <span class="toctext">Control Word BX</span></a>
-<li><a href="#Output-Patterns-TASA"><span class="tocnumber">8.1.1</span> <span class="toctext">Output Patterns: TASA</span></a></li>
-<li><a href="#Output-Patterns-PS"><span class="tocnumber">8.1.2</span> <span class="toctext">Output Patterns: PS</span></a></li>
-<li><a href="#Additional-Details-PS"><span class="tocnumber">8.1.3</span> <span class="toctext">Additional Details: PS</span></a></li>
-<li><a href="#Known-Discrepancies"><span class="tocnumber">8.1.4</span> <span class="toctext">Known Discrepancies</span></a>
-<li><a href="#Use-of-BOX-Characters"><span class="tocnumber">8.1.4.1</span> <span class="toctext">Use of BOX Characters</span></a></li>
-<li><a href="#Default-Font-Not-0"><span class="tocnumber">8.1.4.2</span> <span class="toctext">Default Font Not &quot;0&quot;</span></a></li>
-<li><a href="#Aberrant-BX-OFF-Horizontal-Lines"><span class="tocnumber">8.1.4.3</span> <span class="toctext">Aberrant BX OFF Horizontal Lines</span>
 Introduction
 ------------
 
