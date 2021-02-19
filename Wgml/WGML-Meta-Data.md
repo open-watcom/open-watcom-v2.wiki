@@ -8,7 +8,7 @@
   - ["Count" Fields](#count-fields)
   - [Designators](#designators-1)
   - [Related Items](#related-items)
-<details>
+</details>
 
 #
 Introduction
