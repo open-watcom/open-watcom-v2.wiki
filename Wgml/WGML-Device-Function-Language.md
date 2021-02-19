@@ -1,46 +1,28 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#Definitions"><span class="tocnumber">2</span> <span class="toctext">Definitions</span></a></li>
-<li><a href="#Device-Function-List"><span class="tocnumber">3</span> <span class="toctext">Device Function List</span></a></li>
-<li><a href="#Grammar"><span class="tocnumber">4</span> <span class="toctext">Grammar</span></a>
-<ul>
-<li><a href="#Available-Documentation"><span class="tocnumber">4.1</span> <span class="toctext">Available Documentation</span></a></li>
-<li><a href="#Orthography"><span class="tocnumber">4.2</span> <span class="toctext">Orthography</span></a></li>
-<li><a href="#Device-Function-Types"><span class="tocnumber">4.3</span> <span class="toctext">Device Function Types</span></a></li>
-<li><a href="#Device-Function-Signatures"><span class="tocnumber">4.4</span> <span class="toctext">Device Function Signatures</span></a></li>
-<li><a href="#Device-Function-Notes"><span class="tocnumber">4.5</span> <span class="toctext">Device Function Notes</span></a>
-<ul>
-<li><a href="#General-Rule"><span class="tocnumber">4.5.1</span> <span class="toctext">General Rule</span></a>
-<ul>
-<li><a href="#sleep"><span class="tocnumber">4.5.1.1</span> <span class="toctext">%sleep()</span></a></li>
-<li><a href="#textpass-ulineoff-and-ulineon"><span class="tocnumber">4.5.1.2</span> <span class="toctext">%textpass(), %ulineoff, and %ulineon()</span></a></li>
-<li><a href="#Memory-Protection-Faults"><span class="tocnumber">4.5.1.3</span> <span class="toctext">Memory Protection Faults</span></a></li>
-</ul></li>
-<li><a href="#Binary-Output-Values"><span class="tocnumber">4.5.2</span> <span class="toctext">Binary Output Values</span></a></li>
-</ul></li>
-</ul></li>
-<li><a href="#Compiled-Form"><span class="tocnumber">5</span> <span class="toctext">Compiled Form</span></a>
-<ul>
-<li><a href="#Introduction-2"><span class="tocnumber">5.1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#Literal-Parameters"><span class="tocnumber">5.2</span> <span class="toctext">Literal Parameters</span></a></li>
-<li><a href="#Parameter-Blocks"><span class="tocnumber">5.3</span> <span class="toctext">Parameter Blocks</span></a></li>
-<li><a href="#Device-Function-Code-Bytes"><span class="tocnumber">5.4</span> <span class="toctext">Device Function Code Bytes</span></a></li>
-</ul></li>
-<li><a href="#Projected-Code-for-wgml"><span class="tocnumber">6</span> <span class="toctext">Projected Code for wgml</span></a></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [Introduction](#Introduction)
+- [Definitions](#Definitions)
+- [Device Function List](#Device-Function-List)
+- [Grammar](#Grammar)
+  - [Available Documentation](#Available-Documentation)
+  - [Orthography](#Orthography)
+  - [Device Function Types](#Device-Function-Types)
+  - [Device Function Signatures](#Device-Function-Signatures)
+  - [Device Function Notes](#Device-Function-Notes)
+    - [General Rule](#General-Rule)
+      - [%sleep()](#sleep)
+      - [%textpass(), %ulineoff, and %ulineon()](#textpass-ulineoff-and-ulineon)
+      - [Memory Protection Faults](#Memory-Protection-Faults)
+    - [Binary Output Values](#Binary-Output-Values)
+- [Compiled Form](#Compiled-Form)
+  - [Introduction](#Introduction-2)
+  - [Literal Parameters](#Literal-Parameters)
+  - [Parameter Blocks](#Parameter-Blocks)
+  - [Device Function Code Bytes](#Device-Function-Code-Bytes)
+- [Projected Code for wgml](#Projected-Code-for-wgml)
+</details>
+
+#
 Introduction
 ------------
 
