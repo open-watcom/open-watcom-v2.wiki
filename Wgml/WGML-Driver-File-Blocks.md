@@ -1,33 +1,23 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#The-Attributes"><span class="tocnumber">1</span> <span class="toctext">The Attributes</span></a></li>
-<li><a href="#TheABSOLUTEADDRESS-Block"><span class="tocnumber">2</span> <span class="toctext">The :ABSOLUTEADDRESS Block</span></a></li>
-<li><a href="#TheDBOX-Block"><span class="tocnumber">3</span> <span class="toctext">The :DBOX Block</span></a></li>
-<li><a href="#The-Device-Function-Flags"><span class="tocnumber">4</span> <span class="toctext">The Device Function Flags</span></a></li>
-<li><a href="#TheFINISH-Block"><span class="tocnumber">5</span> <span class="toctext">The :FINISH Block</span></a></li>
-<li><a href="#TheFONTSTYLE-Block"><span class="tocnumber">6</span> <span class="toctext">The :FONTSTYLE Block</span></a></li>
-<li><a href="#TheFONTSWITCH-Block"><span class="tocnumber">7</span> <span class="toctext">The :FONTSWITCH Block</span></a></li>
-<li><a href="#TheHLINE-Block"><span class="tocnumber">8</span> <span class="toctext">The :HLINE Block</span></a></li>
-<li><a href="#TheHTAB-Block"><span class="tocnumber">9</span> <span class="toctext">The :HTAB Block</span></a></li>
-<li><a href="#TheINIT-Block"><span class="tocnumber">10</span> <span class="toctext">The :INIT Block</span></a></li>
-<li><a href="#TheNEWLINE-Block"><span class="tocnumber">11</span> <span class="toctext">The :NEWLINE Block</span></a></li>
-<li><a href="#TheNEWPAGE-Block"><span class="tocnumber">12</span> <span class="toctext">The :NEWPAGE Block</span></a></li>
-<li><a href="#ThePAGEADDRESS-Block"><span class="tocnumber">13</span> <span class="toctext">The :PAGEADDRESS Block</span></a></li>
-<li><a href="#The-ThicknessBlock"><span class="tocnumber">14</span> <span class="toctext">The ThicknessBlock</span></a></li>
-<li><a href="#TheVLINE-Block"><span class="tocnumber">15</span> <span class="toctext">The :VLINE Block</span></a></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [The Attributes](#the-attributes)
+- [The :ABSOLUTEADDRESS Block](#the-absoluteaddress-block)
+- [The :DBOX Block](#the-dbox-block)
+- [The Device Function Flags](#the-device-function-flags)
+- [The :FINISH Block](#the-finish-block)
+- [The :FONTSTYLE Block](#the-fontstyle-block)
+- [The :FONTSWITCH Block](#the-fontswitch-block)
+- [The :HLINE Block](#the-hline-block)
+- [The :HTAB Block](#the-htab-block)
+- [The :INIT Block](#the-init-block)
+- [The :NEWLINE Block](#the-newline-block)
+- [The :NEWPAGE Block](#the-newpage-block)
+- [The :PAGEADDRESS Block](#the-pageaddress-block)
+- [The ThicknessBlock](#the-thicknessblock)
+- [The :VLINE Block](#the-vline-block)
+</details>
+
+#
 The Attributes
 --------------
 
