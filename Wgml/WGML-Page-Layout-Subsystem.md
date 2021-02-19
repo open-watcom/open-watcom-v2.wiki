@@ -1,58 +1,38 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Scope-and-Status"><span class="tocnumber">1</span> <span class="toctext">Scope and Status</span></a></li>
-<li><a href="#Binary-Device-Files"><span class="tocnumber">2</span> <span class="toctext">Binary Device Files</span></a></li>
-<li><a href="#Lines-and-Columns"><span class="tocnumber">3</span> <span class="toctext">Lines and Columns</span></a>
-<ul>
-<li><a href="#Unit-Is-Specified"><span class="tocnumber">3.1</span> <span class="toctext">Unit Is Specified</span></a></li>
-<li><a href="#No-Unit-Provided"><span class="tocnumber">3.2</span> <span class="toctext">No Unit Provided</span></a></li>
-<li><a href="#Expressions-and-Relative-Values"><span class="tocnumber">3.3</span> <span class="toctext">Expressions and Relative Values</span></a></li>
-<li><a href="#Rounding-and-Truncation"><span class="tocnumber">3.4</span> <span class="toctext">Rounding and Truncation</span></a></li>
-</ul></li>
-<li><a href="#Horizontal-Boundaries"><span class="tocnumber">4</span> <span class="toctext">Horizontal Boundaries</span></a>
-<ul>
-<li><a href="#Indents"><span class="tocnumber">4.1</span> <span class="toctext">Indents</span></a></li>
-<li><a href="#Option-BIND-and-Attribute-binding"><span class="tocnumber">4.2</span> <span class="toctext">Option BIND and Attribute binding</span></a></li>
-</ul></li>
-<li><a href="#Vertical-Page-Boundaries"><span class="tocnumber">5</span> <span class="toctext">Vertical Page Boundaries</span></a>
-<ul>
-<li><a href="#The-Basics"><span class="tocnumber">5.1</span> <span class="toctext">The Basics</span></a></li>
-<li><a href="#The-Real-page-depth-Value"><span class="tocnumber">5.2</span> <span class="toctext">The Real page-depth Value</span></a></li>
-<li><a href="#The-Real-page-top-Value"><span class="tocnumber">5.3</span> <span class="toctext">The Real page-top Value</span></a></li>
-<li><a href="#page-bottom-and-Related-Issues"><span class="tocnumber">5.4</span> <span class="toctext">page-bottom and Related Issues</span></a></li>
-<li><a href="#The-Height-of-the-First-Line"><span class="tocnumber">5.5</span> <span class="toctext">The Height of the First Line</span></a></li>
-</ul></li>
-<li><a href="#Vertical-Page-Internals"><span class="tocnumber">6</span> <span class="toctext">Vertical Page Internals</span></a></li>
-<li><a href="#Vertical-Line-Skips"><span class="tocnumber">7</span> <span class="toctext">Vertical Line Skips</span></a>
-<ul>
-<li><a href="#Conversion-to-Vertical-Base-Units"><span class="tocnumber">7.1</span> <span class="toctext">Conversion to Vertical Base Units</span></a></li>
-<li><a href="#Merging-Skips"><span class="tocnumber">7.2</span> <span class="toctext">Merging Skips</span></a>
-<ul>
-<li><a href="#sk-skip-and-sp-skip"><span class="tocnumber">7.2.1</span> <span class="toctext">sk-skip and sp-skip</span></a></li>
-<li><a href="#pre-skip-and-pre-top-skip"><span class="tocnumber">7.2.2</span> <span class="toctext">pre-skip and pre-top-skip</span></a></li>
-<li><a href="#pre-skip-and-post-skip"><span class="tocnumber">7.2.3</span> <span class="toctext">pre-skip and post-skip</span></a></li>
-<li><a href="#pre-top-skip-and-post-skip"><span class="tocnumber">7.2.4</span> <span class="toctext">pre-top-skip and post-skip</span></a></li>
-<li><a href="#Computing-top-skip"><span class="tocnumber">7.2.5</span> <span class="toctext">Computing top-skip</span></a></li>
-<li><a href="#Computing-subs-skip"><span class="tocnumber">7.2.6</span> <span class="toctext">Computing subs-skip</span></a></li>
-</ul></li>
-<li><a href="#Implementation-Notes"><span class="tocnumber">7.3</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#Vertical-Line-Spacing"><span class="tocnumber">8</span> <span class="toctext">Vertical Line Spacing</span></a></li>
-<li><a href="#Blank-Input-Lines"><span class="tocnumber">9</span> <span class="toctext">Blank Input Lines</span></a></li>
-<li><a href="#When-a-Page-is-Full"><span class="tocnumber">10</span> <span class="toctext">When a Page is &quot;Full&quot;</span></a></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [Scope and Status](#Scope-and-Status)
+- [Binary Device Files](#Binary-Device-Files)
+- [Lines and Columns](#Lines-and-Columns)
+  - [Unit Is Specified](#Unit-Is-Specified)
+  - [No Unit Provided](#No-Unit-Provided)
+  - [Expressions and Relative Values](#Expressions-and-Relative-Values)
+  - [Rounding and Truncation](#Rounding-and-Truncation)
+- [Horizontal Boundaries](#Horizontal-Boundaries)
+  - [Indents](#Indents)
+  - [Option BIND and Attribute binding](#Option-BIND-and-Attribute-binding)
+- [Vertical Page Boundaries](#Vertical-Page-Boundaries)
+  - [The Basics](#The-Basics)
+  - [The Real page-depth Value](#The-Real-page-depth-Value)
+  - [The Real page-top Value](#The-Real-page-top-Value)
+  - [page-bottom and Related Issues](#page-bottom-and-Related-Issues)
+  - [The Height of the First Line](#The-Height-of-the-First-Line)
+- [Vertical Page Internals](#Vertical-Page-Internals)
+- [Vertical Line Skips](#Vertical-Line-Skips)
+  - [Conversion to Vertical Base Units](#Conversion-to-Vertical-Base-Units)
+  - [Merging Skips](#Merging-Skips)
+    - [sk-skip and sp-skip](#sk-skip-and-sp-skip)
+    - [pre-skip and pre-top-skip](#pre-skip-and-pre-top-skip)
+    - [pre-skip and post-skip](#pre-skip-and-post-skip)
+    - [pre-top-skip and post-skip](#pre-top-skip-and-post-skip)
+    - [Computing top-skip](#Computing-top-skip)
+    - [Computing subs-skip](#Computing-subs-skip)
+  - [Implementation Notes](#Implementation-Notes)
+- [Vertical Line Spacing](#Vertical-Line-Spacing)
+- [Blank Input Lines](#Blank-Input-Lines)
+- [When a Page is "Full"](#When-a-Page-is-Full)
+</details>
+
+#
 Scope and Status
 ----------------
 

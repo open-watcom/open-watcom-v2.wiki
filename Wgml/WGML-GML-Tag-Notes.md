@@ -1,84 +1,58 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#AttributeValue-Pairs"><span class="tocnumber">2</span> <span class="toctext">Attribute/Value Pairs</span></a></li>
-<li><a href="#Odd-and-Even"><span class="tocnumber">3</span> <span class="toctext">Odd and Even</span></a></li>
-<li><a href="#BINCLUDE-and-GRAPHIC"><span class="tocnumber">4</span> <span class="toctext">BINCLUDE and GRAPHIC</span></a>
-<ul>
-<li><a href="#Binary-Data"><span class="tocnumber">4.1</span> <span class="toctext">Binary Data</span></a></li>
-<li><a href="#Image-Files-Actually-Used-in-the-Open-Watcom-Documents"><span class="tocnumber">4.2</span> <span class="toctext">Image Files Actually Used in the Open Watcom Documents</span></a></li>
-<li><a href="#BINCLUDE"><span class="tocnumber">4.3</span> <span class="toctext">BINCLUDE</span></a>
-<ul>
-<li><a href="#Attributes-depth-and-reposition"><span class="tocnumber">4.3.1</span> <span class="toctext">Attributes depth and reposition</span></a></li>
-<li><a href="#Record-Types"><span class="tocnumber">4.3.2</span> <span class="toctext">Record Types</span></a></li>
-<li><a href="#Output-Sequencing"><span class="tocnumber">4.3.3</span> <span class="toctext">Output Sequencing</span></a></li>
-<li><a href="#The-Following-Element"><span class="tocnumber">4.3.4</span> <span class="toctext">The Following Element</span></a></li>
-<li><a href="#Text-Following-the-BINCLUDE-Tag"><span class="tocnumber">4.3.5</span> <span class="toctext">Text Following the BINCLUDE Tag</span></a></li>
-<li><a href="#An-Unresolved-Problem"><span class="tocnumber">4.3.6</span> <span class="toctext">An Unresolved Problem</span></a></li>
-</ul></li>
-<li><a href="#GRAPHIC"><span class="tocnumber">4.4</span> <span class="toctext">GRAPHIC</span></a>
-<ul>
-<li><a href="#Output-Sequencing-2"><span class="tocnumber">4.4.1</span> <span class="toctext">Output Sequencing</span></a></li>
-<li><a href="#Multiple-Columns"><span class="tocnumber">4.4.2</span> <span class="toctext">Multiple Columns</span></a></li>
-<li><a href="#Required-Attributes"><span class="tocnumber">4.4.3</span> <span class="toctext">Required Attributes</span></a></li>
-<li><a href="#Optional-Attributes"><span class="tocnumber">4.4.4</span> <span class="toctext">Optional Attributes</span></a></li>
-<li><a href="#The-Following-Element-2"><span class="tocnumber">4.4.5</span> <span class="toctext">The Following Element</span></a></li>
-<li><a href="#Text-Following-the-GRAPHIC-Tag"><span class="tocnumber">4.4.6</span> <span class="toctext">Text Following the GRAPHIC Tag</span></a></li>
-</ul></li>
-<li><a href="#Implementation"><span class="tocnumber">4.5</span> <span class="toctext">Implementation</span></a>
-<ul>
-<li><a href="#BINCLUDE-2"><span class="tocnumber">4.5.1</span> <span class="toctext">BINCLUDE</span></a></li>
-<li><a href="#GRAPHIC-2"><span class="tocnumber">4.5.2</span> <span class="toctext">GRAPHIC</span></a></li>
-</ul></li>
-</ul></li>
-<li><a href="#FIGLIST"><span class="tocnumber">5</span> <span class="toctext">FIGLIST</span></a></li>
-<li><a href="#FONTPAUSE"><span class="tocnumber">6</span> <span class="toctext">FONTPAUSE</span></a>
-<ul>
-<li><a href="#Implementation-Notes"><span class="tocnumber">6.1</span> <span class="toctext">Implementation Notes</span></a></li>
-</ul></li>
-<li><a href="#FONTSTYLE"><span class="tocnumber">7</span> <span class="toctext">FONTSTYLE</span></a>
-<ul>
-<li><a href="#The-STARTVALUE-Block"><span class="tocnumber">7.1</span> <span class="toctext">The STARTVALUE Block</span></a></li>
-<li><a href="#The-ENDVALUE-Block"><span class="tocnumber">7.2</span> <span class="toctext">The ENDVALUE Block</span></a></li>
-<li><a href="#Usage-Notes"><span class="tocnumber">7.3</span> <span class="toctext">Usage Notes</span></a></li>
-<li><a href="#The-LINEPROC-Block"><span class="tocnumber">7.4</span> <span class="toctext">The LINEPROC Block</span></a>
-<ul>
-<li><a href="#No-LINEPROC-Present"><span class="tocnumber">7.4.1</span> <span class="toctext">No LINEPROC Present</span></a></li>
-<li><a href="#Empty-LINEPROC-Instances"><span class="tocnumber">7.4.2</span> <span class="toctext">Empty LINEPROC Instances</span></a></li>
-<li><a href="#Sub-block-Usage"><span class="tocnumber">7.4.3</span> <span class="toctext">Sub-block Usage</span></a></li>
-<li><a href="#The-STARTVALUE-Block-2"><span class="tocnumber">7.4.4</span> <span class="toctext">The STARTVALUE Block</span></a></li>
-<li><a href="#The-FIRSTWORD-Block"><span class="tocnumber">7.4.5</span> <span class="toctext">The FIRSTWORD Block</span></a></li>
-<li><a href="#The-STARTWORD-Block"><span class="tocnumber">7.4.6</span> <span class="toctext">The STARTWORD Block</span></a></li>
-<li><a href="#The-ENDWORD-Block"><span class="tocnumber">7.4.7</span> <span class="toctext">The ENDWORD Block</span></a></li>
-<li><a href="#The-ENDVALUE-Block-2"><span class="tocnumber">7.4.8</span> <span class="toctext">The ENDVALUE Block</span></a></li>
-</ul></li>
-<li><a href="#Implementing-Font-Styles"><span class="tocnumber">7.5</span> <span class="toctext">Implementing Font Styles</span></a>
-<ul>
-<li><a href="#A-Font-Style-That-Prints-Nothing-Out"><span class="tocnumber">7.5.1</span> <span class="toctext">A Font Style That Prints Nothing Out</span></a></li>
-<li><a href="#Overprint-bold"><span class="tocnumber">7.5.2</span> <span class="toctext">Overprint &quot;bold&quot;</span></a></li>
-<li><a href="#Overprint-uline"><span class="tocnumber">7.5.3</span> <span class="toctext">Overprint &quot;uline&quot;</span></a></li>
-<li><a href="#Overprint-uscore"><span class="tocnumber">7.5.4</span> <span class="toctext">Overprint &quot;uscore&quot;</span></a></li>
-<li><a href="#Overprint-ulbold"><span class="tocnumber">7.5.5</span> <span class="toctext">Overprint &quot;ulbold&quot;</span></a></li>
-<li><a href="#Overprint-usbold"><span class="tocnumber">7.5.6</span> <span class="toctext">Overprint &quot;usbold&quot;</span></a></li>
-</ul></li>
-<li><a href="#Overprint-Font-Style-Notes"><span class="tocnumber">7.6</span> <span class="toctext">Overprint Font Style Notes</span></a></li>
-</ul></li>
-<li><a href="#INDEX-Structure"><span class="tocnumber">8</span> <span class="toctext">INDEX Structure</span></a></li>
-<li><a href="#LAYOUT"><span class="tocnumber">9</span> <span class="toctext">LAYOUT</span></a></li>
-<li><a href="#TOC"><span class="tocnumber">10</span> <span class="toctext">TOC</span></a></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [Introduction](#Introduction)
+- [Attribute/Value Pairs](#AttributeValue-Pairs)
+- [Odd and Even](#Odd-and-Even)
+- [BINCLUDE and GRAPHIC](#BINCLUDE-and-GRAPHIC)
+  - [Binary Data](#Binary-Data)
+  - [Image Files Actually Used in the Open Watcom Documents](#Image-Files-Actually-Used-in-the-Open-Watcom-Documents)
+  - [BINCLUDE](#BINCLUDE)
+    - [Attributes depth and reposition](#Attributes-depth-and-reposition)
+    - [Record Types](#Record-Types)
+    - [Output Sequencing](#Output-Sequencing)
+    - [The Following Element](#The-Following-Element)
+    - [Text Following the BINCLUDE Tag](#Text-Following-the-BINCLUDE-Tag)
+    - [An Unresolved Problem](#An-Unresolved-Problem)
+  - [GRAPHIC](#GRAPHIC)
+    - [Output Sequencing](#Output-Sequencing-2)
+    - [Multiple Columns](#Multiple-Columns)
+    - [Required Attributes](#Required-Attributes)
+    - [Optional Attributes](#Optional-Attributes)
+    - [The Following Element](#The-Following-Element-2)
+    - [Text Following the GRAPHIC Tag](#Text-Following-the-GRAPHIC-Tag)
+  - [Implementation](#Implementation)
+    - [BINCLUDE](#BINCLUDE-2)
+    - [GRAPHIC](#GRAPHIC-2)
+- [FIGLIST](#FIGLIST)
+- [FONTPAUSE](#FONTPAUSE)
+  - [Implementation Notes](#Implementation-Notes)
+- [FONTSTYLE](#FONTSTYLE)
+  - [The STARTVALUE Block](#The-STARTVALUE-Block)
+  - [The ENDVALUE Block](#The-ENDVALUE-Block)
+  - [Usage Notes](#Usage-Notes)
+  - [The LINEPROC Block](#The-LINEPROC-Block)
+    - [No LINEPROC Present](#No-LINEPROC-Present)
+    - [Empty LINEPROC Instances](#Empty-LINEPROC-Instances)
+    - [Sub-block Usage](#Sub-block-Usage)
+    - [The STARTVALUE Block](#The-STARTVALUE-Block-2)
+    - [The FIRSTWORD Block](#The-FIRSTWORD-Block)
+    - [The STARTWORD Block](#The-STARTWORD-Block)
+    - [The ENDWORD Block](#The-ENDWORD-Block)
+    - [The ENDVALUE Block](#The-ENDVALUE-Block-2)
+  - [Implementing Font Styles](#Implementing-Font-Styles)
+    - [A Font Style That Prints Nothing Out](#A-Font-Style-That-Prints-Nothing-Out)
+    - [Overprint "bold"](#Overprint-bold)
+    - [Overprint "uline"](#Overprint-uline)
+    - [Overprint "uscore"](#Overprint-uscore)
+    - [Overprint "ulbold"](#Overprint-ulbold)
+    - [Overprint "usbold"](#Overprint-usbold)
+  - [Overprint Font Style Notes](#Overprint-Font-Style-Notes)
+- [INDEX Structure](#INDEX-Structure)
+- [LAYOUT](#LAYOUT)
+- [TOC](#TOC)
+</details>
+
+#
 Introduction
 ------------
 

@@ -1,35 +1,21 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a>
-<ul>
-<li><a href="#TheDEFAULTFONT-Block"><span class="tocnumber">1.1</span> <span class="toctext">The :DEFAULTFONT Block</span></a></li>
-<li><a href="#MultipleFONTVALUE-Block-Instances"><span class="tocnumber">1.2</span> <span class="toctext">Multiple :FONTVALUE Block Instances</span></a></li>
-<li><a href="#The-FONT-Command-Line-Option"><span class="tocnumber">1.3</span> <span class="toctext">The FONT Command-Line Option</span></a></li>
-<li><a href="#Non-contiguous-Font-Numbers"><span class="tocnumber">1.4</span> <span class="toctext">Non-contiguous Font Numbers</span></a></li>
-<li><a href="#The-wgml-40-Font"><span class="tocnumber">1.5</span> <span class="toctext">The wgml 4.0 Font</span></a>
-<ul>
-<li><a href="#Computing-Line-Heights"><span class="tocnumber">1.5.1</span> <span class="toctext">Computing Line Heights</span></a></li>
-<li><a href="#Computing-Character-Widths"><span class="tocnumber">1.5.2</span> <span class="toctext">Computing Character Widths</span></a></li>
-</ul></li>
-<li><a href="#Control-Words-TI-and-TR"><span class="tocnumber">1.6</span> <span class="toctext">Control Words .TI and .TR</span></a></li>
-<li><a href="#TheINTRANS-Block"><span class="tocnumber">1.7</span> <span class="toctext">The :INTRANS Block</span></a></li>
-<li><a href="#TheOUTTRANS-Block"><span class="tocnumber">1.8</span> <span class="toctext">The :OUTTRANS Block</span></a></li>
-<li><a href="#TheWIDTH-Block"><span class="tocnumber">1.9</span> <span class="toctext">The :WIDTH Block</span></a></li>
-<li><a href="#Font-Styles"><span class="tocnumber">1.10</span> <span class="toctext">Font Styles</span></a></li>
-</ul></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [Introduction](#Introduction)
+  - [The :DEFAULTFONT Block](#TheDEFAULTFONT-Block)
+  - [Multiple :FONTVALUE Block Instances](#MultipleFONTVALUE-Block-Instances)
+  - [The FONT Command-Line Option](#The-FONT-Command-Line-Option)
+  - [Non-contiguous Font Numbers](#Non-contiguous-Font-Numbers)
+  - [The wgml 4.0 Font](#The-wgml-40-Font)
+    - [Computing Line Heights](#Computing-Line-Heights)
+    - [Computing Character Widths](#Computing-Character-Widths)
+  - [Control Words .TI and .TR](#Control-Words-TI-and-TR)
+  - [The :INTRANS Block](#TheINTRANS-Block)
+  - [The :OUTTRANS Block](#TheOUTTRANS-Block)
+  - [The :WIDTH Block](#TheWIDTH-Block)
+  - [Font Styles](#Font-Styles)
+</details>
+
+#
 Introduction
 ------------
 

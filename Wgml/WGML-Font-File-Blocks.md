@@ -1,23 +1,13 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#The-Attributes"><span class="tocnumber">1</span> <span class="toctext">The Attributes</span></a></li>
-<li><a href="#The-CharacterDescriptionBlock-Structure"><span class="tocnumber">2</span> <span class="toctext">The CharacterDescriptionBlock Structure</span></a></li>
-<li><a href="#TheINTRANS-Block"><span class="tocnumber">3</span> <span class="toctext">The :INTRANS Block</span></a></li>
-<li><a href="#TheOUTTRANS-Block"><span class="tocnumber">4</span> <span class="toctext">The :OUTTRANS Block</span></a></li>
-<li><a href="#TheWIDTH-Block"><span class="tocnumber">5</span> <span class="toctext">The :WIDTH Block</span></a></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [The Attributes](#the-attributes)
+- [The CharacterDescriptionBlock Structure](#the-characterdescriptionblock-structure)
+- [The :INTRANS Block](#the-intrans-block)
+- [The :OUTTRANS Block](#the-outtrans-block)
+- [The :WIDTH Block](#the-width-block)
+</details>
+
+#
 The Attributes
 --------------
 

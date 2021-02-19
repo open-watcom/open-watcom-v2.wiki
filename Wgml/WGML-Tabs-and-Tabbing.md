@@ -1,33 +1,21 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#Keyboard-Tabbing"><span class="tocnumber">2</span> <span class="toctext">Keyboard Tabbing</span></a></li>
-<li><a href="#wgml-Tabbing"><span class="tocnumber">3</span> <span class="toctext">wgml Tabbing</span></a>
-<ul>
-<li><a href="#The-Default-Tab-Stops"><span class="tocnumber">3.1</span> <span class="toctext">The Default Tab Stops</span></a></li>
-<li><a href="#Default-Tabs-and-Output-Lines"><span class="tocnumber">3.2</span> <span class="toctext">Default Tabs and Output Lines</span></a></li>
-<li><a href="#User-Specified-Tab-Stops"><span class="tocnumber">3.3</span> <span class="toctext">User-Specified Tab Stops</span></a></li>
-<li><a href="#Tab-Stop-Format"><span class="tocnumber">3.4</span> <span class="toctext">Tab Stop Format</span></a></li>
-<li><a href="#Alignment"><span class="tocnumber">3.5</span> <span class="toctext">Alignment</span></a></li>
-<li><a href="#Fill-Characters"><span class="tocnumber">3.6</span> <span class="toctext">Fill Characters</span></a></li>
-<li><a href="#Tab-Character-Scope"><span class="tocnumber">3.7</span> <span class="toctext">Tab Character Scope</span></a></li>
-<li><a href="#Tab-based-Tables"><span class="tocnumber">3.8</span> <span class="toctext">Tab-based Tables</span></a></li>
-<li><a href="#Tab-Markers"><span class="tocnumber">3.9</span> <span class="toctext">Tab Markers</span></a></li>
-<li><a href="#Implementation"><span class="tocnumber">3.10</span> <span class="toctext">Implementation</span></a></li>
-</ul></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [Introduction](#Introduction)
+- [Keyboard Tabbing](#Keyboard-Tabbing)
+- [wgml Tabbing](#wgml-Tabbing)
+  - [The Default Tab Stops](#The-Default-Tab-Stops)
+  - [Default Tabs and Output Lines](#Default-Tabs-and-Output-Lines)
+  - [User-Specified Tab Stops](#User-Specified-Tab-Stops)
+  - [Tab Stop Format](#Tab-Stop-Format)
+  - [Alignment](#Alignment)
+  - [Fill Characters](#Fill-Characters)
+  - [Tab Character Scope](#Tab-Character-Scope)
+  - [Tab-based Tables](#Tab-based-Tables)
+  - [Tab Markers](#Tab-Markers)
+  - [Implementation](#Implementation)
+</details>
+
+#
 Introduction
 ------------
 

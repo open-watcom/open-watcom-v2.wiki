@@ -1,41 +1,25 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#Documented-Search-Paths"><span class="tocnumber">2</span> <span class="toctext">Documented Search Paths</span></a></li>
-<li><a href="#Actual-Search-Paths"><span class="tocnumber">3</span> <span class="toctext">Actual Search Paths</span></a>
-<ul>
-<li><a href="#Search-Targets"><span class="tocnumber">3.1</span> <span class="toctext">Search Targets</span></a></li>
-<li><a href="#Individual-Location-Tests"><span class="tocnumber">3.2</span> <span class="toctext">Individual Location Tests</span></a></li>
-<li><a href="#Location-Pair-Testing"><span class="tocnumber">3.3</span> <span class="toctext">Location Pair Testing</span></a></li>
-<li><a href="#Search-Paths-Observed"><span class="tocnumber">3.4</span> <span class="toctext">Search Paths Observed</span></a></li>
-</ul></li>
-<li><a href="#Using-Search-Paths"><span class="tocnumber">4</span> <span class="toctext">Using Search Paths</span></a>
-<ul>
-<li><a href="#Finding-One-File"><span class="tocnumber">4.1</span> <span class="toctext">Finding One File</span></a>
-<ul>
-<li><a href="#Depth-First-or-Breadth-First-Searching"><span class="tocnumber">4.1.1</span> <span class="toctext">Depth-First or Breadth-First Searching?</span></a></li>
-<li><a href="#wgml-Option-Files"><span class="tocnumber">4.1.2</span> <span class="toctext">wgml Option Files</span></a></li>
-<li><a href="#wgml-Source-Files"><span class="tocnumber">4.1.3</span> <span class="toctext">wgml Source Files</span></a></li>
-<li><a href="#gendev-Source-Files"><span class="tocnumber">4.1.4</span> <span class="toctext">gendev Source Files</span></a></li>
-<li><a href="#wgml-Binary-Device-Library-Files"><span class="tocnumber">4.1.5</span> <span class="toctext">wgml Binary Device Library Files</span></a></li>
-</ul></li>
-<li><a href="#Finding-Device-Libraries"><span class="tocnumber">4.2</span> <span class="toctext">Finding Device Libraries</span></a></li>
-</ul></li>
-<li><a href="#Specified-Paths"><span class="tocnumber">5</span> <span class="toctext">Specified Paths</span></a></li>
-<li><a href="#Design-and-Coding-Implications"><span class="tocnumber">6</span> <span class="toctext">Design and Coding Implications</span></a></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [Introduction](#Introduction)
+- [Documented Search Paths](#Documented-Search-Paths)
+- [Actual Search Paths](#Actual-Search-Paths)
+  - [Search Targets](#Search-Targets)
+  - [Individual Location Tests](#Individual-Location-Tests)
+  - [Location Pair Testing](#Location-Pair-Testing)
+  - [Search Paths Observed](#Search-Paths-Observed)
+- [Using Search Paths](#Using-Search-Paths)
+  - [Finding One File](#Finding-One-File)
+    - [Depth-First or Breadth-First Searching?](#Depth-First-or-Breadth-First-Searching)
+    - [wgml Option Files](#wgml-Option-Files)
+    - [wgml Source Files](#wgml-Source-Files)
+    - [gendev Source Files](#gendev-Source-Files)
+    - [wgml Binary Device Library Files](#wgml-Binary-Device-Library-Files)
+  - [Finding Device Libraries](#Finding-Device-Libraries)
+- [Specified Paths](#Specified-Paths)
+- [Design and Coding Implications](#Design-and-Coding-Implications)
+</details>
+
+#
 Introduction
 ------------
 

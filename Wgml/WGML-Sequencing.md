@@ -1,77 +1,49 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#Startup-and-General-Processing"><span class="tocnumber">2</span> <span class="toctext">Startup and General Processing</span></a>
-<ul>
-<li><a href="#The-Initial-Startup-Sequence"><span class="tocnumber">2.1</span> <span class="toctext">The Initial Startup Sequence</span></a></li>
-<li><a href="#How-This-Was-Determined"><span class="tocnumber">2.2</span> <span class="toctext">How This Was Determined</span></a></li>
-<li><a href="#Supplemental-Tests"><span class="tocnumber">2.3</span> <span class="toctext">Supplemental Tests</span></a></li>
-<li><a href="#General-Processing"><span class="tocnumber">2.4</span> <span class="toctext">General Processing</span></a></li>
-<li><a href="#The-Last-Document-Pass"><span class="tocnumber">2.5</span> <span class="toctext">The Last Document Pass</span></a>
-<ul>
-<li><a href="#The-Observed-Behavior"><span class="tocnumber">2.5.1</span> <span class="toctext">The Observed Behavior</span></a>
-<ul>
-<li><a href="#Initial-Vertical-Positioning"><span class="tocnumber">2.5.1.1</span> <span class="toctext">Initial Vertical Positioning</span></a></li>
-<li><a href="#The-Flag-set_margin"><span class="tocnumber">2.5.1.2</span> <span class="toctext">The Flag set_margin</span></a></li>
-<li><a href="#Establishing-the-Left-Margin"><span class="tocnumber">2.5.1.3</span> <span class="toctext">Establishing the Left Margin</span></a></li>
-<li><a href="#First-Text-Line"><span class="tocnumber">2.5.1.4</span> <span class="toctext">First Text Line</span></a>
-<ul>
-<li><a href="#P-With-Indent"><span class="tocnumber">2.5.1.4.1</span> <span class="toctext">:P With Indent</span></a></li>
-<li><a href="#Centered-Titles-Requiring-a-Font-Switch"><span class="tocnumber">2.5.1.4.2</span> <span class="toctext">Centered Titles Requiring a Font Switch</span></a></li>
-<li><a href="#Additional-Observations"><span class="tocnumber">2.5.1.4.3</span> <span class="toctext">Additional Observations</span></a></li>
-</ul></li>
-</ul></li>
-<li><a href="#The-Actual-Implementation"><span class="tocnumber">2.5.2</span> <span class="toctext">The Actual Implementation</span></a></li>
-</ul></li>
-<li><a href="#Possible-Future-Research"><span class="tocnumber">2.6</span> <span class="toctext">Possible Future Research</span></a></li>
-</ul></li>
-<li><a href="#Outputting-Lines"><span class="tocnumber">3</span> <span class="toctext">Outputting Lines</span></a>
-<ul>
-<li><a href="#The-Physical-Device-Model"><span class="tocnumber">3.1</span> <span class="toctext">The Physical Device Model</span></a></li>
-<li><a href="#Text-Line-Model"><span class="tocnumber">3.2</span> <span class="toctext">Text Line Model</span></a>
-<ul>
-<li><a href="#Insights-Into-wgml-40-Layout"><span class="tocnumber">3.2.1</span> <span class="toctext">Insights Into wgml 4.0 Layout</span></a></li>
-</ul></li>
-<li><a href="#Program-Context-Model"><span class="tocnumber">3.3</span> <span class="toctext">Program Context Model</span></a></li>
-<li><a href="#The-Sequence-for-Text-Lines"><span class="tocnumber">3.4</span> <span class="toctext">The Sequence for Text Lines</span></a></li>
-<li><a href="#The-Sequences-for-Boxing"><span class="tocnumber">3.5</span> <span class="toctext">The Sequences for Boxing</span></a></li>
-<li><a href="#Related-Topics"><span class="tocnumber">3.6</span> <span class="toctext">Related Topics</span></a>
-<ul>
-<li><a href="#The-Normal-Vertical-Positioning"><span class="tocnumber">3.6.1</span> <span class="toctext">The Normal Vertical Positioning</span></a></li>
-<li><a href="#The-Overprint-Vertical-Positioning"><span class="tocnumber">3.6.2</span> <span class="toctext">The Overprint Vertical Positioning</span></a></li>
-<li><a href="#Device-Pages"><span class="tocnumber">3.6.3</span> <span class="toctext">Device Pages</span></a></li>
-<li><a href="#NEWPAGE-andPAUSE"><span class="tocnumber">3.6.4</span> <span class="toctext">:NEWPAGE and :PAUSE</span></a></li>
-<li><a href="#ABSOLUTEADDRESS-andNEWLINE"><span class="tocnumber">3.6.5</span> <span class="toctext">:ABSOLUTEADDRESS and :NEWLINE</span></a></li>
-</ul></li>
-</ul></li>
-<li><a href="#Applying-Font-Styles"><span class="tocnumber">4</span> <span class="toctext">Applying Font Styles</span></a>
-<ul>
-<li><a href="#The-First-Line-Pass-Sequence"><span class="tocnumber">4.1</span> <span class="toctext">The First Line Pass Sequence</span></a></li>
-<li><a href="#The-Subsequent-Line-Pass-Sequence"><span class="tocnumber">4.2</span> <span class="toctext">The Subsequent Line Pass Sequence</span></a></li>
-<li><a href="#TheLINEPROC-Block-With-ulineonulineoff"><span class="tocnumber">4.3</span> <span class="toctext">The :LINEPROC Block With %ulineon()/%ulineoff()</span></a></li>
-<li><a href="#Drawing-Lines-Using-Characters"><span class="tocnumber">4.4</span> <span class="toctext">Drawing Lines Using Characters</span></a></li>
-<li><a href="#Supplemental-Tests-1"><span class="tocnumber">4.5</span> <span class="toctext">Supplemental Tests</span></a></li>
-<li><a href="#Horizontal-Positioning"><span class="tocnumber">4.6</span> <span class="toctext">Horizontal Positioning</span></a></li>
-</ul></li>
-<li><a href="#Switching-Fonts"><span class="tocnumber">5</span> <span class="toctext">Switching Fonts</span></a>
-<ul>
-<li><a href="#The-Normal-Sequence"><span class="tocnumber">5.1</span> <span class="toctext">The Normal Sequence</span></a></li>
-<li><a href="#Evaluating-Function-Blocks"><span class="tocnumber">5.2</span> <span class="toctext">Evaluating Function Blocks</span></a></li>
-<li><a href="#Modified-Sequence-Used-With-ulineonulineoff"><span class="tocnumber">5.3</span> <span class="toctext">Modified Sequence Used With %ulineon()/%ulineoff()</span></a></li>
-</ul></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [Introduction](#Introduction)
+- [Startup and General Processing](#Startup-and-General-Processing)
+  - [The Initial Startup Sequence](#The-Initial-Startup-Sequence)
+  - [How This Was Determined](#How-This-Was-Determined)
+  - [Supplemental Tests](#Supplemental-Tests)
+  - [General Processing](#General-Processing)
+  - [The Last Document Pass](#The-Last-Document-Pass)
+    - [The Observed Behavior](#The-Observed-Behavior)
+      - [Initial Vertical Positioning](#Initial-Vertical-Positioning)
+      - [The Flag set_margin](#The-Flag-set_margin)
+      - [Establishing the Left Margin](#Establishing-the-Left-Margin)
+      - [First Text Line](#First-Text-Line)
+        - [:P With Indent](#P-With-Indent)
+        - [Centered Titles Requiring a Font Switch](#Centered-Titles-Requiring-a-Font-Switch)
+        - [Additional Observations](#Additional-Observations)
+    - [The Actual Implementation](#The-Actual-Implementation)
+  - [Possible Future Research](#Possible-Future-Research)
+- [Outputting Lines](#Outputting-Lines)
+  - [The Physical Device Model](#The-Physical-Device-Model)
+  - [Text Line Model](#Text-Line-Model)
+    - [Insights Into wgml 4.0 Layout](#Insights-Into-wgml-40-Layout)
+  - [Program Context Model](#Program-Context-Model)
+  - [The Sequence for Text Lines](#The-Sequence-for-Text-Lines)
+  - [The Sequences for Boxing](#The-Sequences-for-Boxing)
+  - [Related Topics](#Related-Topics)
+    - [The Normal Vertical Positioning](#The-Normal-Vertical-Positioning)
+    - [The Overprint Vertical Positioning](#The-Overprint-Vertical-Positioning)
+    - [Device Pages](#Device-Pages)
+    - [:NEWPAGE and :PAUSE](#NEWPAGE-andPAUSE)
+    - [:ABSOLUTEADDRESS and :NEWLINE](#ABSOLUTEADDRESS-andNEWLINE)
+- [Applying Font Styles](#Applying-Font-Styles)
+  - [The First Line Pass Sequence](#The-First-Line-Pass-Sequence)
+  - [The Subsequent Line Pass Sequence](#The-Subsequent-Line-Pass-Sequence)
+  - [The :LINEPROC Block With %ulineon()/%ulineoff()](#TheLINEPROC-Block-With-ulineonulineoff)
+  - [Drawing Lines Using Characters](#Drawing-Lines-Using-Characters)
+  - [Supplemental Tests](#Supplemental-Tests-1)
+  - [Horizontal Positioning](#Horizontal-Positioning)
+- [Switching Fonts](#Switching-Fonts)
+  - [The Normal Sequence](#The-Normal-Sequence)
+  - [Evaluating Function Blocks](#Evaluating-Function-Blocks)
+  - [Modified Sequence Used With %ulineon()/%ulineoff()](#Modified-Sequence-Used-With-ulineonulineoff)
+</details>
+
+#
 Introduction
 ------------
 

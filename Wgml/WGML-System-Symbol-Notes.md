@@ -1,26 +1,14 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#Line-and-Page-Numbers"><span class="tocnumber">2</span> <span class="toctext">Line and Page Numbers</span></a>
-<ul>
-<li><a href="#Page-Numbers-in-Script-and-WGML"><span class="tocnumber">2.1</span> <span class="toctext">Page Numbers in Script and WGML</span></a></li>
-<li><a href="#Line-Number-Symbols"><span class="tocnumber">2.2</span> <span class="toctext">Line Number Symbols</span></a></li>
-<li><a href="#When-Page-Number-Symbols-Update"><span class="tocnumber">2.3</span> <span class="toctext">When Page Number Symbols Update</span></a></li>
-<li><a href="#Practical-Considerations"><span class="tocnumber">2.4</span> <span class="toctext">Practical Considerations</span></a></li>
-</ul></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [Introduction](#Introduction)
+- [Line and Page Numbers](#Line-and-Page-Numbers)
+  - [Page Numbers in Script and WGML](#Page-Numbers-in-Script-and-WGML)
+  - [Line Number Symbols](#Line-Number-Symbols)
+  - [When Page Number Symbols Update](#When-Page-Number-Symbols-Update)
+  - [Practical Considerations](#Practical-Considerations)
+</details>
+
+#
 Introduction
 ------------
 
