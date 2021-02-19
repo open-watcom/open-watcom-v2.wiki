@@ -1,8 +1,6 @@
-<details><summary>C++</summary>
+<details><summary>Table of Contents</summary>
 
-Table of Contents
 =================
-
 - [Justification](#Justification)
 - [Apologia](#Apologia)
 - [Preliminary Notes](#Preliminary-Notes)
