@@ -1,7 +1,6 @@
 <h1><details><summary>Table of Contents</summary><h3>
 
-###
-- [Justification](#Justification)
+### - [Justification](#Justification)
 - [Apologia](#Apologia)
 - [Preliminary Notes](#Preliminary-Notes)
   - [Existing Documentation](#Existing-Documentation)
