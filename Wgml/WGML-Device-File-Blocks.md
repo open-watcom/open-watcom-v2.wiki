@@ -1,32 +1,22 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#The-Attributes"><span class="tocnumber">1</span> <span class="toctext">The Attributes</span></a></li>
-<li><a href="#TheBOX-Block"><span class="tocnumber">2</span> <span class="toctext">The :BOX Block</span></a></li>
-<li><a href="#TheDEFAULTFONT-Block"><span class="tocnumber">3</span> <span class="toctext">The :DEFAULTFONT Block</span></a></li>
-<li><a href="#TheDEVICEFONT-Block"><span class="tocnumber">4</span> <span class="toctext">The :DEVICEFONT Block</span></a></li>
-<li><a href="#The-FontAttribute-Structure"><span class="tocnumber">5</span> <span class="toctext">The FontAttribute Structure</span></a></li>
-<li><a href="#TheFONTPAUSE-Block"><span class="tocnumber">6</span> <span class="toctext">The :FONTPAUSE Block</span></a></li>
-<li><a href="#TheINTRANS-Block"><span class="tocnumber">7</span> <span class="toctext">The :INTRANS Block</span></a></li>
-<li><a href="#TheOUTTRANS-Block"><span class="tocnumber">8</span> <span class="toctext">The :OUTTRANS Block</span></a></li>
-<li><a href="#The-PagegeometryBlock-Struct"><span class="tocnumber">9</span> <span class="toctext">The PagegeometryBlock Struct</span></a></li>
-<li><a href="#ThePAGEOFFSET-Block"><span class="tocnumber">10</span> <span class="toctext">The :PAGEOFFSET Block</span></a></li>
-<li><a href="#ThePAGESTART-Block"><span class="tocnumber">11</span> <span class="toctext">The :PAGESTART Block</span></a></li>
-<li><a href="#ThePAUSE-Block"><span class="tocnumber">12</span> <span class="toctext">The :PAUSE Block</span></a></li>
-<li><a href="#The-TranslationBlock-Structure"><span class="tocnumber">13</span> <span class="toctext">The TranslationBlock Structure</span></a></li>
-<li><a href="#TheUNDERSCORE-Block"><span class="tocnumber">14</span> <span class="toctext">The :UNDERSCORE Block</span></a></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [The Attributes](#The-Attributes)
+- [The :BOX Block](#TheBOX-Block)
+- [The :DEFAULTFONT Block](#TheDEFAULTFONT-Block)
+- [The :DEVICEFONT Block](#TheDEVICEFONT-Block)
+- [The FontAttribute Structure](#The-FontAttribute-Structure)
+- [The :FONTPAUSE Block](#TheFONTPAUSE-Block)
+- [The :INTRANS Block](#TheINTRANS-Block)
+- [The :OUTTRANS Block](#TheOUTTRANS-Block)
+- [The PagegeometryBlock Struct](#The-PagegeometryBlock-Struct)
+- [The :PAGEOFFSET Block](#ThePAGEOFFSET-Block)
+- [The :PAGESTART Block](#ThePAGESTART-Block)
+- [The :PAUSE Block](#ThePAUSE-Block)
+- [The TranslationBlock Structure](#The-TranslationBlock-Structure)
+- [The :UNDERSCORE Block](#TheUNDERSCORE-Block)
+</details>
+
+#
 The Attributes
 --------------
 
