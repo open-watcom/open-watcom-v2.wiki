@@ -10,33 +10,6 @@ Table of Contents
   - [Designators](#Designators-2)
   - [Related Items](#Related-Items)
 
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#Special-Tags"><span class="tocnumber">2</span> <span class="toctext">Special Tags</span></a>
-<ul>
-<li><a href="#TheCMT-Tag"><span class="tocnumber">2.1</span> <span class="toctext">The :CMT. Tag</span></a></li>
-<li><a href="#TheINCLUDE-Tag"><span class="tocnumber">2.2</span> <span class="toctext">The :INCLUDE. Tag</span></a></li>
-</ul></li>
-<li><a href="#Designators"><span class="tocnumber">3</span> <span class="toctext">Designators</span></a>
-<ul>
-<li><a href="#Count-Fields"><span class="tocnumber">3.1</span> <span class="toctext">&quot;Count&quot; Fields</span></a></li>
-<li><a href="#Designators-2"><span class="tocnumber">3.2</span> <span class="toctext">Designators</span></a></li>
-<li><a href="#Related-Items"><span class="tocnumber">3.3</span> <span class="toctext">Related Items</span></a></li>
-</ul></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
-
 Introduction
 ------------
 
