@@ -1,22 +1,12 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#Common-Attributes"><span class="tocnumber">2</span> <span class="toctext">Common Attributes</span></a></li>
-<li><a href="#TheINTRANS-Block"><span class="tocnumber">3</span> <span class="toctext">The :INTRANS Block</span></a></li>
-<li><a href="#TheOUTTRANS-Block"><span class="tocnumber">4</span> <span class="toctext">The :OUTTRANS Block</span></a></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [Introduction](#Introduction)
+- [Common Attributes](#Common-Attributes)
+- [The :INTRANS Block](#TheINTRANS-Block)
+- [The :OUTTRANS Block](#TheOUTTRANS-Block)
+</details>
+
+#
 Introduction
 ------------
 
