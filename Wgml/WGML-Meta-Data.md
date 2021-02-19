@@ -1,5 +1,4 @@
-Table of Contents
-=================
+<details><summary>Table of Contents</summary>
 
 - [Introduction](#introduction)
 - [Special-Tags](#special-tags)
@@ -9,7 +8,9 @@ Table of Contents
   - ["Count" Fields](#count-fields)
   - [Designators](#designators-1)
   - [Related Items](#related-items)
+<details>
 
+#
 Introduction
 ------------
 
