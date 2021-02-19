@@ -1,34 +1,18 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a>
-<ul>
-<li><a href="#Device-PS"><span class="tocnumber">1.1</span> <span class="toctext">Device PS</span></a>
-<ul>
-<li><a href="#The-Available-Fonts"><span class="tocnumber">1.1.1</span> <span class="toctext">The Available Fonts</span></a></li>
-<li><a href="#PostScript-Language-Statements"><span class="tocnumber">1.1.2</span> <span class="toctext">PostScript Language Statements</span></a></li>
-<li><a href="#Document-Text"><span class="tocnumber">1.1.3</span> <span class="toctext">Document Text</span></a>
-<ul>
-<li><a href="#Text-Output-As-Such"><span class="tocnumber">1.1.3.1</span> <span class="toctext">Text Output As Such</span></a></li>
-<li><a href="#The-Sequence--shwd-"><span class="tocnumber">1.1.3.2</span> <span class="toctext">The Sequence &quot;() shwd &quot;</span></a></li>
-<li><a href="#Text-That-Spans-Two-Output-Records"><span class="tocnumber">1.1.3.3</span> <span class="toctext">Text That Spans Two Output Records</span></a></li>
-<li><a href="#Spacing-For-Justified-Text"><span class="tocnumber">1.1.3.4</span> <span class="toctext">Spacing For Justified Text</span></a></li>
-<li><a href="#Subscripts-and-Superscripts"><span class="tocnumber">1.1.3.5</span> <span class="toctext">Subscripts and Superscripts</span></a></li>
-</ul></li>
-</ul></li>
-</ul></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [Introduction](#Introduction)
+  - [Device PS](#Device-PS)
+    - [The Available Fonts](#The-Available-Fonts)
+    - [PostScript Language Statements](#PostScript-Language-Statements)
+    - [Document Text](#Document-Text)
+      - [Text Output As Such](#Text-Output-As-Such)
+      - [The Sequence "() shwd "](#The-Sequence--shwd-)
+      - [Text That Spans Two Output Records](#Text-That-Spans-Two-Output-Records)
+      - [Spacing For Justified Text](#Spacing-For-Justified-Text)
+      - [Subscripts and Superscripts](#Subscripts-and-Superscripts)
+</details>
+
+#
 Introduction
 ------------
 
