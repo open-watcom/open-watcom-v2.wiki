@@ -9,11 +9,11 @@
 - [The :INTRANS Block](#TheINTRANS-Block)
 - [The :OUTTRANS Block](#TheOUTTRANS-Block)
 - [The PagegeometryBlock Struct](#The-PagegeometryBlock-Struct)
-- [The :PAGEOFFSET Block](#ThePAGEOFFSET-Block)
-- [The :PAGESTART Block](#ThePAGESTART-Block)
-- [The :PAUSE Block](#ThePAUSE-Block)
+- [The :PAGEOFFSET Block](#the-pageoffset-block)
+- [The :PAGESTART Block](#the-pagestart-block)
+- [The :PAUSE Block](#the-pause-block)
 - [The TranslationBlock Structure](#The-TranslationBlock-Structure)
-- [The :UNDERSCORE Block](#TheUNDERSCORE-Block)
+- [The :UNDERSCORE Block](#the-underscore-block)
 </details>
 
 #
