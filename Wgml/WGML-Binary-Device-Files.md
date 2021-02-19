@@ -1,60 +1,36 @@
-<table>
-<colgroup>
-<col width="100%" />
-</colgroup>
-<tbody>
-<tr class="odd">
-<td><div id="toctitle">
-<h2 id="contents">Contents</h2>
-</div>
-<ul>
-<li><a href="#Introduction"><span class="tocnumber">1</span> <span class="toctext">Introduction</span></a></li>
-<li><a href="#Preliminary-Notes"><span class="tocnumber">2</span> <span class="toctext">Preliminary Notes</span></a>
-<ul>
-<li><a href="#Psuedo-Code-Format"><span class="tocnumber">2.1</span> <span class="toctext">Psuedo-Code Format</span></a></li>
-<li><a href="#Source-Format"><span class="tocnumber">2.2</span> <span class="toctext">Source Format</span></a>
-<ul>
-<li><a href="#Block-Structure"><span class="tocnumber">2.2.1</span> <span class="toctext">Block Structure</span></a></li>
-<li><a href="#Orthography"><span class="tocnumber">2.2.2</span> <span class="toctext">Orthography</span></a></li>
-</ul></li>
-<li><a href="#Differences-Between-Versions"><span class="tocnumber">2.3</span> <span class="toctext">Differences Between Versions</span></a></li>
-<li><a href="#Invariant-Order"><span class="tocnumber">2.4</span> <span class="toctext">Invariant Order</span></a></li>
-<li><a href="#Common-Semantic-Elements"><span class="tocnumber">2.5</span> <span class="toctext">Common Semantic Elements</span></a></li>
-<li><a href="#Analysis-Technique"><span class="tocnumber">2.6</span> <span class="toctext">Analysis Technique</span></a></li>
-</ul></li>
-<li><a href="#Device-Library-File-Formats"><span class="tocnumber">3</span> <span class="toctext">Device Library File Formats</span></a>
-<ul>
-<li><a href="#The-Header"><span class="tocnumber">3.1</span> <span class="toctext">The Header</span></a></li>
-<li><a href="#The-Directory-File"><span class="tocnumber">3.2</span> <span class="toctext">The Directory File</span></a></li>
-<li><a href="#Device-Library-Member-Files"><span class="tocnumber">3.3</span> <span class="toctext">Device Library Member Files</span></a>
-<ul>
-<li><a href="#Discriminator"><span class="tocnumber">3.3.1</span> <span class="toctext">Discriminator</span></a></li>
-<li><a href="#Device-File-Format"><span class="tocnumber">3.3.2</span> <span class="toctext">Device File Format</span></a>
-<ul>
-<li><a href="#The-Source-Format"><span class="tocnumber">3.3.2.1</span> <span class="toctext">The Source Format</span></a></li>
-<li><a href="#The-Binary-Format"><span class="tocnumber">3.3.2.2</span> <span class="toctext">The Binary Format</span></a></li>
-<li><a href="#Sizing-Data"><span class="tocnumber">3.3.2.3</span> <span class="toctext">Sizing Data</span></a></li>
-</ul></li>
-<li><a href="#Driver-File-Format"><span class="tocnumber">3.3.3</span> <span class="toctext">Driver File Format</span></a>
-<ul>
-<li><a href="#The-Source-Format-2"><span class="tocnumber">3.3.3.1</span> <span class="toctext">The Source Format</span></a></li>
-<li><a href="#The-Binary-Format-2"><span class="tocnumber">3.3.3.2</span> <span class="toctext">The Binary Format</span></a></li>
-<li><a href="#Sizing-Data-2"><span class="tocnumber">3.3.3.3</span> <span class="toctext">Sizing Data</span></a></li>
-</ul></li>
-<li><a href="#Font-File-Format"><span class="tocnumber">3.3.4</span> <span class="toctext">Font File Format</span></a>
-<ul>
-<li><a href="#The-Source-Format-3"><span class="tocnumber">3.3.4.1</span> <span class="toctext">The Source Format</span></a></li>
-<li><a href="#The-Binary-Format-3"><span class="tocnumber">3.3.4.2</span> <span class="toctext">The Binary Format</span></a></li>
-<li><a href="#Sizing-Data-3"><span class="tocnumber">3.3.4.3</span> <span class="toctext">Sizing Data</span></a></li>
-</ul></li>
-</ul></li>
-<li><a href="#Padding"><span class="tocnumber">3.4</span> <span class="toctext">Padding</span></a></li>
-</ul></li>
-</ul></td>
-</tr>
-</tbody>
-</table>
+<details><summary>Table of Contents</summary>
 
+- [Introduction](#Introduction)
+- [Preliminary Notes](#Preliminary-Notes)
+  - [Pseudo-Code Format](#Pseudo-Code-Format)
+  - [Source Format](#Source-Format)
+    - [Block Structure](#Block-Structure)
+    - [Orthography](#Orthography)
+  - [Differences Between Versions](#Differences-Between-Versions)
+  - [Invariant Order](#Invariant-Order)
+  - [Common Semantic Elements](#Common-Semantic-Elements)
+  - [Analysis Technique](#Analysis-Technique)
+- [Device Library File Formats](#Device-Library-File-Formats)
+  - [The Header](#The-Header)
+  - [The Directory File](#The-Directory-File)
+  - [Device Library Member Files](#Device-Library-Member-Files)
+    - [Discriminator](#Discriminator)
+    - [Device File Format](#Device-File-Format)
+      - [The Source Format](#The-Source-Format)
+      - [The Binary Format](#The-Binary-Format)
+      - [Sizing Data](#Sizing-Data)
+    - [Driver File Format](#Driver-File-Format)
+      - [The Source Format](#The-Source-Format-1)
+      - [The Binary Format](#The-Binary-Format-1)
+      - [Sizing Data](#Sizing-Data-1)
+    - [Font File Format](#Font-File-Format)
+      - [The Source Format](#The-Source-Format-2)
+      - [The Binary Format](#The-Binary-Format-2)
+      - [Sizing Data](#Sizing-Data-2)
+  - [Padding](#Padding)
+</details>
+
+#
 Introduction
 ------------
 
@@ -70,7 +46,7 @@ The attributes that are used to build the entries in the directory file are disc
 Preliminary Notes
 -----------------
 
-### Psuedo-Code Format
+### Pseudo-Code Format
 
 The decoded structures in the binary device files are expressed in a "sort-of C struct" form which should make the structure found clear to anyone reading this Wiki. They may or may not be valid "C" code.
 
