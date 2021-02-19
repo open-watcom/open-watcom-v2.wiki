@@ -1,14 +1,14 @@
 Table of Contents
 =================
 
-- [Introduction](#Introduction)
-- [Special-Tags](#Special-Tags)
+- [Introduction](#introduction)
+- [Special-Tags](#special-tags)
   - [The :CMT. Tag](#the-cmt-tag)
   - [The :INCLUDE. Tag](#the-include-tag)
-- [Designators](#Designators)
-  - ["Count" Fields](#Count-Fields)
-  - [Designators](#Designators-2)
-  - [Related Items](#Related-Items)
+- [Designators](#designators)
+  - ["Count" Fields](#count-fields)
+  - [Designators](#designators-1)
+  - [Related Items](#related-items)
 
 Introduction
 ------------
