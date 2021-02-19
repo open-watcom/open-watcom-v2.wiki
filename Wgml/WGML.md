@@ -934,12 +934,7 @@ Use of these functions was recommended and it has, indeed, been helpful. But it 
 
 In particular: \_MAX\_PATH will be used to enforce the maximum file path length whenever a file name is being worked with, including the relevant command-line parameters and the paths found in the environment variables. This check will be used especially when creating a file name from component parts. And, since file names and paths generally are provided by the user, messages will be emitted to advise the user of the problem giving the specific path and/or file name involved.
 
-!!!!!!!!!!!!!!
-!!! OW 2.0 !!!
-!!!!!!!!!!!!!!
-
-Safer C functions are not widely implemented and therefore such solution is not portable.
-The code needs to be reworked to use ISO C functions as much as possible instead of Safer C functions.
+> **_OW 2.0:_**  Safer C functions are not widely implemented and therefore such solution is not portable. The code needs to be reworked to use ISO C functions as much as possible instead of Safer C functions.
 
 ### Which Functions to Use
 
@@ -951,9 +946,4 @@ Functions specific to Watcom and available for all targets, including Linux, wil
 
 The attempt to smooth out header file discrepancies between Linux and the other targets represented by lhdirect.h/.c will continue as needed. All my code will compile and link for all four targets. Whether it works when executed under Linux is something I cannot verify and so will not concern myself with.
 
-!!!!!!!!!!!!!!
-!!! OW 2.0 !!!
-!!!!!!!!!!!!!!
-
-The code needs to be reworked to use ISO C functions as much as possible.
-
+> **_OW 2.0:_**  The code needs to be reworked to use ISO C functions as much as possible.
