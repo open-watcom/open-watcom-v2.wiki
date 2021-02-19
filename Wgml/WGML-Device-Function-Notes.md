@@ -39,7 +39,7 @@
     - [Implementation Notes](#Implementation-Notes-9)
   - [User Interaction Device Functions](#User-Interaction-Device-Functions)
     - [Implementation Notes](#Implementation-Notes-10)
-  - [Using :UNDERSCORE](#UsingUNDERSCORE)
+  - [Using :UNDERSCORE](#using-underscore)
     - [Implementation Notes](#Implementation-Notes-11)
   - [Other Functions](#Other-Functions)
     - [%cancel() Implementation](#cancel-Implementation)
