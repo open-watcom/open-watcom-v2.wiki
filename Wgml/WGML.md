@@ -1,6 +1,6 @@
+=================
 <details><summary>Table of Contents</summary>
 
-=================
 - [Justification](#Justification)
 - [Apologia](#Apologia)
 - [Preliminary Notes](#Preliminary-Notes)
