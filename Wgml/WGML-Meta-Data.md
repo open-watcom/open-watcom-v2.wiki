@@ -3,10 +3,10 @@ Table of Contents
 
 - [Introduction](#Introduction)
 - [Special-Tags](#Special-Tags)
-  - [The :CMT. Tag](#TheCMT-Tag)
-  - [The :INCLUDE. Tag](#TheINCLUDE-Tag)
+  - [The :CMT. Tag](#the-cmt-tag)
+  - [The :INCLUDE. Tag](#the-include-tag)
 - [Designators](#Designators)
-  - [&quot;Count&quot; Fields](#Count-Fields)
+  - ["Count" Fields](#Count-Fields)
   - [Designators](#Designators-2)
   - [Related Items](#Related-Items)
 
