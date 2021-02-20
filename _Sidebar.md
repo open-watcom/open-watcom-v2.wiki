@@ -1,5 +1,5 @@
 - [Welcome](Home)
-- [Build](Build)
+- [Building](Build)
 - [Debugging](Debugging)
 - [Notes](Notes)
 - [Open Watcom Documentation (html)](Open-Watcom-Documentation-(html))
