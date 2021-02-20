@@ -129,16 +129,16 @@ The Open Watcom document build system does use keyboard tabs; it uses them to fo
 
 If doing nothing works, then our wgml will treat keyboard tabs as if they were wgml tabs. This appears to represent a return to the behavior documented in [Waterloo SCRIPT](WGML-References#reference3), under the title "Fill-String Processing", which starts by stating:
 
-    Tab Characters present in text input lines are expanded by SCRIPT into one or more "fill" 
-    characters (blanks, if not specified) to the next defined tab-stop position on the output line. 
+    Tab Characters present in text input lines are expanded by SCRIPT into one or more "fill"
+    characters (blanks, if not specified) to the next defined tab-stop position on the output line.
 
 This is definitely not happening in wgml 4.0: the "next defined tab-stop position on the output line" is, in fact, being ignored.
 
 It must, however, be admitted that the final example in the discussion of .tr in [Waterloo SCRIPT](WGML-References#reference3) contains this note:
 
     .TR 05 40
-    This is an unsuccessful attempt to remove all TAB characters from the input and replace them 
-    with blanks. It will fail because TAB characters are expanded during input processing, not on 
+    This is an unsuccessful attempt to remove all TAB characters from the input and replace them
+    with blanks. It will fail because TAB characters are expanded during input processing, not on
     output.
 
 And that summarizes the problem neatly: the keyboard tabs are expanded during input processing, and yet they are somehow intended to use the output tab stops, which cannot be located until the text fitting on the output line containing the keyboard tab has been identified. It is, then, possible that the effects shown above existed in Script itself.
@@ -172,23 +172,23 @@ At first, the situation appeared clear: the input lines
 
 when processed for the TASA device (with "script" or "wscript", but not "noscript") and a one inch left margin produced the output lines
 
-                    1    2    3    4    5    6    7    8    9    a    b    c    d    e    f    g    h    i    j    k    l    m    n    o 
+                    1    2    3    4    5    6    7    8    9    a    b    c    d    e    f    g    h    i    j    k    l    m    n    o
        p    q
-                    1    2    3    4    5    6    7    8    9    a    b    c    d    e    f    g    h    i    j    k    l    m    n    o 
+                    1    2    3    4    5    6    7    8    9    a    b    c    d    e    f    g    h    i    j    k    l    m    n    o
        p    q
 
 which appeared to show that the tabs extended to the full width of the page (TASA has a page width of 132 characters -- all letters through "o" are on the same line, although you may need to use a scroll bar to see all of them) and then were wrapped to the next line (hence the " p q" lines). However, when processed for the PS device, the same lines produced, in effect, these output lines (reconstructed to match the text displayed by GhostView):
 
-                    1    2    3    4    5    6    7    8    9    a    b    c    d    e    
-                    1    2    3    4    5    6    7    8    9    a    b    c    d    e    
+                    1    2    3    4    5    6    7    8    9    a    b    c    d    e
+                    1    2    3    4    5    6    7    8    9    a    b    c    d    e
 
 Testing with a test device configured with the same metrics as TASA and examination of the .ps file as text revealed the actual situation:
 
     For this rather unlikely sort of input, all tab stops are on the same line, which, so far as
-    wgml 4.0 is concerned, continues on without limit. However, the device definition provides a 
-    limit for the length of an output record, which is flushed when the record is full. Devices 
+    wgml 4.0 is concerned, continues on without limit. However, the device definition provides a
+    limit for the length of an output record, which is flushed when the record is full. Devices
     like TASA respond to this limit by printing a new line; but PS text is output in such a way that
-    lines of any length can be specified: the only limit in PS is that the line is clipped at the 
+    lines of any length can be specified: the only limit in PS is that the line is clipped at the
     right edge of the page and so do not wrap.
 
 This testing also showed that the five characters used with TASA became 500 horizontal base units when PS was the device (except for the first, discussed below): the default tab stops, in other words, are every half-inch across the page, with no known limit.
@@ -211,8 +211,8 @@ Control word IN is the only one used in the Open Watcom documents. It is, howeve
 
 One result of this is that the statement in the document [Waterloo SCRIPT](WGML-References#reference3) in the discussions of TB and TP that
 
-    At the start of SCRIPT processing, tab-stop positions are initially defined as 6, 11, 16, ..., 
-    and 81. 
+    At the start of SCRIPT processing, tab-stop positions are initially defined as 6, 11, 16, ...,
+    and 81.
 
 is no longer correct or, more exactly, is only correct for character devices, and then only if the value of attribute **x\_start** in the PAGESTART block is "0" and there are only 16 tab stops in use.
 
@@ -281,7 +281,7 @@ If the example is extended to:
 
 then the output becomes:
 
-                   This illustrates some    embedded tabs. 1    2    3    4    5    6    7    8    9    a    b    c    d    e    f    g 
+                   This illustrates some    embedded tabs. 1    2    3    4    5    6    7    8    9    a    b    c    d    e    f    g
       h    i    j    k    l    m    n    o    p    q
 
 where testing with the PS device shows that, so far as wgml 4.0 is concerned, this is one output line.
@@ -423,7 +423,7 @@ This section discusses the tab stop format. It is intended to provide a conceptu
 
 The full tab stop format in the document [Waterloo SCRIPT](WGML-References#reference3) is quite complicated:
 
-    <'string'|char/>n<L|R|C|'char'>: the complete specification of a tab-stop position, including both 
+    <'string'|char/>n<L|R|C|'char'>: the complete specification of a tab-stop position, including both
     the fill string or character and the alignment type. Each of the tab-stop positions on the .TB
     control line may be specified in this fashion.
 
@@ -510,9 +510,9 @@ When the fill character is the default space character, the print position is si
 
 The same algorithm is used for all devices. It is not what might be expected by examining character devices; in fact, the document [Waterloo SCRIPT](WGML-References#reference3) describes the algorithm but as being used for fill *strings* rather than fill characters:
 
-    The fill string is propagated in an internal workarea, and the particular column bounds of the 
-    tabulation gap are then used to extract the portion required to fill the tabulation gap. For 
-    example, a fill string of "abc" in a tabulation gap from column 5 to 9 inclusive will result in 
+    The fill string is propagated in an internal workarea, and the particular column bounds of the
+    tabulation gap are then used to extract the portion required to fill the tabulation gap. For
+    example, a fill string of "abc" in a tabulation gap from column 5 to 9 inclusive will result in
     the character string "bcabc" filling the tabulation gap.
 
 These tab stop specifications:
@@ -677,7 +677,7 @@ Implicit in the examples of the use of control word TB in the document [Waterloo
 This is easily overlooked because the results shown would be quite expected when concatenation is OFF, but the effects apply even when concatenation is ON.
 
     Given this setup:
-    .tb 6c 13 28 
+    .tb 6c 13 28
     .tb set $
     these lines:
     $'$:HP0.single quote:eHP0.     $\'

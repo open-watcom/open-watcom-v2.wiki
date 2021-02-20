@@ -17,7 +17,7 @@ to continue developing and improving Open Watcom in the same tradition.
 
 This project uses automated build infrastructure of GitHub and Azure Pipelines.
 New build is started after each change in OW Git repository. It is build on
-[`Azure Pipelines`](https://dev.azure.com/open-watcom/open-watcom-v2/_build) site. 
+[`Azure Pipelines`](https://dev.azure.com/open-watcom/open-watcom-v2/_build) site.
 
 One per day if any change
 [`OW Current Build Release`](https://github.com/open-watcom/open-watcom-v2/releases)
@@ -27,7 +27,7 @@ One per month releases (if any change) is stored on Github
 [`OW Monthly Release`](https://github.com/open-watcom/open-watcom-v2/releases)
 
 Older [`Binary installers`](https://sourceforge.net/projects/openwatcom/files/) of this version of Open Watcom
-can be downloaded from SourceForge. The binaries are refreshed on an irregular schedule. 
+can be downloaded from SourceForge. The binaries are refreshed on an irregular schedule.
 
 Bug reports, enhancement requests, and related discussion should be done on the GitHub site issues
 list.

@@ -171,7 +171,7 @@ There are some differences between version 3.33 and version 4.1. This section pr
     For :PAGESTART blocks:
         x_start                   $CCCF             $7FFFFFFF
         y_start                   $CCCF             $7FFFFFFF
-    For :PAGEOFFSET blocks: 
+    For :PAGEOFFSET blocks:
         x_start                   $CCCF             $7FFFFFFF
         y_start                   $CCCF             $7FFFFFFF
     For :FONT blocks:
@@ -236,18 +236,18 @@ Device Library File Formats
 
 Here is what wdump -b produces when applied to the wgmlst.cop file in ow\\docs\\doc\\whelp:
 
-    0000:  02 0C 00 0B 56 34 2E 31  20 50 43 2F 44 4F 53 04        V4.1 PC/DOS 
-    0010:  02 00 00 00 01 02 08 77  68 65 6C 70 64 72 76 08           whelpdrv 
+    0000:  02 0C 00 0B 56 34 2E 31  20 50 43 2F 44 4F 53 04        V4.1 PC/DOS
+    0010:  02 00 00 00 01 02 08 77  68 65 6C 70 64 72 76 08           whelpdrv
     0020:  57 48 45 4C 50 44 52 56  01 01 05 77 68 65 6C 70    WHELPDRV   whelp
-    0030:  05 57 48 45 4C 50 00 00  00 00 00 00 00 00 00 00     WHELP          
-    0040:  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00                    
+    0030:  05 57 48 45 4C 50 00 00  00 00 00 00 00 00 00 00     WHELP
+    0040:  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00
 
 Examining other binary device files shows that every binary device file has a header with this structure:
 
     COPHeader {
         uint8_t   count = { 0x02 };
         uint16_t  version;
-        uint8_t   text_version_length; 
+        uint8_t   text_version_length;
         char      text_version[ text_version_length ];
         uint8_t   type;
     };
@@ -290,11 +290,11 @@ The research program cfcheck.exe has verified that all available binary device f
 
 Take another look at the contents of the wgmlst.cop file in ow\\docs\\doc\\whelp:
 
-    0000:  02 0C 00 0B 56 34 2E 31  20 50 43 2F 44 4F 53 04        V4.1 PC/DOS 
-    0010:  02 00 00 00 01 02 08 77  68 65 6C 70 64 72 76 08           whelpdrv 
+    0000:  02 0C 00 0B 56 34 2E 31  20 50 43 2F 44 4F 53 04        V4.1 PC/DOS
+    0010:  02 00 00 00 01 02 08 77  68 65 6C 70 64 72 76 08           whelpdrv
     0020:  57 48 45 4C 50 44 52 56  01 01 05 77 68 65 6C 70    WHELPDRV   whelp
-    0030:  05 57 48 45 4C 50 00 00  00 00 00 00 00 00 00 00     WHELP          
-    0040:  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00                    
+    0030:  05 57 48 45 4C 50 00 00  00 00 00 00 00 00 00 00     WHELP
+    0040:  00 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00
 
 At first glance, the file (after the header) is as simple as this:
 
@@ -319,7 +319,7 @@ The compact directory file entries are the defined name/member name pairs which 
     CompactDirEntry {
         uint16_t  type = < 0x0101 | 0x201 | 0x401 >;
         uint8_t   defined_name_length;
-        char      defined_name[defined_name_length]; 
+        char      defined_name[defined_name_length];
         uint8_t   member_name_length;
         char      member_name[member_name_length];
     };
@@ -330,7 +330,7 @@ The extended directory file entries have this structure:
         uint16_t  metatype = 0x0001;
         uint16_t  type = < 0x0101 | 0x201 | 0x401 >;
         uint8_t   defined_name_length;
-        char      defined_name[defined_name_length]; 
+        char      defined_name[defined_name_length];
         uint16_t  marker = 0x0001;
         uint8_t   member_name_length;
         char      member_name[member_name_length];
@@ -341,7 +341,7 @@ These fields are common to the two structures:
 
         uint16_t  type = < 0x0101 | 0x201 | 0x401 >;
         uint8_t   defined_name_length;
-        char      defined_name[defined_name_length]; 
+        char      defined_name[defined_name_length];
         uint8_t   member_name_length;
         char      member_name[member_name_length];
 
@@ -387,9 +387,9 @@ Since both version 3.33 and version 4.1 headers use the same type byte (0x03) fo
 
 The first item in each binary member file is a three-byte discriminator:
 
-    char  discriminator[3] = 
-    <'D','E','V' for a device, 
-     'D','R','V' for a driver, or 
+    char  discriminator[3] =
+    <'D','E','V' for a device,
+     'D','R','V' for a driver, or
      'F','O','N' for a font>
 
 gendev does check to see that a source file whose defined name already exists in the directory file has the same member name as found for that defined name in the directory file, but whether it checks that the value in the field **DirEntry.type** is consistent with whether the member source file being processed is a device, driver, or font file is not known at this time -- and, even if it did, checking the descriminator of the existing file would appear to be pointless, since that file will be overwritten by a new one based on the block being processed.
@@ -414,7 +414,7 @@ This is the :DEVICE block:
 
     :DEVICE
        Attributes
-       :PAUSE Block 
+       :PAUSE Block
        :DEVICEFONT Block
        :DEFAULTFONT Block
        :FONTPAUSE Block
@@ -442,13 +442,13 @@ These included blocks are required (the error triggered by each if absent is als
 
 <!-- -->
 
-    SN-054: Expecting :box tag. 
+    SN-054: Expecting :box tag.
 
 -   The :DEFAULTFONT block:
 
 <!-- -->
 
-    SN--021: Must have a :defaultfont with font=0. 
+    SN--021: Must have a :defaultfont with font=0.
 
 -   The :DEVICEFONT block is required because the font names which are used by the :DEFAULTFONT block (at least one of which must be present) and which may be used by the :BOX block must also be used in a :DEVICEFONT block:
 
@@ -460,7 +460,7 @@ These included blocks are required (the error triggered by each if absent is als
 
 <!-- -->
 
-    SN--022: The fontpause in :devicefont has no match in :fontpause. 
+    SN--022: The fontpause in :devicefont has no match in :fontpause.
 
 These included blocks are completely optional:
 
@@ -490,7 +490,7 @@ The details (potentially useful in creating gendev) are:
 
 <!-- -->
 
-    SN-054: Expecting :box tag. 
+    SN-054: Expecting :box tag.
 
 and, if it follows the :BOX block, this error message results:
 
@@ -506,7 +506,7 @@ and, if it follows the :BOX block, this error message results:
 
 <!-- -->
 
-    SN-054: Expecting :box tag. 
+    SN-054: Expecting :box tag.
 
 -   A :DEVICEFONT block whose fontname is not used anywhere else which is placed after the :BOX block produces this error message:
 
@@ -524,7 +524,7 @@ and, if it follows the :BOX block, this error message results:
 
 <!-- -->
 
-    SN-054: Expecting :box tag. 
+    SN-054: Expecting :box tag.
 
 -   A :FONTPAUSE block which is placed after the :BOX block produces this error message:
 
@@ -536,7 +536,7 @@ and, if it follows the :BOX block, this error message results:
 
 <!-- -->
 
-    SN-054: Expecting :box tag. 
+    SN-054: Expecting :box tag.
 
 when placed after the :BOX block it produces this error message:
 
@@ -566,13 +566,13 @@ this error message results on the :DEFAULTFONT line of the first :DEFAULTFONT bl
 
 <!-- -->
 
-    SN-054: Expecting :box tag. 
+    SN-054: Expecting :box tag.
 
 -   If the :UNDERSCORE block, the :PAGESTART block, the :PAGEOFFSET block, an :INTRANS block, or an :OUTTRANS block is placed anywhere before the :BOX block, then this error message appears:
 
 <!-- -->
 
-    SN-054: Expecting :box tag. 
+    SN-054: Expecting :box tag.
 
 -   If the :UNDERSCORE block is placed after the :PAGESTART block, the :PAGEOFFSET block, an :INTRANS block, or an :OUTTRANS block then this error message appears:
 
@@ -951,8 +951,8 @@ The README documents the removal of the attribute **mono\_space\_width** from th
 
 The manual gives this info (in reference to the :WIDTH, :INTRANS and :OUTTRANS Blocks):
 
-    Each of the character definition blocks are optional, and may be  
-    specified more tha[n] once and in any order. If specified, they 
+    Each of the character definition blocks are optional, and may be
+    specified more tha[n] once and in any order. If specified, they
     must follow the font attributes.
 
 Which aptly describes the situation, when emended as shown.

@@ -3,11 +3,11 @@
 == Introduction
 
 Open Watcom products are usually written mostly in C, but there is also
-a substantial body of {cpp} code and a small amount of assembler for 
-various platforms. This document describes the style conventions used by 
-Open Watcom contributors for all Open Watcom projects, and is intended to 
-be used as a guideline if you are going to be modifying the source code 
-in any way. Any contributed code that is to be included in a Open Watcom 
+a substantial body of {cpp} code and a small amount of assembler for
+various platforms. This document describes the style conventions used by
+Open Watcom contributors for all Open Watcom projects, and is intended to
+be used as a guideline if you are going to be modifying the source code
+in any way. Any contributed code that is to be included in a Open Watcom
 product must follow these style guidelines; submissions violating these
 guidelines will be rejected.
 
@@ -56,7 +56,7 @@ Some editors can only display 80 characters on a line, and using more
 can cause them to exhibit line wrap. This is only a guideline, and if
 more than 80 characters will enhance the legibility of the code, use
 wider source lines---but not too much wider. Lines longer than 100
-characters are supect and more than 130 columns is absolutely out of 
+characters are supect and more than 130 columns is absolutely out of
 the question.
 
 == C/{cpp} Source Code Formatting
@@ -188,9 +188,9 @@ void my_long_function( first_complex_type *arg1, second_complex_type *arg2,
 ----
 
 Note that a C language function which takes no parameters should be
-declared as `type foo( void )` rather than `type foo()`. 
+declared as `type foo( void )` rather than `type foo()`.
 The former says `foo` has no parameters; the latter that parameters
-are unspecified. 
+are unspecified.
 When declaring a {cpp} function that takes no arguments or calling a function in C/{cpp} with no arguments there should be no space between the parenthesis `()`.
 
 Several projects in the source tree use capitalisation rather than underscores to separate the words.  Continuity within a project is important.  In this case the first word is not capitalised for a function local to that module and is capitalised for an exteral function.
@@ -209,7 +209,7 @@ should be indented by one level (four spaces). The closing brace should be
 indented to be at the same level as the flow control statement keyword.
 This helps to partition the statement into the declaration section and
 the body section of the statement. Note also that for improved legibility,
-the flow control statements should be formatted with a single space after 
+the flow control statements should be formatted with a single space after
 the opening parenthesis and another before the closeing parenthesis, as well
 as a space before the opening brace. For example:
 
@@ -254,10 +254,10 @@ if( condition ) do_something();
 ----
 
 it is not immediately obvious when stepping over the line in a debugger
-whether `do_something()` was executed or not. Hence if this form 
-is used, it should only ever be done with control constructs such as 
-`return`, `break` or `continue`. Even so, 
-it is impossible to put a breakpoint on the conditional statement in a line 
+whether `do_something()` was executed or not. Hence if this form
+is used, it should only ever be done with control constructs such as
+`return`, `break` or `continue`. Even so,
+it is impossible to put a breakpoint on the conditional statement in a line
 oriented debugger, therefore this form should be avoided.
 
 The following shows the templates to use for formatting each of the flow
@@ -352,9 +352,9 @@ for( i = 0, j = 0; i < 10; ++i, j += 10 ) {
 }
 ----
 
-Do not try to cram too much into the controlling statement of the for loop. 
-For instance the following code (not a contrived example, unfortunately) is not 
-admissible under any circumstances and may be considered a capital offence in 
+Do not try to cram too much into the controlling statement of the for loop.
+For instance the following code (not a contrived example, unfortunately) is not
+admissible under any circumstances and may be considered a capital offence in
 some countries:
 ----
 for(RamAddr=_uldiv(__nvram.CMapShadow.CMapTable[pIO->Selector].Offset+
@@ -366,7 +366,7 @@ for(RamAddr=_uldiv(__nvram.CMapShadow.CMapTable[pIO->Selector].Offset+
         /* loop body */
     }
 ----
-The rule of thumb is that if the controlling statement of a for loop is 
+The rule of thumb is that if the controlling statement of a for loop is
 longer than a single line, it is too long.
 
 ----
@@ -401,11 +401,11 @@ default:
 }
 ----
 
-`case` and `default` are viewed as part of 
+`case` and `default` are viewed as part of
 `switch` for indentation purposes.
 
-If the code for the cases in the `switch` statement is 
-exceptionally short, you can format the entire case on a single line, 
+If the code for the cases in the `switch` statement is
+exceptionally short, you can format the entire case on a single line,
 such as the following:
 
 ----
@@ -415,7 +415,7 @@ case 2: /* more code */;   break;
 }
 ----
 
-If you wish to create a nested code block for a `case` statement 
+If you wish to create a nested code block for a `case` statement
 (for example to declare some local variables in C code), do so like the
 following:
 
@@ -434,7 +434,7 @@ case 1:
 It is advisable to include a default action for a switch statement, but
 this may be left out.
 
-If falling through is used in `switch` statements, a comment to 
+If falling through is used in `switch` statements, a comment to
 that effect must be added, such as this:
 
 ----
@@ -452,8 +452,8 @@ default:
 
 === Goto Statements
 
-Occasionally, it is reasonable to use `goto` 
-statements. The corresponding labels should be indented to the same level 
+Occasionally, it is reasonable to use `goto`
+statements. The corresponding labels should be indented to the same level
 as the braces enclosing both goto and label.
 
 ----
@@ -525,7 +525,7 @@ function.
 
 === Operator sizeof
 
-The same applies to the `sizeof` operator, that is, parentheses 
+The same applies to the `sizeof` operator, that is, parentheses
 should always be used as if `sizeof` was a function (which it
 of course isn't). For example:
 
@@ -559,8 +559,8 @@ or, if you are lazy, this:
 Any global variables and external global variables must be declared at
 the top of the source file. Global variables that are private to the
 source module should always be declared with `static` storage.
-External global variables should always be declared in a separate header 
-file, and the definition in a single source module. When formatting 
+External global variables should always be declared in a separate header
+file, and the definition in a single source module. When formatting
 global variables, aligning the names of the variables on tab stops is
 highly recommended. For example:
 
@@ -594,7 +594,7 @@ Note that the declaration block is separated from the first statement in
 the function by a blank line. The `register` storage class
 specifier should not be used because nearly all compilers will ignore it,
 and the `auto` storage class should not be used either as it
-is superfluous in the presence of a type specifier (which is required by 
+is superfluous in the presence of a type specifier (which is required by
 ISO C99, although it was not in earlier language revisions).
 
 === Arrays
@@ -680,7 +680,7 @@ void myFunc( void )
     // One line comments may be like this
     ...
 
-    // C++ style comments are also allowed, but be aware that not all 
+    // C++ style comments are also allowed, but be aware that not all
     // C compilers may accept them; this could be an issue when porting
     // to new platforms.
     ...
@@ -760,7 +760,7 @@ All C header files should be formatted in the following manner:
 /* Restore the previous packing value if it has been changed */
 #pragma pack( pop )
 
-/* The following is not stricly required for header files that are 
+/* The following is not stricly required for header files that are
  * never to be included from C++ code.
  */
 #ifdef  __cplusplus
@@ -779,10 +779,10 @@ extern "C" {            /* Use "C" linkage when in C++ mode */
 === Enumerations
 
 Enumerations should be defined for all numerical constants used in
-header files, rather than using a macro `#define` or a set of 
-constants. The reason for this is that it provides a logical grouping for 
-related constants, and perhaps more importantly, eases debugging (because 
-the debugger knows about enumerations but doesn't know about macros). The 
+header files, rather than using a macro `#define` or a set of
+constants. The reason for this is that it provides a logical grouping for
+related constants, and perhaps more importantly, eases debugging (because
+the debugger knows about enumerations but doesn't know about macros). The
 format for defining an enumeration `typedef` is as follows:
 
 ----
@@ -797,7 +797,7 @@ typedef enum {
 == Structures and Unions
 
 It is preferred to declare structures and unions using a `typedef`,
-so that the structure can be used without requiring the `struct` or 
+so that the structure can be used without requiring the `struct` or
 `union` keyword. For example:
 
 ----
@@ -821,7 +821,7 @@ union symbol {
 ----
 
 For {cpp} code however, you should declare structures and unions without
-using the `typedef` keyword, since the language treats these 
+using the `typedef` keyword, since the language treats these
 constructs differently.
 
 === Function Prototypes
@@ -850,8 +850,8 @@ extern my_structure *my_function2( int arg1, int arg2, int arg3 );
 
 === Global Variables
 
-Any public global variables must be declared in a header file. When 
-formatting global variable declarations, format them so that the names 
+Any public global variables must be declared in a header file. When
+formatting global variable declarations, format them so that the names
 of the variables align on tab stops. For example:
 
 ----
@@ -939,7 +939,7 @@ public:
 
 === Templates
 
-The parameter list for a template should be formatted, if possible, entirely on a single line. It is recommended that a space be placed immediately after the opening '<' and immediately before the closing '>'. This makes it less likely that the unexpected tokens will be produced (particularly '>>' or '<:'). It is also consistent with the way functions are formatted according to this guide. 
+The parameter list for a template should be formatted, if possible, entirely on a single line. It is recommended that a space be placed immediately after the opening '<' and immediately before the closing '>'. This makes it less likely that the unexpected tokens will be produced (particularly '>>' or '<:'). It is also consistent with the way functions are formatted according to this guide.
 
 ----
 template< class T, class U >
@@ -985,10 +985,10 @@ complicated_template< T, ALongTypeParameter, S, AnotherType >::function(
 
 === Function Headers
 
-In my opinion there is a need for some sort of function header comment. This is mainly due to the amount of time needed to read some {cpp} template member functions.  
+In my opinion there is a need for some sort of function header comment. This is mainly due to the amount of time needed to read some {cpp} template member functions.
 
 ----
-TBD put example of it here 
+TBD put example of it here
 ----
 
 == Recommended Practice and Pitfalls
@@ -1000,7 +1000,7 @@ to save programmers much time and frustration.
 === Don't Assume
 
 Don't make too many assumptions about the language or environment. If,
-say, ISO C does not specify something, do not rely on any particular 
+say, ISO C does not specify something, do not rely on any particular
 implementation. This includes, but is not limited to, type sizes, char
 signedness, structure alignment, enumeration sizes, byte order, and
 many, many other items. Some of these are discussed in greater detail
@@ -1016,25 +1016,25 @@ platforms, there are three file I/O models available:
 * POSIX style file handle based I/O
 * Win32 API calls
 
-For most purposes, ISO C library stream functions are sufficient and 
+For most purposes, ISO C library stream functions are sufficient and
 perform very well, therefore should be used. Only if a feature not
-provided by the ISO C library is required, or the library for some 
-reason cannot be used, either POSIX or Win32 file I/O (in that order) 
-should be used. 
+provided by the ISO C library is required, or the library for some
+reason cannot be used, either POSIX or Win32 file I/O (in that order)
+should be used.
 
 In general, ISO C should be used wherever possible. Portable POSIX
 interfaces should be used where ISO C is insufficient (and to the extent
-that the POSIX functionality is supported by Open Watcom on all platforms). 
+that the POSIX functionality is supported by Open Watcom on all platforms).
 Platform specific APIs should only be used as a last resort.
 
 === Compiler Warnings
 
-Nearly all of the Open Watcom subprojects are set up to build with 
+Nearly all of the Open Watcom subprojects are set up to build with
 maximum warnings and treat warnings as errors. That is a defence against
 programmers trying to write sloppy code. Reducing the warning level is
 out of the question and explicitly disabling warnings is frowned upon.
 Nearly always there is a way to write code so that no warnings are
-reported. In the extremely rare cases where that might not be possible, 
+reported. In the extremely rare cases where that might not be possible,
 a discussion about the usefulness of such warning is warranted.
 
 === Compiler Extensions
@@ -1047,8 +1047,8 @@ Win386 extender) no other compiler comes close in capabilities and Open
 Watcom specific extensions may be used freely -- simply because there is no danger
 of porting that code to any other compiler or platform.
 
-In cases where the use of an extension (such as `#pragma aux`) can 
-substantially improve otherwise portable code, it can be used, but an alternate 
+In cases where the use of an extension (such as `#pragma aux`) can
+substantially improve otherwise portable code, it can be used, but an alternate
 codepath needs to be provided for other compilers and/or platforms.
 
 === Type Selection
@@ -1068,11 +1068,11 @@ width.
 However, in other cases, select a suitable type sufficient to hold the range
 of expected values, usually `int` or `long`.
 
-Also do not assume that pointers have specific width. Use the C99 
+Also do not assume that pointers have specific width. Use the C99
 `uintptr_t` or `intptr_t` types if you need to convert
 between integers and pointers.
 
-In general, do use types designed for specific applications, such as 
+In general, do use types designed for specific applications, such as
 `size_t`, `off_t`, `pid_t`, etc.
 
 === Types and Conversions
@@ -1098,13 +1098,13 @@ Keep in mind that default promotions will be applied to the variadic arguments.
 
 === Use of 'const'
 
-Use the `const` modifier where applicable. Use it especially for 
+Use the `const` modifier where applicable. Use it especially for
 functions that take pointer arguments but do not modify the storage that the
 argument points to. This is often the case with many text processing functions
 that take strings as arguments but do not modify them. The `const`
-modifier may help the compiler take advantage of additional optimization 
-opportunities, and more importantly it helps programmers. If a programmer sees 
-that a function takes a pointer to `const char`, he or she will 
+modifier may help the compiler take advantage of additional optimization
+opportunities, and more importantly it helps programmers. If a programmer sees
+that a function takes a pointer to `const char`, he or she will
 know that the string won't be modified so it's not necessary to create a copy
 and it could be stored read-only memory.
 
@@ -1114,9 +1114,9 @@ Use the `static` storage class liberally. It is important for both
 the compiler and the programmer. The compiler may take advantage of additional
 optimization opportunities; for instance, a static function that is always
 inlined need not be emitted in its non-inline form. Keeping functions and
-variables static also helps prevent name space pollution, as there is no danger 
-that objects with static storage might conflict with objects defined in other 
-modules. Static objects also greatly ease maintenance, because when modifying a 
+variables static also helps prevent name space pollution, as there is no danger
+that objects with static storage might conflict with objects defined in other
+modules. Static objects also greatly ease maintenance, because when modifying a
 static variable or function, the maintainer must only examine the module where
 the object is defined, without worrying about other modules.
 
@@ -1131,24 +1131,24 @@ casts.
 === Structure Packing
 
 Structure packing can be a source of interesting problems. To avoid most of
-them, keep in mind the following recommendations. 
+them, keep in mind the following recommendations.
 
-For structures that are only used internally within a single project, it 
-is highly recommended to use compiler default packing. This is especially 
-important on platforms where misaligned accesses incur significant penalties 
+For structures that are only used internally within a single project, it
+is highly recommended to use compiler default packing. This is especially
+important on platforms where misaligned accesses incur significant penalties
 (that includes nearly all modern processor architectures) or raise processor
 exceptions.
 
-However, for structures that describe external data stored in files, received 
-over network links etc., proper alignment is ''critical''. In ideal case, 
-structures are designed to be naturally aligned and structure packing 
-becomes irrelevant. In reality, many structures aren't naturally aligned 
+However, for structures that describe external data stored in files, received
+over network links etc., proper alignment is ''critical''. In ideal case,
+structures are designed to be naturally aligned and structure packing
+becomes irrelevant. In reality, many structures aren't naturally aligned
 (especially those designed on non-RISC architectures or by incompetent
-programmers) and proper packing must be specified. Problems caused by improper 
+programmers) and proper packing must be specified. Problems caused by improper
 structure packing are notoriously difficult to diagnose.
 
 There is unfortunately no standardized way to specify structure packing.
-However, the 
+However, the
 
 ----
 #pragma pack( push, x )
@@ -1171,16 +1171,16 @@ Write code that does not depend on ordering of bytes within words when
 they are stored in memory. If the ordering is significant, provide two variants
 of the code. Use the `+__BIG_ENDIAN__+` macro to test for big endian
 targets. Be especially careful with unions and bitfields, as their layout will be
-quietly altered when endianness changes. 
+quietly altered when endianness changes.
 
-When a sequence of bytes is stored in memory (a text string, for instance), keep 
-in mind that reading the storage as words or doublewords is going to have different 
+When a sequence of bytes is stored in memory (a text string, for instance), keep
+in mind that reading the storage as words or doublewords is going to have different
 results on the 'other' platform.
 
 === Filesystem Naming Conventions
 
 Don't get inventive with file names. Stick to alphanumeric characters, preferably
-all lowercase, with no spaces or other funny characters. When writing code that 
+all lowercase, with no spaces or other funny characters. When writing code that
 needs to parse pathnames, keep in mind that the path separator may be a forward slash,
 a backslash, or (on Win32 or OS/2) either. Use the `+__UNIX__+` macro
 to test if UNIX naming conventions should be followed.

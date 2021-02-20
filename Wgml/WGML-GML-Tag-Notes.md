@@ -94,7 +94,7 @@ The [WGML 4 Reference](WGML-References#reference1) describes the use of "odd" an
 
     The values odd and even will place the heading on a new page if the
     parity (odd or even) of the current page number does not match the
-    specified value. 
+    specified value.
 
 However, wgml 4.0 actually starts the new section with a new page of the proper parity and places the heading, if any, on that page. If that is not the next page after the end of the prior section, then the prior section is extended by one page: the banners for the prior section appear on this page, which is otherwise blank.
 
@@ -153,9 +153,9 @@ Otherwise, the behavior is the same as is discussed [below](#GRAPHIC).
 
 The [WGML 4 Reference](WGML-References#reference1) has this to say about tag GRAPHIC:
 
-    If the image file is not a PostScript graphic, a special validity check is performed on the file to 
-    determine if it is a WATCOM GKS PXA image file. If it is not a PXA file, it is assumed to be a 
-    PostScript graphic file. PXA files are supported with PostScript, HP LaserJet Plus, and IBM PC 
+    If the image file is not a PostScript graphic, a special validity check is performed on the file to
+    determine if it is a WATCOM GKS PXA image file. If it is not a PXA file, it is assumed to be a
+    PostScript graphic file. PXA files are supported with PostScript, HP LaserJet Plus, and IBM PC
     Graphic printers, although grey scales are only supported with a PostScript device.
 
 This suggests that GRAPHIC, at one time, did process a graphics file, although whether the PXA file contained true binary data or not is unknown.
@@ -339,7 +339,7 @@ This, it appears, is what "processed as containing binary data" means. As noted 
 
 The exception, discovered during implmentation is:
 
-    When the value of the attribute depth is "0", then any final newline sequence ("0x0a 0x0d") 
+    When the value of the attribute depth is "0", then any final newline sequence ("0x0a 0x0d")
     found in the input file is omitted.
 
 This is all quite apparent in the test devices, where the text just appears, inserted into the normal sequencing used to output any preceding text, to position to print head, and that used to set up for any following text, and where comparison with the original will show "extra" newline sequences ("0x0d 0x0a") in various locations. This is especially clear when wdump /b is used to display the contents byte by byte.
@@ -415,9 +415,9 @@ The first step simply ensures that all text occurring before the GRAPHIC tag is 
 
 For character mode devices, the space which the image would occupy in the PS device is skipped. This is documented in the [WGML 4 Reference](WGML-References#reference1):
 
-    Documents can be proofed on devices which are not supported by the graphic tag. If the device is 
-    not supported, the appropriate amount of white space is left for the graphic. All space value 
-    attributes are linked to the current font being used in the document. This was confirmed through 
+    Documents can be proofed on devices which are not supported by the graphic tag. If the device is
+    not supported, the appropriate amount of white space is left for the graphic. All space value
+    attributes are linked to the current font being used in the document. This was confirmed through
     testing.
 
 The net effect is that the last three steps are replaced by a sequence of NEWLINE blocks. This creates an interesting situation: while blank lines (discussed next) affect the position of the element following the element resulting from the GRAPHIC tag in all devices, the question of whether they or the other skips preceed or follow the GRAPHIC element only makes sense for the PS device. In a character mode device, only the number of NEWLINE blocks used to position the next element is affected.
@@ -442,7 +442,7 @@ At the top of the page, skips are treated as they usually are, so this table doc
 
 Turning now to the PS device, the PS prefix consists of these lines:
 
-    1000 10800 am 
+    1000 10800 am
     /graphobj save def /showpage { } def
     1000 10800 6000 1000 0 -1000 100 graphhead
     %%BeginDocument: acc4.ps
@@ -507,7 +507,7 @@ Attribute **depth** is required for PostScript but not for the Watcom GKS PXA fo
 
 The [WGML 4 Reference](WGML-References#reference1) also describes what happens if the value of attribute **depth** is not as large as the image:
 
-    If the specified depth is less than the size of the actual graphic, the difference in size is taken 
+    If the specified depth is less than the size of the actual graphic, the difference in size is taken
     off the top of the graphic image.
 
 Testing confirmed that, when the value of attribute **depth** is less than '5.71i' high, the top of the image is clipped. Since the Open Watcom documents use '2.5i' for most images (including this one) and are unlikely to only be displaying part of the image, attribute **scale** must be effective in reducing the image size to fit within 2.5 inches.
@@ -680,14 +680,14 @@ FONTPAUSE
 
 The [WGML 4 Reference](WGML-References#reference1) states in section 15.10.3.3 FONTPAUSE Attribute:
 
-    The fontpause attribute specifies a character value which is the 
+    The fontpause attribute specifies a character value which is the
     font pausing method to be used when switching into the font.
 
 and in section 15.10.5 FONTPAUSE Block:
 
-    In some cases, the font switch may require physical intervention 
+    In some cases, the font switch may require physical intervention
     at the output device by the operator. Examples of such an
-    intervention would be changing a print wheel or color ribbon. 
+    intervention would be changing a print wheel or color ribbon.
 
 This section uses terminology discussed [here](WGML-Device-Function-Notes#Introduction-2) to describe the various blocks.
 
@@ -704,7 +704,7 @@ The results reported [here](WGML-Sequencing#Switching-Fonts) can be expanded to 
 The output for the two situations with minimal FONTPAUSE blocks was:
 
     instance "pause01" is first   "pause02" is first
-       1     pause01              pause02  
+       1     pause01              pause02
        2     pause04              pause04
        3     pause08              pause08
        4     pause04              pause04
@@ -732,12 +732,12 @@ The net effect is that, if a FONTPAUSE is needed, it may be a very bad idea to u
 
 The FONTPAUSE block occupies a very odd position: there is no need to implement it at all, since it is not used in any DEVICE block known to me; and yet it is so useful in analysing the use of the FONTSWITCH and FONTSTYLE blocks that, inevitably, it's implementation in wgml 4.0 is also made quite clear:
 
-    The FONTPAUSE block is interpreted whenever a font switch is 
-    called for. When the font switch occurs, then the FONTPAUSE 
+    The FONTPAUSE block is interpreted whenever a font switch is
+    called for. When the font switch occurs, then the FONTPAUSE
     is interpreted after the ENDVALUE block of the font being switched
     from (if any) and before the STARTVALUE block of the font being
     switched to; even if the font switch does not actually occur, the
-    FONTPAUSE block is still interpreted. 
+    FONTPAUSE block is still interpreted.
 
 The situations in which a font switch does not actually occur when called for are discussed [here](WGML-Sequencing#Switching-Fonts).
 
@@ -1018,7 +1018,7 @@ This LINEPROC prints the text line once, and then prints underscore characters, 
     :FONTSTYLE
        type=uline
        :LINEPROC
-          pass=1 
+          pass=1
           :STARTVALUE
              %textpass()
           :eSTARTVALUE
@@ -1045,7 +1045,7 @@ This LINEPROC prints the text line once, and then prints underscore characters u
     :FONTSTYLE
        type=uscore
        :LINEPROC
-          pass=1 
+          pass=1
           :STARTVALUE
              %textpass()
           :eSTARTVALUE
@@ -1072,7 +1072,7 @@ This LINEPROC prints the text line once, and then prints underscore characters, 
     :FONTSTYLE
        type=ulbold
        :LINEPROC
-          pass=1 
+          pass=1
           :STARTVALUE
              %textpass()
           :eSTARTVALUE
@@ -1107,7 +1107,7 @@ This LINEPROC prints the text line once, and then prints underscore characters u
     :FONTSTYLE
        type=usbold
        :LINEPROC
-          pass=1 
+          pass=1
           :STARTVALUE
              %textpass()
           :eSTARTVALUE

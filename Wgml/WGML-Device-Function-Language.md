@@ -82,7 +82,7 @@ These codes were intended to be used to refer to the various types of functions 
     FB08   CB08   an :ENDVALUE block within a :LINEPROC block
     FB09   CB09   a :STARTVALUE block within a :LINEPROC block
     FB28   CB28   an :ENDWORD block
-    FB29   CB29   a :STARTWORD block 
+    FB29   CB29   a :STARTWORD block
     FB49   CB49   a :FIRSTWORD block
 
 They consist, of course, of **FB** or **CB** followed by the corresponding CodeBlock [designator](WGML-Meta-Data#Designators-2).
@@ -110,7 +110,7 @@ Device Function List
 
 The device functions given in the [WGML 4 Reference](WGML-References#reference1) are:
 
-    %add() %binary1() %binary2() %binary4() %cancel() %clear3270() 
+    %add() %binary1() %binary2() %binary4() %cancel() %clear3270()
     %clearPC() %date() %decimal() %default_width() %divide()
     %flushpage() %font_height() %font_number() %font_outname1()
     %font_outname2() %font_resident() %font_space() %hex()
@@ -234,16 +234,16 @@ The [WGML 4 Reference](WGML-References#reference1) distinguishes two types of de
 
     The result of some device functions will be used as final values
     for the sequence being defined. A final value is sent directly to
-    the output device. Some of the device functions produce results 
-    which are not suitable for use as a final value. The result of 
-    this type of function must be supplied as a parameter value to a 
+    the output device. Some of the device functions produce results
+    which are not suitable for use as a final value. The result of
+    this type of function must be supplied as a parameter value to a
     device function which can produce a final value.
 
 The function-by-function documentation then identifies these functions as producing "results which are not suitable for use as a final value":
 
     %add() %date() %decimal() %default_width() %divide() %font_height()
     %font_number() %font_outname1() %font_outname2() %font_resident()
-    %font_space() %hex() %line_height() %line_space() %page_depth() 
+    %font_space() %hex() %line_height() %line_space() %page_depth()
     %page_width() %pages() %remainder() %subtract() %tab_width()
     %thickness() %time() %wgml_header() %x_address() %x_size()
     %y_address() %y_size()
@@ -271,10 +271,10 @@ although they could be considered "control functions".
 
 The [WGML 4 Reference](WGML-References#reference1) then makes this statement:
 
-    Prior to transmitting the device function sequences to the output 
-    device, WATCOM Script/GML translates each character of the sequence 
-    into another character. The translation values are defined in the 
-    font definitions used with the device. Some of the device functions 
+    Prior to transmitting the device function sequences to the output
+    device, WATCOM Script/GML translates each character of the sequence
+    into another character. The translation values are defined in the
+    font definitions used with the device. Some of the device functions
     produce final values which will not be translated.
 
 In actual fact, per the documentation, only the %text() function's output is translated. Of course, of the other functions which actually produce a final value, translating the output of %binary1(), %binary2(), and %binary4() (which insert uint8\_t, uint16\_t, and uint32\_t values, respectively) would not make much sense. The only other such function is %image() and, in fact, the only documented difference between %image() and %text() is that the result of the %image() function is not translated, while that of %text() is.
@@ -301,25 +301,25 @@ Starting with a complete list of all device functions, these caused gendev to em
 
 thus showing that they are Type II functions:
 
-    %add() %date() %decimal() %default_width() %divide() %font_height() 
-    %font_number() %font_outname1() %font_outname2() %font_resident() 
-    %font_space() %getnumsymbol() %getstrsymbol() %hex() %line_height() 
-    %line_space() %lower() %page_depth() %page_width() %pages() 
-    %remainder() %subtract() %tab_width() %thickness() %time() 
+    %add() %date() %decimal() %default_width() %divide() %font_height()
+    %font_number() %font_outname1() %font_outname2() %font_resident()
+    %font_space() %getnumsymbol() %getstrsymbol() %hex() %line_height()
+    %line_space() %lower() %page_depth() %page_width() %pages()
+    %remainder() %subtract() %tab_width() %thickness() %time()
     %wgml_header() %x_address() %x_size() %y_address() %y_size()
 
 That leaves these as the Type I functions:
 
-    %binary %binary1() %binary2() %binary4() %cancel() %clear3270() 
+    %binary %binary1() %binary2() %binary4() %cancel() %clear3270()
     %clearPC() %dotab() %endif() %enterfont() %flushpage() %ifeqn()
     %ifnen() %ifeqs() %ifnes() %image() %recordbreak() %setsymbol()
-    %sleep() %text() %textpass() %ulineoff() %ulineon() %wait() 
+    %sleep() %text() %textpass() %ulineoff() %ulineon() %wait()
 
 Dividing them into the three subtypes given above required the use of both gendev and wgml, and, in the process, produced the initial information on [sequencing](#Sequencing-Rules) and function [signatures](#Function-Signatures). The functions of each sub-type are:
 
 Type Ia ("final"):
 
-    %binary() %binary1() %binary2() %binary4() %image() %text() 
+    %binary() %binary1() %binary2() %binary4() %image() %text()
 
 Type Ib ("control"):
 
@@ -329,26 +329,26 @@ Type Ib ("control"):
 
 Type Ic ("user interaction"):
 
-    %clear3270() %clearPC() %wait() 
+    %clear3270() %clearPC() %wait()
 
 Type IIa ("math"):
 
-    %add() %divide() %remainder() %subtract() 
+    %add() %divide() %remainder() %subtract()
 
 Type IIb ("device info"):
 
     %default_width() %font_height() %font_number() %font_outname1()
-    %font_outname2() %font_resident() %font_space() %line_height() 
+    %font_outname2() %font_resident() %font_space() %line_height()
     %line_space() %page_depth() %page_width() %pages() %tab_width()
-    %thickness() 
+    %thickness()
 
 Type IIc ("formatting"):
 
-    %decimal() %hex() %lower() 
+    %decimal() %hex() %lower()
 
 Type IId ("other"):
 
-    %date() %getnumsymbol() %getstrsymbol() %time() %wgml_header() 
+    %date() %getnumsymbol() %getstrsymbol() %time() %wgml_header()
     %x_address() %x_size() %y_address() %y_size()
 
 ### Device Function Signatures
@@ -436,8 +436,8 @@ The return types map to specific output-related functions that can accept that t
 
     Return Type      Useable With
     character        %image(), %lower(), %text()
-    numeric          %add(), %binary(), %binary1(), %binary2(), 
-                     %binary4(), %decimal(), %divide(), %hex(), 
+    numeric          %add(), %binary(), %binary1(), %binary2(),
+                     %binary4(), %decimal(), %divide(), %hex(),
                      %remainder(), %subtract()
 
 Ultimately, of course, a Type I function must be used to actually insert bytes into the output buffer. By using %decimal() or %hex() with functions having numeric return values, %image() and %text() can insert the result of any Type II function. The functions %binary(), %binary1(), %binary2(), and %binary4(), in contrast, only work correctly with functions providing numeric return values: when used with character values, for example, %wgml\_header() ("V4.0 PC/DOS"), they produce:
@@ -532,7 +532,7 @@ and halts.
 
 This occurs when these device functions:
 
-    %add() %divide() %remainder() %subtract() 
+    %add() %divide() %remainder() %subtract()
 
 are used with two literal arguments directly with %image() and %text. The specific function sequences tested were:
 
@@ -576,7 +576,7 @@ When I first encountered the compiled form of the function block, I looked at th
 
 but I presented it like this:
 
-    2C 00 
+    2C 00
     FF FF 00 16 25 00  J  u  s  t     a     t  e  s
     t     o  f     t  h  e     S  T  A  R  T     P
     A  U  S  E     b  l  o  c  k  .
@@ -585,11 +585,11 @@ This turned out to be a mistake, one of many made in the course of my investigat
 
 A more accurate picture of the encoding can be given by enclosing the data bytes within a tabular array:
 
-    2C 00 
+    2C 00
          00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
     0000 FF FF 00 16 25 00  J  u  s  t     a     t  e  s
     0010  t     o  f     t  h  e     S  T  A  R  T     P
-    0020  A  U  S  E     b  l  o  c  k  .  00 
+    0020  A  U  S  E     b  l  o  c  k  .  00
 
 This made it clear that, for device function %text() with an explicit string parameter, the CodeBlock ends with a "0x00" byte. When I began analysing the :DRIVER block, I quickly realized that the byte after this "0x00" byte was, in fact, a designator for the next CodeBlock (if there was a next CodeBlock).
 
@@ -600,10 +600,10 @@ I also drew these conclusions:
 
 The second conclusion is easier to verify if the same format is applied to the parameter:
 
-    25 00  
+    25 00
          00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
-    0000  J  u  s  t     a     t  e  s  t     o  f     t  
-    0010  h  e     S  T  A  R  T     P  A  U  S  E     b  
+    0000  J  u  s  t     a     t  e  s  t     o  f     t
+    0010  h  e     S  T  A  R  T     P  A  U  S  E     b
     0020  l  o  c  k  .
 
 I then considered a more complicated (and more realistic, for a :PAUSE block) :VALUE. block:
@@ -617,14 +617,14 @@ I then considered a more complicated (and more realistic, for a :PAUSE block) :V
 
 which, presented in the same format as before, is compiled as:
 
-    5D 00 
+    5D 00
          00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
     0000 4E 00 00 16 4A 00  J  u  s  t     a     t  e  S
     0010  t     o  f     t  h  e     D  O  C  U  M  E  N
     0020  T     P  A  U  S  E     b  l  o  c  k  .  P  r
-    0030  e  s  s     e  n  t  e  r     t  o     s  t  a 
+    0030  e  s  s     e  n  t  e  r     t  o     s  t  a
     0040  r  t     t  h  e     d  o  c  u  m  e  n  t  .
-    0050  00 01 00 00 01 01 00 00 25 FF FF 00 1E 
+    0050  00 01 00 00 01 01 00 00 25 FF FF 00 1E
 
 These conclusions appear to be drawable:
 
@@ -653,12 +653,12 @@ When I first tested a Type II function, a further clarification resulted. The :V
 
 and the result, displayed as above, is:
 
-    46 00 
+    46 00
          00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
     0000 22 00 00 16 1E 00  J  u  s  t     a     t  e  s
     0010  t     o  f      t  h  e     I  N  I  T     b  l
-    0020  o  c  k  . 00 1A 00 10 16 FF FF 0D 00 FF FF 00 
-    0030 00 00 00 00 00 37 00 00 FF FF FF FF 00 00 00 00 
+    0020  o  c  k  . 00 1A 00 10 16 FF FF 0D 00 FF FF 00
+    0030 00 00 00 00 00 37 00 00 FF FF FF FF 00 00 00 00
     0040 00 00 FF FF 00 01
 
 This illustrates two things:
@@ -738,7 +738,7 @@ The Type II device function %lower() is documented in the README file produceabl
 
 are compiled as:
 
-    08 00 00 15 
+    08 00 00 15
        04 00 73 75 7A 79 00                             suzy
 
 The Type II device functions %hex() and %decimal() convert their numeric parameters into hexadecimal and decimal character representations (respectively). If they are, in turn, used as the parameter of %image(), then that representation is treated as a character literal. Thus, both of these invocations:
@@ -764,7 +764,7 @@ are compiled as:
 If the parameter is a character literal, something strange happens:
 
     %image(%hex("fred"))
-    09 00 00 15 
+    09 00 00 15
        05 00 31 37 37 35 63 00                          1775c
 
 The parameter is, of course, supposed to be numeric.
@@ -883,15 +883,15 @@ Now the fields in struct Parameter can be characterized. It may be helpful to pr
 
 To illustrate the use of the field **Parameter.offset1**, consider this schematized compiled function sequence (the **Parameter.offset1** fields are emphasized):
 
-    Function sequence: 
+    Function sequence:
     %image(%add(%subtract(%line_space(),%font_number()),%remainder(%line_space(),%font_number())))
-    %image(): 10 15 
+    %image(): 10 15
     LongHeader:  FF FF 0D 00 FF FF 00 00  00 00 00 00
     Level 1:     0E 00 00 1A 00 41 00 00  00 00 00 00 00
-      Level 2:      0F 0D 00 27 00 34 00 00  00 00 00 00 00  
+      Level 2:      0F 0D 00 27 00 34 00 00  00 00 00 00 00
         Level 3:       34 1A 00 FF FF FF FF 00  00 00 00 00 00
         Level 3:       28 1A 00 FF FF FF FF 00  00 00 00 00 00
-      Level 2:      11 0D 00 4E 00 5B 00 00  00 00 00 00 00 
+      Level 2:      11 0D 00 4E 00 5B 00 00  00 00 00 00 00
         Level 3:       34 41 00 FF FF FF FF 00  00 00 00 00 00
         Level 3:       28 41 00 FF FF FF FF 00  00 00 00 00 00
 
@@ -904,15 +904,15 @@ These values of **Parameter.offset1** appear to have special meanings:
 
 To illustrate the use of the field **Parameter.offset2**, consider this schematized compiled function sequence (the **Parameter.offset2** fields are emphasized):
 
-    Function sequence: 
+    Function sequence:
     %image(%add(%subtract(%line_space(),%font_number()),%remainder(%line_space(),%font_number())))
-    %image(): 10 15 
+    %image(): 10 15
     LongHeader:  FF FF 0D 00 FF FF 00 00  00 00 00 00
     Level 1:     0E 00 00 1A 00 41 00 00  00 00 00 00 00
-      Level 2:      0F 0D 00 27 00 34 00 00  00 00 00 00 00  
+      Level 2:      0F 0D 00 27 00 34 00 00  00 00 00 00 00
         Level 3:       34 1A 00 FF FF FF FF 00  00 00 00 00 00
         Level 3:       28 1A 00 FF FF FF FF 00  00 00 00 00 00
-      Level 2:      11 0D 00 4E 00 5B 00 00  00 00 00 00 00 
+      Level 2:      11 0D 00 4E 00 5B 00 00  00 00 00 00 00
         Level 3:       34 41 00 FF FF FF FF 00  00 00 00 00 00
         Level 3:       28 41 00 FF FF FF FF 00  00 00 00 00 00
 
@@ -922,15 +922,15 @@ The value of **Parameter.offset2** in a ShortHeader instance is "0x0009", matchi
 
 To illustrate the use of the field **Parameter.offset3**, consider this schematized compiled function sequence (the **Parameter.offset3** fields are emphasized):
 
-    Function sequence: 
+    Function sequence:
     %image(%add(%subtract(%line_space(),%font_number()),%remainder(%line_space(),%font_number())))
-    %image(): 10 15 
+    %image(): 10 15
     LongHeader:  FF FF 0D 00 FF FF 00 00  00 00 00 00
     Level 1:     0E 00 00 1A 00 41 00 00  00 00 00 00 00
-      Level 2:      0F 0D 00 27 00 34 00 00  00 00 00 00 00  
+      Level 2:      0F 0D 00 27 00 34 00 00  00 00 00 00 00
         Level 3:       34 1A 00 FF FF FF FF 00  00 00 00 00 00
         Level 3:       28 1A 00 FF FF FF FF 00  00 00 00 00 00
-      Level 2:      11 0D 00 4E 00 5B 00 00  00 00 00 00 00 
+      Level 2:      11 0D 00 4E 00 5B 00 00  00 00 00 00 00
         Level 3:       34 41 00 FF FF FF FF 00  00 00 00 00 00
         Level 3:       28 41 00 FF FF FF FF 00  00 00 00 00 00
 
@@ -951,7 +951,7 @@ This table lists the code bytes found for all known device functions:
     %cancel()          24
     %clear3270()       1F
     %clearPC()         1E
-    %date()            3B 
+    %date()            3B
     %decimal()         0C
     %default_width()   27
     %divide()          10

@@ -77,8 +77,8 @@ Testing was very limited: .ul (value not reset), :P (value reset), :FIG. (which 
 The symbols syslc and sysline are more interesting. They are described in this way in the [Waterloo SCRIPT](WGML-References#reference3) documentation:
 
     SYSLC          The Number of lines remaining in the current column.
-                   Unprinted footnotes and keeps are ignored. Value is '0' at top of page. 
-    SYSLINE        The current output line number on the page now being formatted. 
+                   Unprinted footnotes and keeps are ignored. Value is '0' at top of page.
+    SYSLINE        The current output line number on the page now being formatted.
 
 These initial observations still appear to be worth making:
 

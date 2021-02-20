@@ -36,9 +36,9 @@ The question, then, is: just what is a "font" in wgml 4.0?
 
 The [WGML 4 Reference](WGML-References#reference1) Tutorial, in section 3.2.6 Selecting Device Information, has this informative statement:
 
-    The set of fonts define the character sets and their attributes 
-    used to produce the text in the document. The fonts numbered zero 
-    through three are used by the GML tags :HP0 through :HP3. Font 
+    The set of fonts define the character sets and their attributes
+    used to produce the text in the document. The fonts numbered zero
+    through three are used by the GML tags :HP0 through :HP3. Font
     numbers greater than three may be referenced in the layout or
     by the :SF GML tag.
 
@@ -58,28 +58,28 @@ Every device is required to provide a :DEFAULTFONT block with the value "0" for 
 
 The [WGML 4 Reference](WGML-References#reference1) Section 14.3.9 FONT states:
 
-    The specified font-number is assigned a particular font. The font 
-    numbers zero through three correspond to the highlight-phrase 
-    tags :hp0 through :hp3. Font numbers greater than three (up to a 
+    The specified font-number is assigned a particular font. The font
+    numbers zero through three correspond to the highlight-phrase
+    tags :hp0 through :hp3. Font numbers greater than three (up to a
     maximum of 255) may be used in the layout section or with the :sf
     tag.
 
     Each device has a list of available fonts defined with it. The font-
-    name value is selected from these defined fonts, and must be 
+    name value is selected from these defined fonts, and must be
     specified.
 
-    The font-attribute value specifies an attribute for the defined 
-    font. If the font attribute is not specified, the attribute PLAIN 
-    is set. 
+    The font-attribute value specifies an attribute for the defined
+    font. If the font attribute is not specified, the attribute PLAIN
+    is set.
 
 This refers to an "attribute" because the [WGML 4 Reference](WGML-References#reference1) predates the :FONTSTYLE block. For wgml 4.0, the font-attribute value must name a :FONTSTYLE block.
 
 In the context of the device library, the [WGML 4 Reference](WGML-References#reference1) Section 15.10.7 BOX Block describes the attribute **font** in part this way:
 
-    The font attribute may be either a non-negative integer number or a 
-    character value. If a number is specified, the font of the box will 
-    be the default font with the corresponding font number. A character 
-    attribute value must be a font name defined in a device font block. 
+    The font attribute may be either a non-negative integer number or a
+    character value. If a number is specified, the font of the box will
+    be the default font with the corresponding font number. A character
+    attribute value must be a font name defined in a device font block.
 
 Examination of the device library information accessible [here](WGML#Documentation-Notes) shows this structure in a device definition for fonts:
 
@@ -98,9 +98,9 @@ But it does not quite work, and the proof of that is the result of exploring the
 
 The [WGML 4 Reference](WGML-References#reference1), in Section 15.9.2.3 FONTVALUE Section states, in part:
 
-    WATCOM Script/GML selects the fonts being used in the document. For 
-    each of the selected fonts, the fontvalue section is evaluated. 
-    Device functions, such %default_width, will return the values 
+    WATCOM Script/GML selects the fonts being used in the document. For
+    each of the selected fonts, the fontvalue section is evaluated.
+    Device functions, such %default_width, will return the values
     appropriate for the selected font.
 
 By using distinctive values for their **font\_out\_name1** attributes and placing %image(%font\_outname1()) in the :FONTVALUE blocks, it is possible to be a bit more precise about which fonts are "selected":
@@ -153,7 +153,7 @@ Nothing forces the font numbers to be contiguous; gaps can be introduced in the 
 
 The [WGML 4 Reference](WGML-References#reference1) states in many locations that
 
-    If a font number is used for which no font has been defined, 
+    If a font number is used for which no font has been defined,
     WATCOM Script/GML will use font zero.
 
 This is only true if no gaps exist in the font numbers. Testing showed that the :FONTVALUE block of the :INIT block is interpreted for each of these font numbers. Further testing using these fonts showed that they have these characteristics:
@@ -189,7 +189,7 @@ This is the wgml\_font typedef struct:
         uint32_t                em_base;
         uint32_t                font_height;
         uint32_t                font_space;
-        uint32_t                line_height;   
+        uint32_t                line_height;
         uint32_t                line_space;
         uint32_t                spc_width;
         uint32_t                width_table[0x100];
@@ -341,10 +341,10 @@ This section, like that [above](#Computing-Line-Heights), attempts to relate the
 
 The explanation of device function %default\_width() provides a useful starting point. It states that
 
-    The result of this device function is a numeric value which 
-    represents the default width of a character in the current font. 
-    When the font changes in the document, the value returned by this 
-    function will change accordingly. 
+    The result of this device function is a numeric value which
+    represents the default width of a character in the current font.
+    When the font changes in the document, the value returned by this
+    function will change accordingly.
 
 Unfortunately, it does not specify what units are used.
 
@@ -425,15 +425,15 @@ Some items are puzzling but correct: thus, in the discussion of .DC, we read:
     TI (Translate on Input): defines an escape character that causes the
     character immediately following it to be translated according to
     the .TI translate table currently in effect.  The initial default
-    value and the "OFF" value is a blank. 
+    value and the "OFF" value is a blank.
 
 using the :CONVERT tag to produce the default format shows that a blank, that is, a space character, is *still* the initial default value. This, of course, makes no sense at all: if a space were actually the default escape character, then the first letter of every word would be subject to input translation. This is clearly not happening in wgml 4.0! The implication is that wgml 4.0 by default doesn't consider the space character (or, by extension, any "whitespace" character) to be significant -- that is, it supports the model developed [here](WGML-Sequencing#Text-Line-Model) in that spaces are, generally, not included in the text controlled by a text\_chars instance.
 
 The control word .TI itself has three forms; .TR also uses two of them. The first, unique to .TI, involving the operand SET, is documented in part with this statement:
 
-    If .TI is used without any operands, the translate table specified by 
-    the TRANSLATE option when SCRIPT was invoked will be reinstated and 
-    any previously defined escape character will be nullified. 
+    If .TI is used without any operands, the translate table specified by
+    the TRANSLATE option when SCRIPT was invoked will be reinstated and
+    any previously defined escape character will be nullified.
 
 Testing clearly shows that, in wgml 4.0, this does not happen: the table associated *specifically* with .TI is cleared but the escape character is still active and any :INTRANS block tables still exist and are used. Similarly, if .TR is used without any operands, then the table associated with .TR is cleared but any active table associated with an :OUTTRANS block is still in effect.
 
@@ -518,10 +518,10 @@ However, the implementation of the merger is actually done by first looking the 
 
 This greatly simplifies things: a simple lookup can be used by wgml only when the input translation escape character appears. When to use it would be hard to determine through testing, but, fortunately, the [WGML 4 Reference](WGML-References#reference1) clearly states when it is done in Section 8.8 Input Translation:
 
-    Input translation is performed when text is separated into words. 
-    The translated character is not examined during these operations, 
-    providing a method for bypassing the normal processing rules of 
-    WATCOM Script/GML. 
+    Input translation is performed when text is separated into words.
+    The translated character is not examined during these operations,
+    providing a method for bypassing the normal processing rules of
+    WATCOM Script/GML.
 
 Testing with various :WIDTH blocks shows that the width used is that of the translated character, not the original character.
 
@@ -565,7 +565,7 @@ When the above :OUTTRANS tables are implemented, the character "a" becomes:
 
 From which the rule for multiple :OUTTRANS tables is seen to be:
 
-    If the :FONT block contains an :OUTTRANS table, then that table, 
+    If the :FONT block contains an :OUTTRANS table, then that table,
     and that table alone, is used. If the :FONT block does not contain
     an :OUTTRANS table but the :DEVICE block does, then the :OUTTRANS
     table in the :DEVICE block is used.

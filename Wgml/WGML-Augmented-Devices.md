@@ -18,12 +18,12 @@ Introduction
 
 The [WGML 4 Reference](WGML-References#reference1) in 15.3 Augmented Device Definitions states:
 
-    Certain device operations are not selectable through the device and 
-    driver definitions. WATCOM Script/GML augments some device 
+    Certain device operations are not selectable through the device and
+    driver definitions. WATCOM Script/GML augments some device
     definitions by directly supporting these operations.
 
-    The augmented device definitions are recognized by the starting 
-    characters of the driver name. For example, HPLDRV is recognized as 
+    The augmented device definitions are recognized by the starting
+    characters of the driver name. For example, HPLDRV is recognized as
     the name of a driver definition for the HP LaserJet printer.
 
     Name Prefix    Augmented Device
@@ -34,8 +34,8 @@ The [WGML 4 Reference](WGML-References#reference1) in 15.3 Augmented Device Defi
     PCG            IBM PC Graphics
     PS             PostScript
 
-    If the driver definition name begins with HPL (but not HPLP), the 
-    value returned by the %X_ADDRESS and %TABWIDTH device functions is 
+    If the driver definition name begins with HPL (but not HPLP), the
+    value returned by the %X_ADDRESS and %TABWIDTH device functions is
     in terms of decipoints instead of dots.
 
 Exactly what functionality is provided is not otherwise specified. Since the PostScript device is part of the Open Watcom document system, it was investigated and is being implemented. The other devices can wait until needed. The basic test method is described here; as the ability to compare our wgml with wgml 4.0 improved, additional tests were done, revealing additional enhancements. This is an on-going process.
@@ -169,14 +169,14 @@ Here is what a paragraph looks like when output with the PS driver:
 
     @fs2 1000 10633 am (This is the first sentence of the very first paragraph. Th\
     is is the second sentence in that paragraph.) shwd 1000 10299 am (Here is the \
-    second paragraph. This is the second sentence in the second paragraph.) shwd 
+    second paragraph. This is the second sentence in the second paragraph.) shwd
     1000 9965 am (Here, amazingly enough, is a third paragraph! It was added to se\
     e what happens when a new page is) shwd 1000 9798 am (needed.) shwd 1000 9464
     am (Now that a DEVICE_PAGE has been triggered, let's try for a DOCUMENT_PAGE! \
     Previous tests) shwd 1000 9297 am (suggest that it shouldn't take much. Well, \
     perhaps a bit more. That produced a second) shwd 1000 9130 am (DEVICE_PAGE, bu\
-    t DOCUMENT_PAGE is supposed to take priority when both are reached.) shwd 1000 
-    8963 am (Success!) shwd 
+    t DOCUMENT_PAGE is supposed to take priority when both are reached.) shwd 1000
+    8963 am (Success!) shwd
 
 As can be seen, when output text is too long to put into one outbut record, then the last character in the first record becomes "\\" and the first character in the second record is the character that would otherwise have appeared where the "\\" appears.
 
@@ -192,21 +192,21 @@ This is what text output looks like with the PS device when justification is "on
 
     @fs2 1000 10633 am (This is the first sentence of the very first paragraph. Th\
     is is the second sentence in that paragraph.) shwd 1000 10299 am (Here is the \
-    second paragraph. This is the second sentence in the second paragraph.) shwd 
-    1000 9965 am (Here,) shwd 1366 (amazingly) sd 2016 (enough,) sd 2524 (is) sd 
-    2653 (a) sd 2759 (third) sd 3099 (paragraph!) sd 3822 (It) sd 3959 (was) sd 
-    4220 (added) sd 4622 (to) sd 4775 (see) sd 4989 (what) sd 5321 (happens) sd 
-    5855 (when) sd 6210 (a) sd 6316 (new page is) sd 1000 9798 am (needed.) shwd 
-    1000 9464 am (Now) shwd 1314 (that) sd 1598 (a) sd 1710 (DEVICE_PAGE) sd 2752 
+    second paragraph. This is the second sentence in the second paragraph.) shwd
+    1000 9965 am (Here,) shwd 1366 (amazingly) sd 2016 (enough,) sd 2524 (is) sd
+    2653 (a) sd 2759 (third) sd 3099 (paragraph!) sd 3822 (It) sd 3959 (was) sd
+    4220 (added) sd 4622 (to) sd 4775 (see) sd 4989 (what) sd 5321 (happens) sd
+    5855 (when) sd 6210 (a) sd 6316 (new page is) sd 1000 9798 am (needed.) shwd
+    1000 9464 am (Now) shwd 1314 (that) sd 1598 (a) sd 1710 (DEVICE_PAGE) sd 2752
     (has) sd 2996 (been) sd 3317 (triggered,) sd 3946 (let's) sd 4236 (try) sd 4456
      (for) sd 4676 (a) sd 4787 (DOCUMENT_PAGE!) sd 6175 (Previous) sd 6736 (tests)
-    sd 1000 9297 am (suggest) shwd 1517 (that) sd 1841 (it) sd 2009 (shouldn't) sd 
-    2660 (take) sd 2999 (much.) sd 3542 (Well,) sd 3949 (perhaps) sd 4512 (a) sd 
-    4663 (bit) sd 4908 (more.) sd 5427 (That) sd 5796 (produced) sd 6445 (a) sd 
-    6596 (second) sd 1000 9130 am (DEVICE_PAGE,  but) shwd 2371 (DOCUMENT_PAGE) sd 
-    3721 (is) sd 3877 (supposed) sd 4492 (to) sd 4671 (take) sd 4990 (priority) sd 
+    sd 1000 9297 am (suggest) shwd 1517 (that) sd 1841 (it) sd 2009 (shouldn't) sd
+    2660 (take) sd 2999 (much.) sd 3542 (Well,) sd 3949 (perhaps) sd 4512 (a) sd
+    4663 (bit) sd 4908 (more.) sd 5427 (That) sd 5796 (produced) sd 6445 (a) sd
+    6596 (second) sd 1000 9130 am (DEVICE_PAGE,  but) shwd 2371 (DOCUMENT_PAGE) sd
+    3721 (is) sd 3877 (supposed) sd 4492 (to) sd 4671 (take) sd 4990 (priority) sd
     5519 (when) sd 5900 (both) sd 6235 (are) sd 6491 (reached.) sd 1000 8963 am (S\
-    uccess!) shwd 
+    uccess!) shwd
 
 This appears to be what is happening:
 
@@ -215,7 +215,7 @@ This appears to be what is happening:
 
 The first point is plainly visible in the resulting document. The second is deduced from the item
 
-    6316 (new page is) sd 1000 9798 am 
+    6316 (new page is) sd 1000 9798 am
 
 in the seventh line. This both shows that spaces can be used in text output with sd, and the output from the :ABSOLUTEADDRESS block ("1000 9798 am") clearly shows that the "sd" follows the text and the number.
 
@@ -229,7 +229,7 @@ This has been implemented in the appropriate horizontal positioning [sequences](
 
 Finally, the lines
 
-    1000 9464 am (Now) shwd 1314 (that) sd 1598 (a) sd 1710 (DEVICE_PAGE) sd 2752 
+    1000 9464 am (Now) shwd 1314 (that) sd 1598 (a) sd 1710 (DEVICE_PAGE) sd 2752
     (has) sd 2996 (been) sd 3317 (triggered,) sd 3946 (let's) sd 4236 (try) sd 4456
 
 suggest, since the initial "(" in "(has)" would certainly fit in the final position of the preceding output record, that, even when justification is on, wgml 4.0 will not end a line with "(".

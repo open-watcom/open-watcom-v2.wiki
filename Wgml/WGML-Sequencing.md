@@ -417,11 +417,11 @@ So, since the order of events is known, it is not clear that this question needs
 
 Turning now to DOCUMENT\_PAGE and DEVICE\_PAGE, the distinction between "document page" and "device page" is also a question that may or may not require further study. The [WGML 4 Reference](WGML-References#reference1) defines a document page in this way in Section 15.10.2.1 PLACE Attribute:
 
-    A document page is the amount of output that WATCOM Script/GML 
-    formats for a page in the document. The document page may be 
-    smaller or larger than the physical page produced by the output 
-    device. If the page being printed is both the document page and the 
-    device page, the document page pause block takes precedence over 
+    A document page is the amount of output that WATCOM Script/GML
+    formats for a page in the document. The document page may be
+    smaller or larger than the physical page produced by the output
+    device. If the page being printed is both the document page and the
+    device page, the document page pause block takes precedence over
     the device page pause block.
 
 A good example of this difference can be seen by using device TERM: generally, the document pages are longer than the screens (device pages), and the pauses are written to reflect the difference between starting a new page and continuing the current page.
@@ -625,21 +625,21 @@ This section was tested only with "script"; however, since "wscript" causes extr
 
 Careful testing confirms that, if the document specification has a line break after the space encoded by the empty text\_chars instance, then the behavior differs from that seen when no such line break exists. The actual behavior also depends on whether or not the empty text\_chars has "0" as the value of its **font\_number** field. That is to say, when the space between "first" and "sentence" is in the default font,
 
-    :P.This :HP1.is the :eHP1.first 
-    :HP1.sentence of:eHP1. 
+    :P.This :HP1.is the :eHP1.first
+    :HP1.sentence of:eHP1.
 
 then a text\_chars instance which does horizontal positioning only is *not* produced, but rather a perfectly ordinary text\_chars doing both horizontal positioning and text output, while
 
-     :P.This :HP1.is the :eHP1.first :HP1.sentence of:eHP1. 
+     :P.This :HP1.is the :eHP1.first :HP1.sentence of:eHP1.
 
 does produce a text\_chars instance which does horizontal positioning only, and the next text\_chars instance starts its text ("sentence") on the left margin. On the other hand, when the space between "is" and "the" is part of the **:HP1** phrase (and so uses font style "bold"),
 
     first:eHP1. paragraph. This :HP1.is :eHP1.
-    the second sentence in 
+    the second sentence in
 
 then a text\_chars instance which does horizontal positioning only is produced, but the next text\_chars instance starts its text ("the") further in from the left margin (wgml 4.0 prints two spaces immediately before "the"), while
 
-    first:eHP1. paragraph. This :HP1.is :eHP1.the second sentence in 
+    first:eHP1. paragraph. This :HP1.is :eHP1.the second sentence in
 
 does produce a text\_chars instance which does horizontal positioning only, and the next text\_chars instance starts its text ("the") on the left margin. This was tested with various :DEVICEFONT and :FONTSTYLE instances: all that mattered is whether the default font (:DEFAULTFONT 0) was involved or not and whether a newline was present or not. Neither the :DEVICEFONT nor the :FONTSTYLE associated with :DEFAULTFONT 0 made any difference in the pattern shown.
 
@@ -866,8 +866,8 @@ The [WGML 4 Reference](WGML-References#reference1) states in section 15.10.2 PAU
     DOCUMENT_PAGE
 
     The pause block is evaluated at the beginning of each document
-    page. 
-     
+    page.
+
     DEVICE_PAGE
 
     The pause block is evaluated when WATCOM Script/GML begins a
@@ -904,7 +904,7 @@ Since section 15.10.2 PAUSE Block also states (in part):
     DOCUMENT_PAGE
     If the page being printed is both the document
     page and the device page, the document page pause block takes
-    precedence over the device page pause block. 
+    precedence over the device page pause block.
 
 both the device\_page and the document\_page :PAUSE blocks must be implemented if a pause is needed after the interpretation of the :NEWPAGE block for a particular device; if only the device\_page :PAUSE block is implemented, then no pause will occur when a new document page is needed.
 
@@ -1252,8 +1252,8 @@ The definitions of "initial horizontal positioning" and "internal horizontal pos
 
 This is the core supposition of the model with regard to horizontal positioning:
 
-    Horizontal positioning only occurs when there is a difference 
-    between the values of the fields current_state.x_address 
+    Horizontal positioning only occurs when there is a difference
+    between the values of the fields current_state.x_address
     and desired_state.x_address.
 
 When horizontal positioning is complete, then the field **current\_state.x\_address** must have the same value as the field **desired\_state.x\_address**. It does not matter which of the patterns discussed next or which of the methods those patterns can use actually performs the horizontal positioning.
@@ -1299,7 +1299,7 @@ If this is correct, then neither the implementation of the second pattern nor th
 
 Device function %dotab() will produce horizontal positioning in accordance with the core supposition above in these blocks:
 
-    :FONTSTYLE 
+    :FONTSTYLE
         :STARTVALUE
         :ENDVALUE
         :LINEPROC
@@ -1309,7 +1309,7 @@ Device function %dotab() will produce horizontal positioning in accordance with 
             :ENDVALUE
     :FONTSWITCH
         :STARTVALUE
-        :ENDVALUE     
+        :ENDVALUE
 
 Device function %dotab() was never observed in the test files to produce horizontal positioning in the :LINEPROC block :ENDWORD block, most likely because, at the point this block was interpreted, the core supposition never called for it to do so.
 
@@ -1352,8 +1352,8 @@ The following sections contain further details.
 
 The tests performed revealed the actual sequence of events in switching a font. This precondition must be satisfied:
 
-    The value returned by device function %font_number() must have been 
-    changed to that of the available font being switched to before this sequence 
+    The value returned by device function %font_number() must have been
+    changed to that of the available font being switched to before this sequence
     is applied.
 
 The sequence is:
@@ -1376,8 +1376,8 @@ The :FONTSTYLE sub-blocks were included because including them in this sequence
 
 The [WGML 4 Reference](WGML-References#reference1) states in part in Section 15.9.11.2 STARTVALUE Section:
 
-    When a switch between two fonts is necessary, the startvalue 
-    sections of the two fonts are evaluated. The font switch is only 
+    When a switch between two fonts is necessary, the startvalue
+    sections of the two fonts are evaluated. The font switch is only
     performed if the results of the two evaluations are different.
 
 This is, at best, only partially correct:

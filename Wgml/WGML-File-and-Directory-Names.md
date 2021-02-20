@@ -31,7 +31,7 @@ provided, of course, that the search for ";" is turned off within quoted directo
 
 A brief test shows that Windows XP, in a 32-bit command window, will use a path of
 
-    "..\testlib;" 
+    "..\testlib;"
 
 to find an executable, but not
 

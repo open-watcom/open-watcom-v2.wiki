@@ -1,5 +1,5 @@
 
-The Open Watcom Remote Debugging 
+The Open Watcom Remote Debugging
 ================================
 
 This document contains notes how to use Open Watcom Debugger for remote debugging for various targets and hosts.

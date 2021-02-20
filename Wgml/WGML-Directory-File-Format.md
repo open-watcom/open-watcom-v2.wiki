@@ -31,31 +31,31 @@ This may seem to be an odd question, but consider these facts discovered about t
 
 2. The first 205 entries look like this:
 
-    01 02 
-    07 helpdrv 
+    01 02
+    07 helpdrv
     07 HELPDRV
 
 3. The next 200 entries are arranged in 100 pairs that look like this:
 
-    01 00 
-    01 04 
+    01 00
+    01 04
     0C vintage12iso
-    01 00 
+    01 00
     06 XVI12O
-    01 04 
+    01 04
 
-    01 04 
-    0D vintage12biso 
-    07 XVI12BO 
+    01 04
+    0D vintage12biso
+    07 XVI12BO
 
 4. The final entry looks like this:
 
-    01 00 
-    01 04 
+    01 00
+    01 04
     19 courier12medium-ecma-94-i
-    01 00 
+    01 00
     08 HPIC12ME
-    01 04 
+    01 04
 
 5. The file then ends with sufficient null characters to make its length an even multiple of 16.
 
@@ -76,10 +76,10 @@ The item format used for the last entry in the file is renamed "the extended for
 
 When an extended entry is followed by a compact entry, the final element in the extended entry is identical to the first element of the following compact entry:
 
-    01 00  
-    01 04 
+    01 00
+    01 04
     06 boldps
-    01 00 
+    01 00
     05 XBOPS
     01 02
 
@@ -89,10 +89,10 @@ When an extended entry is followed by a compact entry, the final element in the 
 
 This might suggest that the final element in the extended entry is intended as a "preview" of the type of the following compact entry. However, since the file ends with an extended entry (with no following compact entry), it should be clear that no action anticipating a following entry can safely be taken. That is why these entries are shown as they are and not formatted or treated like this:
 
-    01 00  
-    01 04 
+    01 00
+    01 04
     06 boldps
-    01 00 
+    01 00
     05 XBOPS
 
     01 02

@@ -70,13 +70,13 @@ These values must interact with any number of wgml tags dealing with headers, fo
 
 The :PAGEADDRESS block is documented in the [WGML 4 Reference](WGML-References#reference1) Section 15.9.12 thusly:
 
-    As text is placed on the output page, the X and Y components of the 
-    address are adjusted to make a new address. With some output 
-    devices, this adjustment is added (positive) to the address. The 
-    adjustment is subtracted (negative) with other output devices. The 
+    As text is placed on the output page, the X and Y components of the
+    address are adjusted to make a new address. With some output
+    devices, this adjustment is added (positive) to the address. The
+    adjustment is subtracted (negative) with other output devices. The
     pageaddress block specifies whether the adjustment is positive or
-    negative. If the output device does not support page addressing, 
-    this block should not be specified. (See "Page Addressing" on page 
+    negative. If the output device does not support page addressing,
+    this block should not be specified. (See "Page Addressing" on page
     227 for more information).
 
 Examination of the output intended for the PS device shows that, for that device, the values returned by device function %y\_address() *decrease* as the print position moves down the page. Thus, the effect of a "no" in attribute **y\_positive** is that the location of the next line is formed by subtraction. Presumably, a "no" value in attribute **x\_positive** would have a similar effect, although no examples exist.
@@ -85,19 +85,19 @@ Another block that "should not be specified" if page addressing is not supported
 
 Section 15.2 Page Addressing states:
 
-    A particular point on the output page is identified by a horizontal 
-    (X-axis) and a vertical (Y-axis) component. Together, the X and Y 
-    components designate the address of a point on the page. As each 
-    word and line of output is processed, the X and Y components of the 
+    A particular point on the output page is identified by a horizontal
+    (X-axis) and a vertical (Y-axis) component. Together, the X and Y
+    components designate the address of a point on the page. As each
+    word and line of output is processed, the X and Y components of the
     address are adjusted to make a new address. Many devices restrict
-    the adjustment of the address. Other devices are known as point 
-    addressable or full page addressing devices, and allow any point on 
+    the adjustment of the address. Other devices are known as point
+    addressable or full page addressing devices, and allow any point on
     the page to be addressed.
 
-    WATCOM Script/GML assumes that the start of an output page is the 
-    upper left corner. The horizontal component of the page address is 
-    adjusted for each character placed on the output page. The vertical 
-    component of the page address is adjusted for each output line. The 
+    WATCOM Script/GML assumes that the start of an output page is the
+    upper left corner. The horizontal component of the page address is
+    adjusted for each character placed on the output page. The vertical
+    component of the page address is adjusted for each output line. The
     current X and Y address component values are available through the
     %X_ADDRESS and %Y_ADDRESS device functions.
 
@@ -116,7 +116,7 @@ Vertical and horizontal space is measured in many different ways in wgml 4.0, as
 
 The "Em" unit, in the document [Waterloo SCRIPT](WGML-References#reference3), is described this way:
 
-    [T]he "Em" unit is the character width of one blank character. It is the same as a pure numeric 
+    [T]he "Em" unit is the character width of one blank character. It is the same as a pure numeric
     argument.
 
 In the [WGML 4 Reference](WGML-References#reference1), it has apparently become three different units:
@@ -125,21 +125,21 @@ In the [WGML 4 Reference](WGML-References#reference1), it has apparently become 
 
 <!-- -->
 
-    The number of characters. The width of a character is determined by the CPINCH command line option. 
+    The number of characters. The width of a character is determined by the CPINCH command line option.
     The default option for this value is 10 characters per inch. Example: 23
 
 -   Device Units, described as:
 
 <!-- -->
 
-    The number of characters. The width of the character zero (0) in the current font is used.  
+    The number of characters. The width of the character zero (0) in the current font is used.
     Example: 23DV
 
 -   Ems, described as:
 
 <!-- -->
 
-    The number of ems followed by the M symbol. The width of an em space is the width of the 
+    The number of ems followed by the M symbol. The width of an em space is the width of the
     character ’M’ in the current font. Example: 9M
 
 As it happens, values which specify a unit are treated somewhat differently from values that do not do so. Hence the next two sub-sections.
@@ -232,17 +232,17 @@ The vertical space units, in the document [Waterloo SCRIPT](WGML-References#refe
 
 In the [WGML 4 Reference](WGML-References#reference1), these notes modify the descriptions given above:
 
-    A vertical space unit is specified in the same way as a horizontal space unit. An EM space 
-    specifies the number of lines, the height of a line determined by the current font, adjusted for 
-    the document spacing value currently in effect. For example, a vertical space value of ’2M’ with 
+    A vertical space unit is specified in the same way as a horizontal space unit. An EM space
+    specifies the number of lines, the height of a line determined by the current font, adjusted for
+    the document spacing value currently in effect. For example, a vertical space value of ’2M’ with
     double spacing in effect results in four lines worth of space.
 
-    An integer number specifies the number of lines, the height of a line determined by the LPINCH 
-    command line option, adjusted for the document spacing value currently in effect. The default lines 
+    An integer number specifies the number of lines, the height of a line determined by the LPINCH
+    command line option, adjusted for the document spacing value currently in effect. The default lines
     per inch value is 6.
 
-    A device unit space(DV) specifies the number of lines without the current document spacing 
-    accounted for. For example, a vertical space value of ’2DV’ with double spacing in effect results 
+    A device unit space(DV) specifies the number of lines without the current document spacing
+    accounted for. For example, a vertical space value of ’2DV’ with double spacing in effect results
     in two lines worth of space.
 
 When an integer is used for the value of attribute **depth** of tag BINCLUDE or tag GRAPHIC or of attribute **yoff** of tag GRAPHIC, however, the behavior seen in wgml 4.0 is *not* that documented in the second paragraph above. Instead, it behaves as specified in the first paragraph: it is interpreted as a number of lines, and the space produced depends on the line height associated with the current font and the document spacing value. LPINCH has no effect on the result. This is, very probably, the normal manner in which integers provided for vertical spacing are treated by wgml 4.0.
@@ -280,7 +280,7 @@ Since they are only used with control words, expressions cannot be delimited as 
 
 Relative values are identified by an initial "+" or "-" sign:
 
-    +3 -5 +1+5 -1+3 +2-3 -2-5 +(1+5) +(1-3) -(2+6) -(2-4) 
+    +3 -5 +1+5 -1+3 +2-3 -2-5 +(1+5) +(1-3) -(2+6) -(2-4)
 
 all are relative values, whether they are multi-part expressions or not, and whether they are enclosed in parentheses or not.
 
@@ -372,19 +372,19 @@ The one instance where "h" was used when it should not have been, that is, when 
 
 Horizontal values used with these control words are not rounded (when used for positioning):
 
-    AD CD PM 
+    AD CD PM
 
 CD illustrates that the behavior of some control words is not what the documentation suggests: these sequences
 
     .cd 2 1i 1.5i
-    .cd 2 1i +0.5i 
+    .cd 2 1i +0.5i
     .cd 2 1i -0.5i
 
 all produce the same result, which means that the second value is added to the first (rather than the previously-established second column width) and the "-" sign is treated as if it were "+". Since CD, it appears, is used 45 times in the Open Watcom Documents (as shown [here](WGML-Keyword-Statistics)), this may affect how it is implemented.
 
 Horizontal values used with these control words are rounded and show some response to the CPI (using CPI 5 causes the rounding to disappear):
 
-    BX IL IR LL 
+    BX IL IR LL
 
 Horizontal values used with these control words are rounded and show no response to the CPI:
 
@@ -401,7 +401,7 @@ The control words BM, FM, HM, TM (and FS, HS), at least in these tests, only had
 
 Vertical values used with these control words show no response to the LPI (they round as if the LPI were 10 even when it is 6):
 
-    SL 
+    SL
 
 Although the documentation suggests otherwise, wgml 4.0 applies SL to character mode devices as well as to page addressing devices, but not in the same way:
 
@@ -414,7 +414,7 @@ This has some implications for implementation. At the moment, I am inclined to a
 
     Both tag attributes and control words using these values will treat them identically.
     Specifically, all horizontal values will be truncated, and all vertical values rounded.
-    The slight difference between rounding for tag attributes and control word values will be 
+    The slight difference between rounding for tag attributes and control word values will be
         preserved when a control word requiring it is implemented.
     Any related system symbols that are retained should match the actual value used.
 
@@ -549,7 +549,7 @@ With one exceptions, these statements appear to be correct: the attribute **alig
 where UL has a value of '0.2i' for both attribute **left\_indent** and **right\_indent** and a value of '0.4i' for attribute **align**, the output from wgml 4.0 can be abstracted to produce this table:
 
     SYSIN SYSINR Context           IN    left_indent  right_indent align
-     0    60     before in +3 -3 
+     0    60     before in +3 -3
      3    57     before UL/LI1     +3 -3
      5    55     inline text             2            2
      9    55     after inline text
@@ -574,7 +574,7 @@ Computation of the left starting position also required adjustment to use the fi
 
 Command-line option BIND is documented in the [WGML 4 Reference](WGML-References#reference1) section 14.3.2 in this way:
 
-    The two option values specify the default page margin values for the odd and even 
+    The two option values specify the default page margin values for the odd and even
     pages. If the value for even margin is not specified, the first value applies to both odd
     and even pages. The initial default value is zero.
 
@@ -687,7 +687,7 @@ When the DV Unit was examined, an interesting fact was discovered: instead of to
 
     if( y-offset < top-margin ) {
         net-top-margin = top-margin - y-offset
-    } else { 
+    } else {
         net-top-margin = 0
     }
 
@@ -710,9 +710,9 @@ then if a document specification written so that the 66th line in the output fil
 Now consider the first line of text to appear on a page. This is the formula that would be the clearest possible:
 
     if( y_positive == 0 ) {
-        position = page-top - max( default-font-line-height, actual-line-height) 
+        position = page-top - max( default-font-line-height, actual-line-height)
     } else {
-        position = page-top + max( default-font-line-height, actual-line-height) 
+        position = page-top + max( default-font-line-height, actual-line-height)
     }
 
 The "actual-line-height" includes any other factors which cause lines to be skipped before the first line of a page.
@@ -798,7 +798,7 @@ Now consider bottom banners -- not bottom banners as such, but rather how they a
 
 The ban-depth is computed as follows:
 
-    if( a unit was used to specify the value of  attribute depth of the BANNER block in the 
+    if( a unit was used to specify the value of  attribute depth of the BANNER block in the
             LAYOUT block ("ban-depth-orig") ) {
         ban-depth = value of ban-depth-orig in vertical base units
     } else {
@@ -833,7 +833,7 @@ The term "first line" is a bit ambiguous when used in discussing how a page is l
 
 The first line on a page, then, is positioned following this principle:
 
-    The line height used will be the greater of the first line's height (including the effect of 
+    The line height used will be the greater of the first line's height (including the effect of
     any vertical line skips or the applicable spacing) and the height associated with the default font.
 
 The "default font" is the value of attribute **font** of the DEFAULT tag in the LAYOUT section. So far, no situations where some other font was used as the default font for this purpose has been found.
@@ -1122,7 +1122,7 @@ The rules appear to be:
 
 <!-- -->
 
-    sp-skip - sk-skip + 2 
+    sp-skip - sk-skip + 2
 
 Testing was not sufficient to completely describe what is going on. If this affects the Open Watcom documents, then it can be explored further.
 
@@ -1246,7 +1246,7 @@ This section discusses how the value of attribute **spacing** of several tags in
     determines the number of blank lines that are output between text
     lines. If the line spacing is two, each text line will take two lines in
     the output. The number of blank lines between text lines will
-    therefore be the spacing value minus one. 
+    therefore be the spacing value minus one.
 
 This is very nearly true for devices for which every font is defined to have the same height, but doesn't work quite as stated for devices for which fonts of different heights are defined.
 

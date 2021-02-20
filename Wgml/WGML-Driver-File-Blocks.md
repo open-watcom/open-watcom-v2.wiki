@@ -229,7 +229,7 @@ In [WGML 4 Reference](WGML-References#reference1) there are two error messages (
 
 The :DRIVER blocks found in the .PCD files available show this structure:
 
-    :FONTSTYLE 
+    :FONTSTYLE
       type
       :startvalue
          <device functions>
@@ -448,8 +448,8 @@ Within the :LINEPROC block, the order of any blocks that are present requires so
 
 <!-- -->
 
-    :STARTWORD/:ENDWORD 
-    :FIRSTWORD/:ENDVALUE 
+    :STARTWORD/:ENDWORD
+    :FIRSTWORD/:ENDVALUE
     :FIRSTWORD/:ENDWORD
     :STARTWORD/:ENDVALUE
 
@@ -473,9 +473,9 @@ For more details on how a :FONTSTYLE block consisting solely of the attribute **
 
 The third case, a :LINEPROC block consisting solely of the attribute **pass**, produces this CodeBlock:
 
-    08 
-    00 00 01 00 
-    00 00 
+    08
+    00 00 01 00
+    00 00
 
 As discussed in [CodeBlock Structure](WGML-Device-Functions#CodeBlock-Structure), the first byte is the designator for a CodeBlock encoding an :ENDVALUE block within a :LINEPROC block. The next line consists in two nulls and the line pass number. The last line is the **count** field, which is zero, and which is followed immediately by the next CodeBlock (if any: since the next CodeBlock will be the first for the next line pass, and there may or may not be a next line pass, there may or may not be a "next CodeBlock", in which case this will be the last CodeBlock in this FontstyleFuncs instance).
 

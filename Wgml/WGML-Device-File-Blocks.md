@@ -67,11 +67,11 @@ The [WGML 4 Reference](WGML-References#reference1) implies that the value of att
 
 The numerical attributes all have a minimum value of "0". Negative values are not allowed, producing this error message:
 
-    SN--001: Number is too large or contains invalid characters 
+    SN--001: Number is too large or contains invalid characters
 
 The maximum value of the numerical attributes depends on the version of gendev. Both versions both produce this error message when the value is too large:
 
-    SN--001: Number is too large or contains invalid characters 
+    SN--001: Number is too large or contains invalid characters
 
 but do so under different conditions:
 
@@ -150,7 +150,7 @@ If it is a string, then these restrictions apply:
 
 <!-- -->
 
-    SN--019: Fontname not specified in :devicefont 
+    SN--019: Fontname not specified in :devicefont
 
 The values of the other attributes are the characters to use for the indicated purpose.
 
@@ -170,7 +170,7 @@ The corresponding struct in the binary file is:
         uint8_t       left_join;
         uint8_t       right_join;
         uint8_t       inside_join;
-        uint8_t       buffer[4] = { 0x00, 0x00, 0x00, 0x00 }; 
+        uint8_t       buffer[4] = { 0x00, 0x00, 0x00, 0x00 };
     };
 
 The field **fontattribute** is a [FontAttribute](#The-FontAttribute-Structure) struct. Because an empty string is not accepted by gendev, if the field **FontAttribute.designator** indicates that the font was provided as a string, then a zero-length string is treated by the binary device file [subsystem](WGML#The-Binary-Device-File-Subsytem) of wgml as a format error.
@@ -261,8 +261,8 @@ The DefaultFont struct for an existing :DEFAULTFONT block is:
         uint8_t  font_style_length;
         uint8_t  font_style[font_style_length];
         uint8_t  count = 0x04;
-        uint16_t font_height; 
-        uint16_t font_space; 
+        uint16_t font_height;
+        uint16_t font_space;
         uint8_t  font_name_length;
         uint8_t  font_name[font_name_length];
     };
@@ -312,7 +312,7 @@ The attribute **fontswitch** is a character string giving the name of the [:FONT
 
 The attribute **fontpause** is a character string giving the name of the [:FONTPAUSE](#The-FONTPAUSE-Block) block to use with this font. Since this block is located in the same binary device file, gendev will produce this error message if it is not found:
 
-    SN--022: The fontpause in :devicefont has no match in :fontpause. 
+    SN--022: The fontpause in :devicefont has no match in :fontpause.
 
 An empty string can be used as the value of this attribute if there is no :FONTPAUSE block associated with this font.
 
@@ -485,11 +485,11 @@ The attributes are both required. They are numeric values which are converted to
 
 The attributes both have a minimum value of "0". Negative values are not allowed, producing this error message:
 
-    SN--001: Number is too large or contains invalid characters 
+    SN--001: Number is too large or contains invalid characters
 
 The maximum value of the attributes depends on the version of gendev. Both versions both produce this error message when the value is too large:
 
-    SN--001: Number is too large or contains invalid characters 
+    SN--001: Number is too large or contains invalid characters
 
 but do so under different conditions:
 
@@ -522,11 +522,11 @@ The attributes are both required. They are numeric values which are converted to
 
 The attributes both have a minimum value of "0". Negative values are not allowed, producing this error message:
 
-    SN--001: Number is too large or contains invalid characters 
+    SN--001: Number is too large or contains invalid characters
 
 The maximum value of the attributes depends on the version of gendev. Both versions both produce this error message when the value is too large:
 
-    SN--001: Number is too large or contains invalid characters 
+    SN--001: Number is too large or contains invalid characters
 
 but do so under different conditions:
 

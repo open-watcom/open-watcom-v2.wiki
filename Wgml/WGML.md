@@ -294,7 +294,7 @@ It would appear, then, that, when a device is designed, this rule should be foll
     If the device uses :NEWLINE rather than :ABSOLUTEADDRESS for
     vertical positioning, then each font should use the same line
     height. If this is not done, then a discrepancy may develop
-    between where the device is printing the text and where wgml 
+    between where the device is printing the text and where wgml
     believes that the device is printing the text. With fan-fold
     paper, this is a recipe for disaster.
 
@@ -857,8 +857,8 @@ This summarizes when certain device functions and function blocks are and are no
 
 <!-- -->
 
-    %clear3270() %clearPC() %endif() %ifeqn() %ifeqs() %ifnen() 
-    %ifnes() %image() %recordbreak() %setsymbol() %sleep() 
+    %clear3270() %clearPC() %endif() %ifeqn() %ifeqs() %ifnen()
+    %ifnes() %image() %recordbreak() %setsymbol() %sleep()
     %text() %wait()
 
 are inactive during the START :PAUSE block.

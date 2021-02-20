@@ -80,13 +80,13 @@ Two obvious deductions can be drawn:
 
 Section "15.9.15 VLINE Block" of the [WGML 4 Reference](WGML-References#reference1) describes the intended context of :VLINE in this way:
 
-    The special symbols %y_size and %thickness are defined prior to 
-    processing the vline block. The symbol %y_size is set to the height 
-    of the vertical line, from the top edge to the bottom edge. The 
-    symbol %thickness is set to the value specified by the vline blocks 
-    thickness attribute. WATCOM Script/GML positions to the bottom left 
-    corner of the line before creating the rule line, and assumes the 
-    current point of the device is set to the top left corner of the 
+    The special symbols %y_size and %thickness are defined prior to
+    processing the vline block. The symbol %y_size is set to the height
+    of the vertical line, from the top edge to the bottom edge. The
+    symbol %thickness is set to the value specified by the vline blocks
+    thickness attribute. WATCOM Script/GML positions to the bottom left
+    corner of the line before creating the rule line, and assumes the
+    current point of the device is set to the top left corner of the
     line when finished.
 
 In other words, a :VLINE block is expected to draw the line *in an upward direction*. Since a device that does not define :ABSOLUTEADDRESS has no ability to move the print position upwards (negative values of the attribute **skip** of the :NEWLINE block are not allowed, see the discussion [here](WGML-Driver-File-Blocks#The-NEWLINE-Block)), it is not surprising that attempting to use :VLINE without :ABSOLUTEADDRESS causes a problem.
@@ -313,14 +313,14 @@ then the same box is produced. Note: a line-drawing device will draw two separat
 
 However, if the second line contains different columns, then the explanation of ON begins to make sense:
 
-    When a box definition is in effect and SCRIPT encounters a new box definition 
-    that is specified using only numeric operands, the horizontal rule that closes 
-    the first box and starts the second box is generated from the leftmost to the 
+    When a box definition is in effect and SCRIPT encounters a new box definition
+    that is specified using only numeric operands, the horizontal rule that closes
+    the first box and starts the second box is generated from the leftmost to the
     rightmost of the vertical positions of the two boxes.
 
 Thus, this three-line box:
 
-    .bx 1 26 
+    .bx 1 26
     .bx 32 62
     .bx off
 
@@ -333,7 +333,7 @@ produces:
 And this three-line box:
 
     .bx 32 62
-    .bx 1 26 
+    .bx 1 26
     .bx off
 
 produces:
@@ -396,7 +396,7 @@ Operand ON can best be understood by reviewing the [default operand](#Default-Op
 
 Thus, the three-line box
 
-    .bx 1 26 
+    .bx 1 26
     .bx on 32 62
     .bx off
 
@@ -409,7 +409,7 @@ produces:
 and the three-line box
 
     .bx 32 62
-    .bx on 1 26 
+    .bx on 1 26
     .bx off
 
 produces:
@@ -429,8 +429,8 @@ Using the **/** separator, as in this three-line box
 produces
 
     │        ┌───────────────┐   │
-        ┌────┴─────────┬┬────┴───┴────┐   
-        └──────────────┘└─────────────┘   
+        ┌────┴─────────┬┬────┴───┴────┐
+        └──────────────┘└─────────────┘
 
 This shows that only the *first* segment of the line which starts *further to the right* produces a gap; compare this with the same box using the default operand in place of operand ON [above](#Default-Operand).
 
@@ -485,7 +485,7 @@ These simple examples will illustrate the basic function of operand NEW:
 
 This set of commands:
 
-    .bx 10 20 
+    .bx 10 20
     .bx new 1 30
     .bx off
     .bx off
@@ -502,7 +502,7 @@ which illustrates the "box on box" effect which can be produced by NEW. Note tha
 This set of commnds:
 
     .bx 1 30
-    .bx new 10 20 
+    .bx new 10 20
     .bx off
     .bx off
 
@@ -567,7 +567,7 @@ These boxes should be compared with the first two shown [here](#Operand-NEW).
 
 This set of commands
 
-    .bx 10 20 
+    .bx 10 20
     .bx set 1 30
     .bx off
     .bx off
@@ -581,7 +581,7 @@ produces:
 while this set of commands
 
     .bx 1 30
-    .bx set 10 20 
+    .bx set 10 20
     .bx off
     .bx off
 
@@ -667,9 +667,9 @@ Before any merger occurs, if the previous line is not empty, these column type t
 
 and these are performed if operand NEW or operand SET was used with a column list:
 
-    Condition         Result 
+    Condition         Result
     all cases         hid columns are skipped: anything hidden in the prior box will be hidden in this one
-    column is inside 
+    column is inside
      any segment      all but "hid" columns become "new": they intersect the box being created
     column is outside
      any segment      all but "hid" columns become "out": they are outside the box being created
@@ -684,7 +684,7 @@ There are three easy cases:
 
 Just to clarify the situation, consider this three-line box:
 
-    .bx 1 26 
+    .bx 1 26
     .bx 32 62
     .bx off
 
@@ -1044,18 +1044,18 @@ The basic pattern is:
 
 When the box is split horizontally, the only change is:
 
-    The text_line used for the horzontal line now contains one text_chars instance for each separate 
+    The text_line used for the horzontal line now contains one text_chars instance for each separate
     horizontal line.
 
 When the box is split vertically, the only change is:
 
     The number of blank lines emitted is reduced, if necessary, to exactly the number needed to fill
-    up the current page so that the next item, a box content or a horizontal line, will be assigned 
+    up the current page so that the next item, a box content or a horizontal line, will be assigned
     to the next page in the normal manner.
 
 When BX CAN or BX DEL appears inside a box, the only change is:
 
-    A blank overprint line (a text_line with no text_chars intances) replaces the horizontal line, and 
+    A blank overprint line (a text_line with no text_chars intances) replaces the horizontal line, and
     it is still an overprint line even if it occurs at the top of a page.
 
 Note that, normally, an overprint line at the top of a page becomes the first line of the page, and does not overprint anything.

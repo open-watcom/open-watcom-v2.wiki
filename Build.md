@@ -21,7 +21,7 @@ If you want build full Documentation then other additional tools must be install
 - Microsoft Html Help Compiler
 - Ghost script
 
-Because Microsoft Help Compiler is now not available from Microsoft site, copy of installation 
+Because Microsoft Help Compiler is now not available from Microsoft site, copy of installation
 package is included into OW git repository in build/external sub directory.
 
 Nominally we use Open Watcom as our build compiler, but other compilers are possible and even
@@ -50,7 +50,7 @@ to something useful (you can have multiple configurations). See the comments in 
 additional information. Of particular interest is the `OWROOT` variable that specifies the
 location of the source tree and the `OWTOOLS` variable that specifies which build compiler you
 intend to use.
-On Linux, remember to `source setvars.sh'. 
+On Linux, remember to `source setvars.sh'.
 
 In addition you need to configure your compiler's environment in `setvars`. This can typically
 be accomplished by calling an appropriate batch file or shell script. For example, Open Watcom
@@ -80,7 +80,7 @@ The build and clean-up processes are handled by following scripts.
     build everything from scratch.
 
 3. `buildrel.bat` (DOS/Windows), `buildrel.cmd` (OS/2), or `buildrel.sh` (Linux). This script
-    works as `build` script except after build it copy OW build to `rel` tree. 
+    works as `build` script except after build it copy OW build to `rel` tree.
     The same result you can get by `build rel` command.
 
 It is also possible to restore your code base to a pristine state using
@@ -166,7 +166,7 @@ builder test
   - Run all automated tests on release tree (`rel`).
 
 builder buildtest
-  - Run automated tests on build tree (`bld`). This can be used for 
+  - Run automated tests on build tree (`bld`). This can be used for
     individual project testing during development.
 ```
 Many of the projects use the `pmake` features of builder (see `builder.doc`) to determine what
@@ -199,19 +199,19 @@ Build process control
 ---------------------
 
 To control OW build process by user specific requirements, set of environment variables is used.
-These variables should be set only if this feature is requrired. Value should be setup by default 
+These variables should be set only if this feature is requrired. Value should be setup by default
 to 1 or to specific value (by example path etc.).
 
 Bellow is list of these environment variables with short description.
 ```
 OWDEBUGBUILD
-  - build system compile/link for debugging, it mean that compiled code is not 
-    optimized, but contains all debugging info for debugger. It is useful for 
+  - build system compile/link for debugging, it mean that compiled code is not
+    optimized, but contains all debugging info for debugger. It is useful for
     particular project with command "builder build OWDEBUGBUILD=1"
 
 OWDEFAULT_WINDOWING
   - Default windowing support is included only in C run-time libraries for 16-bit
-    Windows because 16-bit Windows doesn't have character console. 
+    Windows because 16-bit Windows doesn't have character console.
     Use this variable if you need C run-time library with default windowing support
     for 32-bit OS/2 and NT. It has sense only for old application using this
     feature on 32-bit OS/2 and NT OS. This stuff is completely untested.
@@ -274,7 +274,7 @@ OWSRCDIR
   - path to OW source tree
 
 OWTOOLSVER
-  - Version of used toolchain compiler. With OWTOOLS variable it 
+  - Version of used toolchain compiler. With OWTOOLS variable it
     identify exact type/version of compiler used for bootstrap build.
     It is initialized by OW build environment setup scripts.
 ```
@@ -305,7 +305,7 @@ to
 `nosound=false`
 to
 `nosound=true`
-or try to change line from 
+or try to change line from
 `cycles=auto`
 to
 `cycles=90`.

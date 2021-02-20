@@ -37,11 +37,11 @@ This is what the [WGML 4 Reference](WGML-References#reference1) has to say:
 
 Section 9.55 INCLUDE (wgml) and Section 15.6.2 INCLUDE (gendev):
 
-    When working on a PC/DOS system, the DOS environment symbol 
-    GMLINC may be set with an include file list. This symbol is 
-    defined in the same way as a library definition list (see 
-    "Defining a Library List" on page 297), and provides a list 
-    of alternate directories for file inclusion. If an included 
+    When working on a PC/DOS system, the DOS environment symbol
+    GMLINC may be set with an include file list. This symbol is
+    defined in the same way as a library definition list (see
+    "Defining a Library List" on page 297), and provides a list
+    of alternate directories for file inclusion. If an included
     file is not defined in the current directory, the directories
     specified by the include path list are searched for the file.
     If the file is still not found, the directories specified by
@@ -57,7 +57,7 @@ Note that "include path list" here refers to the contents of GMLINC.
 
 The README file produceable from the [WGML 3.33 Update](WGML-References#reference2) has this note relating to this path in section "4.4 New GML Features":
 
-    The device library is now searched before the DOS PATH 
+    The device library is now searched before the DOS PATH
     when trying to open and include file.
 
 So, the include path list would now be:
@@ -71,7 +71,7 @@ Section 14 Running WATCOM Script/GML:
 
     The option file "default" is located and loaded before other
     options are processed. The search path for the default option
-    file is the current disk location, the device library path, 
+    file is the current disk location, the device library path,
     followed by the document include path.
 
 The "default" option file is an option file named "default.opt" which is always included if found. The search path is:
@@ -84,10 +84,10 @@ This is not clear: if the "document include path" includes the entire path used 
 
 Section 14.3.6 DEVice:
 
-    When working on a PC/DOS system, the DOS environment symbol 
-    GMLLIB is used to locate the device information (see 
-    "Libraries with IBM PC/DOS" on page 297). If the device 
-    information is not found, the document include path is searched 
+    When working on a PC/DOS system, the DOS environment symbol
+    GMLLIB is used to locate the device information (see
+    "Libraries with IBM PC/DOS" on page 297). If the device
+    information is not found, the document include path is searched
     see"INCLUDE" on page 102).
 
 This, then, is the search path for binary device libraries:
@@ -101,8 +101,8 @@ Section 14.3.8 FILE:
 
     When working on a PC/DOS system, the DOS environment symbol
     GMLLIB is used to locate the command file if it is not in the
-    current directory (see "Libraries with IBM PC/DOS" on page 
-    297). If it is still not found, the document include path is 
+    current directory (see "Libraries with IBM PC/DOS" on page
+    297). If it is still not found, the document include path is
     searched (see "INCLUDE" on page 102).
 
 This, then, is the search path for non-default option files:
@@ -233,10 +233,10 @@ Section 14 Running WATCOM Script/GML:
 Section 16 Running WATCOM GENDEV:
 
     The "file-name" specifies the file containing the device,
-    font and/or driver definitions. If the file type part of the 
-    file name (see "Files" on page 281) is not specified, WATCOM 
+    font and/or driver definitions. If the file type part of the
+    file name (see "Files" on page 281) is not specified, WATCOM
     GENDEV searches for source files with the default file type
-    for device and driver definitions. The font definition file 
+    for device and driver definitions. The font definition file
     type is the default alternate extension.
 
 Exactly *where* these searches are conducted is not specified. The most likely search path used is the source file path, which is the one used with the :INCLUDE tag.
@@ -435,7 +435,7 @@ To start with, these lists are given of default extensions:
 Section 14.1.3 IBM PC/DOS Specifics:
 
     The following default file types are used by WATCOM Script/GML:
-    File Type    Usage 
+    File Type    Usage
     GML          document source files
     LAY          layout files created with the :save tag
     OPT          command files
@@ -505,7 +505,7 @@ Although, as shown above, there are at least four ways to include a source file,
 
 Section 9.55 INCLUDE:
 
-    If the specified file does not have a file type, the default 
+    If the specified file does not have a file type, the default
     document file type is used. For example, if the main document
     file is manual.doc, doc is the default document file type. If
     the file is not found, the alternate extension supplied on the

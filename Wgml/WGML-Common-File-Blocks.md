@@ -152,7 +152,7 @@ An empty :OUTTRANS block (one with no entries) is the same as no :OUTTRANS block
 
 gendev 3.33 enforces a limit of "$ff" on each character value with this message:
 
-    SN--001: Number is too large or contains invalid characters 
+    SN--001: Number is too large or contains invalid characters
 
 gendev 4.1 behaves differently when, for example, "$feff" is used as the **font-character** and when it is used as one of the characters in the **output-translation**:
 

@@ -98,7 +98,7 @@ For the :DRIVER block, two test devices were needed:
 
 These device functions:
 
-    %textpass() %ulineon() %ulineoff() 
+    %textpass() %ulineon() %ulineoff()
 
 are restricted by gendev 4.1 to the various :LINEPROC sub-blocks as discussed [here](WGML-Device-Function-Language#textpass-ulineoff-and-ulineon). They cannot be classified as the other device functions are, for that classification is based on being able to use the device functions in every possible block.
 
@@ -187,10 +187,10 @@ They return "0" not only in the START :PAUSE block but also in the START :INIT b
 These device functions were found to work uniformly when they were tested using device function %setsymbol() to store non-zero, non-empty-string values and %getnumsymbol() and %getstrsymbol() to retrieve those values as non-literal parameters:
 
     %add()
-    %decimal() 
+    %decimal()
     %divide()
     %hex()
-    %lower() 
+    %lower()
     %remainder()
     %subtract()
 
@@ -215,7 +215,7 @@ The conditional functions all work uniformly: functions inclosed in any conditio
 
     %ifeqs() with equal character arguments
     %ifnes() with unequal character arguments
-    %ifeqn() always; it does not matter if the arguments are character 
+    %ifeqn() always; it does not matter if the arguments are character
              or numeric, equal or unequal
 
 and functions inclosed in a conditional-execution governed by this conditional function are never executed:
@@ -368,16 +368,16 @@ Device function %dotab() does nothing in these blocks:
     :DBOX
     :FINISH
     :FONTSTYLE :LINEPROC :ENDVALUE
-    :FONTSTYLE :LINEPROC :ENDWORD 
+    :FONTSTYLE :LINEPROC :ENDWORD
     :FONTSTYLE :LINEPROC :FIRSTWORD
     :FONTSTYLE :LINEPROC :STARTVALUE
     :FONTSTYLE :LINEPROC :STARTWORD
     :FONTSTYLE :STARTVALUE
-    :FONTSWITCH :STARTVALUE 
+    :FONTSWITCH :STARTVALUE
     :HLINE
-    :INIT 
+    :INIT
     :NEWLINE
-    :NEWPAGE 
+    :NEWPAGE
     :VLINE
 
 but does produce spaces (and so evidently does a horizontal tab) in these blocks:
@@ -495,7 +495,7 @@ In these blocks:
 
     :FONTSTYLE :LINEPROC :ENDVALUE
     :FONTSTYLE :LINEPROC :ENDWORD
-    :NEWLINE 
+    :NEWLINE
 
 device function %flushpage() produced recursion in the output file and an MPF.
 
@@ -528,7 +528,7 @@ is considered, then it is clear that, if device function %wgml\_header() returns
 
 This section is concerned with these device functions:
 
-    %binary() %binary1() %binary2() %binary4() 
+    %binary() %binary1() %binary2() %binary4()
 
 The behavior of these functions with literal parameters (that is, how gendev 4.1 treats them) is discussed [here](WGML-Device-Function-Language#Binary-Output-Values). Some examples of their use with device function return values as parameters (that is, how wgml 4.0 treats them) can be found [here](#Type-Mis-matches).
 
@@ -581,7 +581,7 @@ Note that all four of the tests work correctly in our wgml.
 
 This section discusses these device functions:
 
-    %font_number() %pages() %tab_width() %thickness() %x_address() 
+    %font_number() %pages() %tab_width() %thickness() %x_address()
     %x_size() %y_address() %y_size()
 
 Device function %font\_number() returns:
@@ -607,10 +607,10 @@ which should be easy enough to implement.
 
 Device function %tab\_width() is documented in the [WGML 4 Reference](WGML-References#reference1) Section 15.7.30 TAB\_WIDTH in part as:
 
-    When WATCOM Script/GML uses tabbing to produce white space in a 
-    horizontal direction, the result of this device function is a 
-    numeric value which represents the amount of space that is being 
-    tabbed over. 
+    When WATCOM Script/GML uses tabbing to produce white space in a
+    horizontal direction, the result of this device function is a
+    numeric value which represents the amount of space that is being
+    tabbed over.
 
 In the :DRIVER blocks available to me, it is used only in the :HTAB block, and there is it used to determine how much space to skip: the function, then, actually returns the "amount of space *to be* tabbed over".
 
@@ -655,7 +655,7 @@ Device function %x\_address() returns:
 
 Device functions %thickness(), %x\_size(), and %y\_size() are associated with "special symbols" in the [WGML 4 Reference](WGML-References#reference1); for example, Section 15.9.14 HLINE Block states in part:
 
-    The special symbols %x_size and %thickness are defined prior to 
+    The special symbols %x_size and %thickness are defined prior to
     processing the hline block.
 
 The character "%" is not allowed in a symbol name by wgml 4.0; using command-line option SETsymbol and the "special symbols" without the "%" has no effect on the value returned.
@@ -678,18 +678,18 @@ This may change when the concepts discussed [here](WGML-Sequencing#Program-Conte
 
 This section discusses these device functions:
 
-    %default_width() %font_height() %font_outname1() %font_outname2() 
+    %default_width() %font_height() %font_outname1() %font_outname2()
     %font_resident() %font_space() %line_height() %line_space()
 
 In all cases, the value returned by these device functions depends on the current font number, which is used to select the appropriate available font.
 
 Four of these device functions simply return the values of various attributes in the :FONT and :DEFAULTFONT blocks:
 
-    %font_height() %font_outname1() %font_outname2() %font_space() 
+    %font_height() %font_outname1() %font_outname2() %font_space()
 
 This device function returns a value based on the value of the corresponding attribute in the :DEVICEFONT block:
 
-    %font_resident() 
+    %font_resident()
 
 This device function returns the value "n" if the value of the attribute was "no", and "y" if it was "yes". Since the value of the attribute **font\_resident** is encoded as a number in the binary file, as discussed [here](WGML-Device-File-Blocks#The-DEVICEFONT-Block), this involves some translation, which is done when the [wgml_font](WGML-Fonts#The-wgml-40-Font) instance is initialized.
 
@@ -725,19 +725,19 @@ The [WGML 4 Reference](WGML-References#reference1) has a lot of information on i
 
 Section 15.7.26 RECORDBREAK:
 
-    WATCOM Script/GML forms a line of output for a device. With some 
-    devices, it is desirable to send several of these output lines 
-    together as one record. With other devices, each line and even some 
-    control sequences must be sent as separate records. WATCOM 
-    Script/GML assumes that each record may contain several output 
-    lines. The device function RECORDBREAK instructs WATCOM Script/GML 
-    to send the information in the current record to the output device. 
+    WATCOM Script/GML forms a line of output for a device. With some
+    devices, it is desirable to send several of these output lines
+    together as one record. With other devices, each line and even some
+    control sequences must be sent as separate records. WATCOM
+    Script/GML assumes that each record may contain several output
+    lines. The device function RECORDBREAK instructs WATCOM Script/GML
+    to send the information in the current record to the output device.
 
 Section 15.9.1.3 REC\_SPEC Attribute:
 
-    The rec_spec attribute specifies a record specification value (for 
-    example, either (f:80) or (f:c:80) are allowed) for the output 
-    device. The attribute value must be a valid record specification 
+    The rec_spec attribute specifies a record specification value (for
+    example, either (f:80) or (f:c:80) are allowed) for the output
+    device. The attribute value must be a valid record specification
     (see "Files" on page 281).
 
 It might be thought that page 281 contains an intelligible discussion of record specifications, but this is not the case. For example, no example of a record specification for the "Text" record type is provided, although examples are not hard to find, since this type is used in some drivers. From the driver source files and the examples given in the [WGML 4 Reference](WGML-References#reference1), this appears to be the situation:
@@ -750,26 +750,26 @@ Case does not appear to matter.
 
 This extract from the description of record type "Text" is relevant here:
 
-    Two special characters are used to signify the end of a record. The 
-    CR (carriage return) and LF (line feed) characters separate records 
-    in a text file. These characters are automatically added to the end 
-    of each record, and should not be accounted for when determining 
-    the appropriate record size for the file. The record size of a text 
-    file specifies the size of the largest record which may be read 
+    Two special characters are used to signify the end of a record. The
+    CR (carriage return) and LF (line feed) characters separate records
+    in a text file. These characters are automatically added to the end
+    of each record, and should not be accounted for when determining
+    the appropriate record size for the file. The record size of a text
+    file specifies the size of the largest record which may be read
     from or written to that file.
 
 as is this extract from the description of record type "Variable":
 
-    A 16 bit number at the beginning of the record specifies the length 
-    of each record. This number is automatically added to the beginning 
-    of each record, and should not be accounted for when determining 
-    the appropriate record size for the file. The record size of a 
-    variable file specifies the size of the largest record which may be 
+    A 16 bit number at the beginning of the record specifies the length
+    of each record. This number is automatically added to the beginning
+    of each record, and should not be accounted for when determining
+    the appropriate record size for the file. The record size of a
+    variable file specifies the size of the largest record which may be
     read from or written to that file.
 
 and this extract from the description of record type "Fixed":
 
-    The record size of a fixed file specifies the size of each record 
+    The record size of a fixed file specifies the size of each record
     read from or written to that file.
 
 What is *not* explained is the use of "c", as in the example "(f:c:80)" given above. In the existing device source files, "c" is also found with "t" (so the example could just as well have been "(t:c:80)"). However, none of the compiled drivers in the Open Watcom repository use it.
@@ -826,14 +826,14 @@ At present, all output record specifications from the device library must be enc
 
 This section discusses these device functions:
 
-    %page_depth() %page_width() 
+    %page_depth() %page_width()
 
 These device functions are documented to return the values of the attributes **page\_depth** and **page\_width** in the :DEVICE block.
 
 The [WGML 4 Reference](WGML-References#reference1), in Sections 15.10.1.6 PAGE\_WIDTH Attribute and 15.10.1.7 PAGE\_DEPTH Attribute states that the layout can specify a value smaller than the value of the **page\_width** attribute, and either smaller or larger than the value of the **page\_depth** attribute. It also states:
 
     If the page depth in the document layout is larger than this value,
-    WATCOM Script/GML will produce one document page over several of 
+    WATCOM Script/GML will produce one document page over several of
     the device pages.
 
 which suggests that the :DEVICE block attributes deal with the physical page size and the layout with the logical page size.
@@ -845,9 +845,9 @@ Examination of Section 12.3.53 PAGE, however, suggests a slightly different inte
 
 <!-- -->
 
-    Output text starts at the top margin and ends at the bottom margin 
-    of the page. The bottom margin is the sum of the top_margin and 
-    depth attribute values. 
+    Output text starts at the top margin and ends at the bottom margin
+    of the page. The bottom margin is the sum of the top_margin and
+    depth attribute values.
 
 So this is not the same concept as the :DEVICE block attribute **page\_depth**: the :DEVICE block attribute **page\_depth** describes the entire (physical) page; the layout attribute **depth** only describes the area between the top and bottom margins. The depth of the bottom margin is, presumably, the value of the :DEVICE block attribute **page\_depth** minus first the value of the layout attribute **top\_margin** and then the value of the layout attribute **depth**. Clearly, the result must at least be non-negative for the logical page ("document page") to fit on the physical page ("device page"). Whether the result must be greater than zero for this to happen remains to be determined; it is not clear whether the "output text" referred includes the footers; if it does not, then space for the footers would also have to be taken into account.
 
@@ -864,7 +864,7 @@ This section discusses these functions:
 The only documentation of these functions is in the README file produceable from the [WGML 3.33 Update](WGML-References#reference2):
 
     %getstrsymbol(p1) - returns the string value of the symbol passed
-    %getnumsymbol(p1) - returns the number value of the symbol passed 
+    %getnumsymbol(p1) - returns the number value of the symbol passed
                         returns zero if the symbol is not a valid number
     %setsymbol(p1,p2) - sets the value of the symbol(p1) to the string p2
 
@@ -889,10 +889,10 @@ The general situation is quite clear:
 
 There are, however, some restrictions on the general situation. For example, consider this statement from the [WGML 4 Reference](WGML-References#reference1):
 
-    If an asterisk is specified immediately before the symbol name (ie 
-    symbol=’*prodname’ or &*prodname.), then the symbol is local. Local 
-    symbols may not be referenced outside the file or macro in which 
-    they are defined. If an undefined local symbol is referenced in a 
+    If an asterisk is specified immediately before the symbol name (ie
+    symbol=’*prodname’ or &*prodname.), then the symbol is local. Local
+    symbols may not be referenced outside the file or macro in which
+    they are defined. If an undefined local symbol is referenced in a
     macro, it is replaced with an empty value.
 
 Now we have "local" symbols and, by tradition if not by usage in the [WGML 4 Reference](WGML-References#reference1), "global" symbols.
@@ -916,10 +916,10 @@ Some uses of some symbols are very strange and explored elsewhere; thus, the sym
 
 The [WGML 4 Reference](WGML-References#reference1), in Section 8.6 Symbolic Substitution, contains this paragraph:
 
-    The symbol name should not have a length greater than ten 
-    characters, and may only contain letters, numbers, and the 
-    characters @, #, $ and underscore(_). Specifying the letters SYS as 
-    the first three characters of the symbol name is equivalent to 
+    The symbol name should not have a length greater than ten
+    characters, and may only contain letters, numbers, and the
+    characters @, #, $ and underscore(_). Specifying the letters SYS as
+    the first three characters of the symbol name is equivalent to
     specifying a dollar($) sign.
 
 Testing verifies all of this; the question here is whether "system" symbols, those starting with "SYS" or "$", are treated any differently from other symbols.
@@ -948,7 +948,7 @@ was used to restrict :HTAB output to the first time it was used.
 From time to time, in testing, it was useful to be able to tell which invocation of a block I was looking at. This set of device function sequences:
 
     %setsymbol("count",%decimal(%add(1,%getnumsymbol("count"))))
-    %image("Instance: ") 
+    %image("Instance: ")
     %image(%getstrsymbol("count"))
     %recordbreak()
 
@@ -966,22 +966,22 @@ They are "systemic" in the sense that they return a value that, by default, is e
 
 The [WGML 4 Reference](WGML-References#reference1) Section 15.7.8 DATE describes device function %date() in this way:
 
-    The result of this device function is a character value 
-    representing the current date. If the symbol &date is defined, the 
-    value of this symbol is returned. 
+    The result of this device function is a character value
+    representing the current date. If the symbol &date is defined, the
+    value of this symbol is returned.
 
 and Section 15.7.33 TIME describes device function %time() in this way:
 
-    The result of this device function is a character value 
-    representing the current time of day. If the symbol &time is 
-    defined, the value of this symbol is returned. 
+    The result of this device function is a character value
+    representing the current time of day. If the symbol &time is
+    defined, the value of this symbol is returned.
 
 No such claim is made for device function %wgml\_header().
 
 If these device functions are inserted in the END :FINISH block:
 
-    %image(%date()) %image(' ') %image(%time()) %image(' ') 
-    %image(%getstrsymbol("date")) %image(' ') 
+    %image(%date()) %image(' ') %image(%time()) %image(' ')
+    %image(%getstrsymbol("date")) %image(' ')
     %image(%getstrsymbol("time"))
 
 then the output varies, not so much by the date and time, as by whether or not the tags :DATE and :SET, the command-line option SETsymbol (which appears below as "set"), and the device function %setsymbol() are used.
@@ -1003,7 +1003,7 @@ If only one item at (:SET, :DATE, %setsymbol(), set) is used, we get:
     Item Used    Result
     none         July 28, 19108 11:02:00 July 28, 19108 11:02:00
     :SET         July 28, 19108 11:02:00 88:88:66 00:00:22
-    :DATE        July 28, 19108 11:02:00 88:88:77 11:02:00 
+    :DATE        July 28, 19108 11:02:00 88:88:77 11:02:00
     set          99:99:99 00:00:00 99:99:99 00:00:00
     %setsymbol() July 28, 19108 11:16:42 July 28, 19108 00:00:11
 
@@ -1063,18 +1063,18 @@ The [WGML 4 Reference](WGML-References#reference1) provides some information on 
 
 Section 15.7.20 IMAGE
 
-    The required parameter must be a character value. The result of 
-    this device function is a character value representing the given 
-    parameter, and is a final value. The result of this device function 
+    The required parameter must be a character value. The result of
+    this device function is a character value representing the given
+    parameter, and is a final value. The result of this device function
     may not be used as a parameter of another device function, and is
     not translated when sent to the output device.
 
 Section 15.7.31 TEXT
 
-    The required parameter must be a character value. The result of 
-    this device function is a character value representing the given 
-    parameter. The result of this device function is a final value, and 
-    may not be used as a parameter of another device function. The 
+    The required parameter must be a character value. The result of
+    this device function is a character value representing the given
+    parameter. The result of this device function is a final value, and
+    may not be used as a parameter of another device function. The
     result is translated when sent to the output device.
 
 Although the statements above imply that the translation occurs when the result is sent to the **device**, it is far more likely that it is done when it is put into the output buffer since, once in the buffer, it would take extra effort to distinguish translatable characters from untranslatable characters (those inserted by %image()).
@@ -1089,10 +1089,10 @@ Although the very name of device function %textpass(), and the appearance of (ou
 
 So, if %textpass() were documented in the [WGML 4 Reference](WGML-References#reference1) (which it is not), this is what might be found:
 
-    This device function takes no parameter. This device function 
+    This device function takes no parameter. This device function
     tells wgml that the current segment of document text is to be
-    output. The result of this device function may not be used as a 
-    parameter of another device function, and is translated when sent 
+    output. The result of this device function may not be used as a
+    parameter of another device function, and is translated when sent
     to the output device.
 
 In effect, then, %textpass() sets a flag which wgml 4.0 uses to determine whether or not the text associated with the current line pass for the current text\_chars instance is to be output or not.
@@ -1158,8 +1158,8 @@ OS-specific solutions presented were:
 
 <!-- -->
 
-    This was written for Microsoft Fortran &c some time ago.  SAVE and 
-    RESTORE are macros for registers used by MS HLLs in 16 bit real 
+    This was written for Microsoft Fortran &c some time ago.  SAVE and
+    RESTORE are macros for registers used by MS HLLs in 16 bit real
     mode code.)
     ;
     cls            proc     far
@@ -1186,36 +1186,36 @@ OS-specific solutions presented were:
     For OS/2 use the Vio functions:
 
     - VioGetMode to get the number of rows and columns
-    - VioWrtNChar to write a space form starting row/col 0/0 with a 
+    - VioWrtNChar to write a space form starting row/col 0/0 with a
       count computed from the rows and columns from VioGetMode.
     - VioSetCurPos to set cursor row/col to 0/0
 
 and:
 
     from the OS/2 toolkit examples in samples\rexx\api\rexxutil\rexxutil.c:
-    /****************************************************************** 
+    /******************************************************************
     * Function: SysCls                                                *
-    * Syntax:   call SysCls                                           * 
+    * Syntax:   call SysCls                                           *
     *                                                                 *
     * Return:    NO_UTIL_ERROR -Successful.                          *
     *******************************************************************/
 
-    ULONG SysCls(PUCHAR name, ULONG numargs, RXSTRING args[], 
-                 PSZ queuename, RXSTRING *retstr) 
-    { 
-      BYTE bCell[2];                        /* Char/Attribute array */ 
+    ULONG SysCls(PUCHAR name, ULONG numargs, RXSTRING args[],
+                 PSZ queuename, RXSTRING *retstr)
+    {
+      BYTE bCell[2];                        /* Char/Attribute array */
 
-      if (numargs)                        /* arguments specified? */ 
-        return INVALID_ROUTINE;                /* raise the error */ 
-      
-      bCell[0] = 0x20;                         /* Space Character */ 
-      bCell[1] = 0x07;                          /* Default Attrib */ 
-      VioScrollDn( 0, 0, (USHORT)0xFFFF, (USHORT)0XFFFF, 
-                  (USHORT)0xFFFF, bCell, (HVIO) 0); /* CLS */ 
-      VioSetCurPos(0, 0, (HVIO) 0);                   /* Pos cursor */ 
-      BUILDRXSTRING(retstr, NO_UTIL_ERROR); /* pass back result */ 
-      return VALID_ROUTINE;                    /* no error on all */ 
-    } 
+      if (numargs)                        /* arguments specified? */
+        return INVALID_ROUTINE;                /* raise the error */
+
+      bCell[0] = 0x20;                         /* Space Character */
+      bCell[1] = 0x07;                          /* Default Attrib */
+      VioScrollDn( 0, 0, (USHORT)0xFFFF, (USHORT)0XFFFF,
+                  (USHORT)0xFFFF, bCell, (HVIO) 0); /* CLS */
+      VioSetCurPos(0, 0, (HVIO) 0);                   /* Pos cursor */
+      BUILDRXSTRING(retstr, NO_UTIL_ERROR); /* pass back result */
+      return VALID_ROUTINE;                    /* no error on all */
+    }
 
 and:
 
@@ -1227,7 +1227,7 @@ and:
 
 <!-- -->
 
-    For Win32, check http://support.microsoft.com/kb/99261.  The system 
+    For Win32, check http://support.microsoft.com/kb/99261.  The system
     function method should work on DOS, too.
 
 This, of course, is the method adopted for everything except Linux.
@@ -1274,7 +1274,7 @@ The effect is to turn text using the default font into text using either font st
 
 <!-- -->
 
-    :P.This is the :HP1.first sentence:eHP1. 
+    :P.This is the :HP1.first sentence:eHP1.
 
 This phrase, through the word "first" (that is, not including "paragraph") is the first output line when the test device is used. As a result, "This is the " (note trailing space) becomes a useful example of how the device functions %ulineon() and %ulineoff() work.
 
@@ -1359,15 +1359,15 @@ This section gathers together those device functions that fall into no other cat
 
 The [WGML 4 Reference](WGML-References#reference1), section 15.7.5 CANCEL, has this to say about device function %cancel():
 
-    Some devices may cancel more than one operation with a single 
-    control sequence. For example, some devices may stop underlining 
-    when bolding is turned off. The cancel device function specifies 
-    the type of device operation that has been cancelled. WATCOM 
-    Script/GML will then re-establish the cancelled operation. The 
-    possible values of the required character parameter are bold,  
-    underline, and the name of a font switch method. The name of a 
-    font switch method is specified when the device automatically 
-    switches to a default font. 
+    Some devices may cancel more than one operation with a single
+    control sequence. For example, some devices may stop underlining
+    when bolding is turned off. The cancel device function specifies
+    the type of device operation that has been cancelled. WATCOM
+    Script/GML will then re-establish the cancelled operation. The
+    possible values of the required character parameter are bold,
+    underline, and the name of a font switch method. The name of a
+    font switch method is specified when the device automatically
+    switches to a default font.
 
 The available device library source files contain one :DRIVER block (D630DRV.PCD) using device function %cancel(); it is used in the :NEWLINE and :NEWPAGE blocks.
 
@@ -1407,7 +1407,7 @@ This device function is seen in these function blocks in the :DRIVER blocks avai
         :ENDVALUE
     :FONTSWITCH
         :STARTVALUE
-        :ENDVALUE     
+        :ENDVALUE
 
 It is not used in any of the :DEVICE blocks or :FONT blocks available to me.
 
@@ -1483,13 +1483,13 @@ The device function itself was implemented to ignore its parameter and invoke fb
 
 The [WGML 4 Reference](WGML-References#reference1), section 15.7.12 FLUSHPAGE, has this to say about device function %flushpage():
 
-    This device function causes WATCOM Script/GML to flush the current 
-    page to the output device. The page flush is obtained by printing 
-    enough blank lines to fill the current page. If the size of the 
-    document page is greater than the size of the output device page, 
-    the page flush will print enough blank lines to flush the current 
-    device page. If no data has been output to the device, and the page 
-    is the first page in the document, the current page will not be 
+    This device function causes WATCOM Script/GML to flush the current
+    page to the output device. The page flush is obtained by printing
+    enough blank lines to fill the current page. If the size of the
+    document page is greater than the size of the output device page,
+    the page flush will print enough blank lines to flush the current
+    device page. If no data has been output to the device, and the page
+    is the first page in the document, the current page will not be
     flushed.
 
 That last statement is only correct when it is understood to mean "before the initial vertical positioning": device function %flushpage is indeed ignored prior to that point, but it is active from the start of the initial vertical [positioning](WGML-Sequencing#Initial-Vertical-Positioning) onwards.
