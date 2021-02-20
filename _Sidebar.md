@@ -7,7 +7,7 @@
 - [Source Code Style Guidelines](Source-Code-Style-Guidelines)
 <details><summary>C++</summary>
 
-- [Project](C++)
+- [Project](C++ Project)
 - [Language](C++-Language)
 - [Library](C++-Library)
 - [Library Status](C++-Library-Status)
