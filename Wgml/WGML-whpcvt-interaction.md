@@ -75,10 +75,10 @@ Include On/Off are not 'stackable'; the next include on always turns on processi
 
 ## WHP_CTX_DEF ( Topic Definition )
 #### WHP_TOPIC_NOLN ( Popup definition topic )
-Indicates that the <title> should not appear in a non-scrolling region at the top of the topic.
+Indicates that the <_title_> should not appear in a non-scrolling region at the top of the topic.
 The title will scroll with the topic text.
 #### WHP_TOPIC_LN ( Normal definition topic default )
-Indicates that the <title> will appear in a non-scrolling region at the top of the topic.
+Indicates that the <_title_> will appear in a non-scrolling region at the top of the topic.
 The title will not scroll away as the topic is scrolled.
 #
 - **Location**: column 0
