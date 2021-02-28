@@ -126,6 +126,12 @@ Starts an unordered list (with bullets).
 '**c**' is optional, and indicates a compact list (no spaces between list items).
 Otherwise, spacing is as indicated in the definition.
 
+## WHP_LIST_END ( Unordered List End )
+- **Location**: column 0, no following text
+- **Format**: **WHP_LIST_END**
+
+Ends an unordered list.
+
 ## WHP_OLIST_START ( Order List Start )
 - **Location**: column 0, no following text
 - **Format**: **WHP_OLIST_START**[**c**]
@@ -133,6 +139,12 @@ Otherwise, spacing is as indicated in the definition.
 Starts an ordered and numbered list.
 '**c**' is optional, and indicates a compact list (no spaces between list items).
 Otherwise, spacing is as indicated in the definition.
+
+## WHP_OLIST_END ( Order List End )
+- **Location**: column 0, no following text
+- **Format**: **WHP_OLIST_END**
+
+Ends an ordered list.
 
 ## WHP_SLIST_START ( Simple List Start.
 - **Location**: column 0, no following text
@@ -142,18 +154,30 @@ Starts a simple list (no bullets).
 '**c**' is optional, and indicates a compact list (no spaces between list items).
 Otherwise, spacing is as indicated in the definition.
 
+## WHP_SLIST_END ( Simple list End )
+- **Location**: column 0, no following text
+- **Format**: **WHP_SLIST_END**
+
+Ends a simple list.
+
 ## WHP_DLIST_START ( Definition List Start )
 - **Location**: column 0, no following text
 - **Format**: **WHP_DLIST_START**
 
 Starts a definition list.
 
+## WHP_DLIST_END ( Definition List End )
+- **Location**: column 0, no following text
+- **Format**: **WHP_DLIST_END**
+
+Ends a definition list.
+
 ## WHP_DLIST_TERM ( Definition List Term )
 - **Location**: column 0
 - **Format**: **WHP_DLIST_TERM**<_term_>
 
 The text lines after the <_term_> are displayed below the <_term_> as paragraphs.
-There is no closer for defn terms since font styling and other effects can be inserted.
+There is nothing closer for defined terms since font styling and other effects can be inserted.
 
 ## WHP_DLIST_DESC ( Definition Description )
 - **Location**: column 0
@@ -169,30 +193,6 @@ Starts a definition description.
 
 Item for a unordered, ordered or simple list.
 All list types can be nested arbitrarily.
-
-## WHP_LIST_END ( Unordered List End )
-- **Location**: column 0, no following text
-- **Format**: **WHP_LIST_END**
-
-Ends an unordered list.
-
-## WHP_OLIST_END ( Order List End )
-- **Location**: column 0, no following text
-- **Format**: **WHP_OLIST_END**
-
-Ends an ordered list.
-
-## WHP_DLIST_END ( Definition List End )
-- **Location**: column 0, no following text
-- **Format**: **WHP_DLIST_END**
-
-Ends a definition list.
-
-## WHP_SLIST_END ( Simple list End )
-- **Location**: column 0, no following text
-- **Format**: **WHP_SLIST_END**
-
-Ends a simple list.
 
 ## WHP_CTX_KW ( Keyword )
 - **Location**: in text lines, or on their own lines
