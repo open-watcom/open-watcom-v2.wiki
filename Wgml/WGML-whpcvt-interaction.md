@@ -93,8 +93,7 @@ This is used for OS/2 IPF help, as well as in RTF and InfoBench "up" buttons.
 Heading levels can be skipped. Valid heading levels are from 0 to 6.
 - <ctx_name> is the help topic context name for the topic.
 Blanks (and other non-variable-like characters) are not allowed in this name.
-- <title> is the Title displayed at the top of the Topic.
-It may be any text.
+- <title> is the Title displayed at the top of the Topic. It may be any text.
 - <keywords> is a list of search keywords (actually, key word groupings), separated by commas and semi-colons.
 The <title> is usually put in here as well.
 - <browse_list> is the name of the browse list that this topic belongs to.
@@ -200,21 +199,17 @@ Useful for RTF, when boxing and other wierd stuff require a paragraph reset to g
 - <file> is the name of the bitmap file.
 
 ## WHP_FONTSTYLE_START ( Font Style start )
+## WHP_FONTSTYLE_END ( Font Style end )
 - in text lines.
 - format: WHP_FONTSTYLE_START<font_styles>WHP_FONTSTYLE_START{with ending WHP_FONTSTYLE_END later}
 - <font_styles> is any combination of the following characters: b (bold), i (italic), u (underline), s (underscore).
 - The ending WHP_FONTSTYLE_END restores the font to plain with no styles.
-Hence, font stylings do NOT nest (this is due the the stupidity of OS/2 IPF).
-
-## WHP_FONTSTYLE_END ( Font Style end )
-- in text lines.
-- see 'Font Style'.
+Hence, font stylings do NOT nest (this is due to the stupidity of OS/2 IPF).
 
 ## WHP_FONTTYPE ( Font Type )
 - in text lines.
 - format: WHP_FONTTYPE<facename>WHP_FONTTYPE<point_size>WHP_FONTTYPE
-- valid facenames are recognized by the following subwords:
-          Courier, Helv, Roman, Tmns, Symbol.
+- valid facenames are recognized by the following subwords: Courier, Helv, Roman, Tmns, Symbol.
 - common point sizes are: 8, 10, 12, 14, 18, 24.
 - the Windows default is Helv 10.
 
