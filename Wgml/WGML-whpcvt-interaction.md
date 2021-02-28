@@ -62,6 +62,12 @@ anything else means actual text.
 
 Text from the next line and on is to be included in processing.
 
+## WHP_EXCLUDE_OFF_BLANK ( Include On and Eat Blank Line )
+- **Location**: column 0
+- **Format**: **WHP_EXCLUDE_OFF_BLANK**
+
+Same as Include On, but also eats the next blank line, if any.
+
 ## WHP_EXCLUDE_ON ( Include Off )
 - **Location**: column 0, no following text
 - **Format**: **WHP_EXCLUDE_ON**
@@ -203,12 +209,6 @@ If a line is defined containing only keywords, it does not generate a blank line
 
 Causes the next paragraph to be reset properly.
 Useful for RTF, when boxing and other wierd stuff require a paragraph reset to gets things back to normal.
-
-## WHP_EXCLUDE_OFF_BLANK ( Include On and Eat Blank Line )
-- **Location**: column 0
-- **Format**: **WHP_EXCLUDE_OFF_BLANK**
-
-Same as Include On, but also eats the next blank line, if any.
 
 ## WHP_BMP ( Bitmap Picture )
 - **Location**: in text lines
