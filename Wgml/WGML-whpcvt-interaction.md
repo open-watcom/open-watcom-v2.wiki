@@ -258,7 +258,7 @@ Turns box mode off.
 
 Setups up a tabbed example.
 
-- **Location**: column 0
+- **Location**: column 0, no following text
 - **Format 2**: **WHP_TABXMP**
 
 Ends a tabbed example.
