@@ -148,7 +148,7 @@ Otherwise, spacing is as indicated in the definition.
 
 Ends an ordered list.
 
-## WHP_SLIST_START ( Simple List Start.
+## WHP_SLIST_START ( Simple List Start )
 - **Location**: column 0, no following text
 - **Format**: **WHP_SLIST_START**[**c**]
 
