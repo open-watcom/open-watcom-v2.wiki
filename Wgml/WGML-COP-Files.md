@@ -647,7 +647,7 @@ This structure has these properties:
 This table shows the number of bytes allocated for the cop\_device object, the number of bytes actually used, and the size of each binary device file in the Open Watcom repository development branch:
 
 | Device File | Allocated | Used | File Size |
-| ----------- | --------- | ---- | --------- |
+| ----------- | --------: | ---: | --------: |
 | HELP | 2048 | 530 | 560
 | PS | 4096 | 3324 | 2480
 | TASA | 2048 | 530 | 560
@@ -657,7 +657,7 @@ This table shows the number of bytes allocated for the cop\_device object, the n
 This table shows the number of bytes allocated for the cop\_device object, the number of bytes actually used, and the size of each binary device file produced by gendev 4.1 from the source files provided in the [WGML 3.33 Update](WGML-References#reference2):
 
 | Device File | Allocated | Used | File Size |
-| ----------- | --------- | ---- | --------- |
+| ----------- | --------: | ---: | --------: |
 | ASA | 2048 | 529 | 560
 | DIA630 | 2048 | 579 | 640
 | ELQ850DR | 2048 | 829 | 880
@@ -898,7 +898,7 @@ This structure has these properties:
 This table shows the number of bytes allocated for the cop\_driver object, the number of bytes actually used, and the size of each binary driver file in the Open Watcom repository development branch:
 
 | Device File | Allocated | Used | File Size |
-| ----------- | --------- | ---- | --------- |
+| ----------- | --------: | ---: | --------: |
 | HELPDRV | 2048 | 710 | 1520
 | PSDRV | 8192 | 8074 | 9120
 | TASADRV | 2048 | 874 | 1920
@@ -908,7 +908,7 @@ This table shows the number of bytes allocated for the cop\_driver object, the n
 This table shows the number of bytes allocated for the cop\_driver object, the number of bytes actually used, and the size of each binary driver file produced by gendev 4.1 from the source files provided in the [WGML 3.33 Update](WGML-References#reference2):
 
 | Device File | Allocated | Used | File Size |
-| ----------- | --------- | ---- | --------- |
+| ----------- | --------: | ---: | --------: |
 | ASADRV | 2048 | 856 | 1840
 | D630DRV | 2048 | 1352 | 2560
 | DR850DRV | 2048 | 1556 | 2560
@@ -983,7 +983,7 @@ At this level of abstraction, this format is not very complicated at all. The Ch
 This table shows the number of bytes allocated for the cop\_font object, the number of bytes actually used, and the size of each binary font file in the Open Watcom repository development branch:
 
 | Font File | Allocated | Used | File Size |
-| --------- | --------- | ---- | --------- |
+| --------- | --------: | ---: | --------: |
 | MONO01 | 2048 | 52 | 80
 | PSAB | 2048 | 1092 | 1120
 | PSABO | 2048 | 1099 | 1120
@@ -1024,7 +1024,7 @@ This table shows the number of bytes allocated for the cop\_font object, the num
 This table shows the number of bytes allocated for the cop\_font object, the number of bytes actually used, and the size of each binary font file produced by gendev 4.1 from the source files provided in the [WGML 3.33 Update](WGML-References#reference2):
 
 | Font File | Allocated | Used | File Size |
-| --------- | --------- | ---- | --------- |
+| --------- | --------: | ---: | --------: |
 | DIAPROP | 2048 | 1076 | 320
 | HP1C10B8 | 2048 | 73 | 80
 | HP1C10BC | 2048 | 74 | 80
