@@ -190,8 +190,7 @@ There are some differences between version 3.33 and version 4.1. This section pr
 
 The order in which items appear in a binary device file does not depend on the order in which the various components of the encoded block appear in the source file. It does not matter if the order in the source file is fixed or if it can vary.
 
-The order shown for all fields of all structs shown is the only order in which those fields appear. All of these fields are required in the sense that, if they are not present, the file contains a clear indicator that they are not present, which is to say that all fields are present, if only vistigially. This is the reason that a file error or premature end-of-file while reading a binary device file is the same as an error in the format: the format requires that all fields be present, if only vistigially,
-so their complete absence is a formatting error.
+The order shown for all fields of all structs shown is the only order in which those fields appear. All of these fields are required in the sense that, if they are not present, the file contains a clear indicator that they are not present, which is to say that all fields are present, if only vistigially. This is the reason that a file error or premature end-of-file while reading a binary device file is the same as an error in the format: the format requires that all fields be present, if only vistigially, so their complete absence is a formatting error.
 
 ### Common Semantic Elements
 
@@ -224,13 +223,11 @@ The basic tool in analyzing the binary device file format was a small set of tes
 
 Attributes with character or string values were located in the binary device file by providing them with a known value in the source file and looking for it in the binary device file, and then changing it in the source file to confirm that the value found in the binary device file also changed.
 
-Attributes with numeric values were located using the decimal equivalents of such values as "0x1111", "0x2222" and so on for 16-bit integers and "0x11111111", "0x22222222" and so on for 32-bit integers (note that each attribute was given a distinct value) and then looking for those values in the binary file. Once the location were found, since I am using a x86 processor which stores integers in "little-endian" format, values such as "0x1122" or "0x11223344" were used to confirm that they are, in fact, stor
-ed as integers and not just as arrays of bytes.
+Attributes with numeric values were located using the decimal equivalents of such values as "0x1111", "0x2222" and so on for 16-bit integers and "0x11111111", "0x22222222" and so on for 32-bit integers (note that each attribute was given a distinct value) and then looking for those values in the binary file. Once the location were found, since I am using a x86 processor which stores integers in "little-endian" format, values such as "0x1122" or "0x11223344" were used to confirm that they are, in fact, stored as integers and not just as arrays of bytes.
 
 The remaining unsigned integers are produced by gendev all on its own, so it is not possible to be certain that they are, in fact, unsigned integers. It is, perhaps, a personal bias that I identify these as integers rather than as arrays of bytes. Unless a big-endian version of one or more binary device files appears, it will never be possible to be certain that these identifications are correct.
 
-As each major type of binary device file was analyzed, the corresponding test file was reworked to form a set of test files which could be used with wgml to determine which [CodeBlocks](WGML-Device-Functions#The-CodeBlock-Structure) are invoked at what points in creating the output file. This was used to determine, for those [:INIT blocks](WGML-Driver-File-Blocks#The-INIT-Block) which produce multiple CodeBlocks, the order in which the CodeBlocks are invoked. This led to the interesting discovery that they
- are invoked by wgml 4.0 in the order given in the source, and that the CodeBlocks encoding :FONTVALUE blocks are invoked multiple times, which, insofar as the struct used for parsing is concerned, meant that each CodeBlock had to be identified as encoding a :VALUE block or a :FONTVALUE block as well as having their order preserved. I expect this sort of investigation to be very helpful when the time comes to produce the output side of wgml.
+As each major type of binary device file was analyzed, the corresponding test file was reworked to form a set of test files which could be used with wgml to determine which [CodeBlocks](WGML-Device-Functions#The-CodeBlock-Structure) are invoked at what points in creating the output file. This was used to determine, for those [:INIT blocks](WGML-Driver-File-Blocks#The-INIT-Block) which produce multiple CodeBlocks, the order in which the CodeBlocks are invoked. This led to the interesting discovery that they are invoked by wgml 4.0 in the order given in the source, and that the CodeBlocks encoding :FONTVALUE blocks are invoked multiple times, which, insofar as the struct used for parsing is concerned, meant that each CodeBlock had to be identified as encoding a :VALUE block or a :FONTVALUE block as well as having their order preserved. I expect this sort of investigation to be very helpful when the time comes to produce the output side of wgml.
 
 Device Library File Formats
 ---------------------------
@@ -374,8 +371,7 @@ The page [Directory File Format](WGML-Directory-File-Format) should be consulted
 
 ### Device Library Member Files
 
-The entire point of a device library is to provide files encoding information used by wgml to format a document for a particular device. The term used for all such files up to this section has been "binary device file". However, now that the directory file has been examined, the term "binary member file" will be used to refer to any of the three remaining types of binary device file. Thus, up to this point, the terms "directory file" and "binary member file" refer to the two main varieties of binary device
- files.
+The entire point of a device library is to provide files encoding information used by wgml to format a document for a particular device. The term used for all such files up to this section has been "binary device file". However, now that the directory file has been examined, the term "binary member file" will be used to refer to any of the three remaining types of binary device file. Thus, up to this point, the terms "directory file" and "binary member file" refer to the two main varieties of binary device files.
 
 The three types of binary member files, each corresponding to a particular source code block, are:
 
@@ -383,8 +379,7 @@ The three types of binary member files, each corresponding to a particular sourc
 -   A **driver** file provides code which, when executed, will produce the proper commands to control the device.
 -   A **font** file describes a particular font, usually for use with a specific device or set of devices.
 
-When these terms are used by themselves, they should be understood to refer to the *concepts* rather than any specific file. When **source** or **binary** is prepended, then they should be understood to refer to the source format or to the binary format (respectively). When **file** is appended, then the they should be understood to refer to an actual file containing either the source or the binary data, unless "source" or "binary" is prepended to indicate that the reference is specific. Thus, in this sect
-ion, a "binary device file" is a binary member file which encodes a :DEVICE block describing the device.
+When these terms are used by themselves, they should be understood to refer to the *concepts* rather than any specific file. When **source** or **binary** is prepended, then they should be understood to refer to the source format or to the binary format (respectively). When **file** is appended, then the they should be understood to refer to an actual file containing either the source or the binary data, unless "source" or "binary" is prepended to indicate that the reference is specific. Thus, in this section, a "binary device file" is a binary member file which encodes a :DEVICE block describing the device.
 
 Since both version 3.33 and version 4.1 headers use the same type byte (0x03) for these files, and the directory files use the same types (0x101, 0x201 and 0x401) to identify them, it should come as no surprise that there are very few differences between the two versions. A summary of those differences can be found [here](WGML-Binary-Device-Files#Differences-Between-Versions).
 
@@ -397,11 +392,9 @@ The first item in each binary member file is a three-byte discriminator:
      'D','R','V' for a driver, or
      'F','O','N' for a font>
 
-gendev does check to see that a source file whose defined name already exists in the directory file has the same member name as found for that defined name in the directory file, but whether it checks that the value in the field **DirEntry.type** is consistent with whether the member source file being processed is a device, driver, or font file is not known at this time -- and, even if it did, checking the descriminator of the existing file would appear to be pointless, since that file will be overwritten
-by a new one based on the block being processed.
+gendev does check to see that a source file whose defined name already exists in the directory file has the same member name as found for that defined name in the directory file, but whether it checks that the value in the field **DirEntry.type** is consistent with whether the member source file being processed is a device, driver, or font file is not known at this time -- and, even if it did, checking the descriminator of the existing file would appear to be pointless, since that file will be overwritten by a new one based on the block being processed.
 
-wgml always knows what type of binary member file it is searching for: the only defined name that can correspond to a :DEVICE block is the defined name entered with the DEVICE command line option; the only defined name that can correspond to a :DRIVER block is the one given as the value of the attribute **driver\_name** (which is an attribute found only in a :DEVICE block); and the only defined names that can correspond to :FONT blocks are those given as the values of the various attributes **font** or **f
-ontname** (which attributes are found only in a :DEVICE block).
+wgml always knows what type of binary member file it is searching for: the only defined name that can correspond to a :DEVICE block is the defined name entered with the DEVICE command line option; the only defined name that can correspond to a :DRIVER block is the one given as the value of the attribute **driver\_name** (which is an attribute found only in a :DEVICE block); and the only defined names that can correspond to :FONT blocks are those given as the values of the various attributes **font** or **fontname** (which attributes are found only in a :DEVICE block).
 
 The discriminator, then, can be treated as a final sanity check: if it is the value expected, the file is to be processed; if not, an error is to be reported.
 
@@ -435,8 +428,7 @@ This is the :DEVICE block:
 
 [Device File Blocks](WGML-Device-File-Blocks) uses the tags (or "Attributes") to identify the blocks.
 
-The README documents the removal of the :RULE block, which used the tags :RULE and :eRULE and which is no longer allowed, and the changes to the :BOX block (using the tag :DBOX instead of :BOX, which is confusing since :DBOX is a valid tag used in :DRIVER blocks), but the presence of the :PAGEOFFSET block, :INTRANS block, and :OUTTRANS block is not documented in either the [WGML 4 Reference](WGML-References#reference1) or in the wgml 3.33 README as possible blocks inside a :DEVICE block; instead, they were
- discovered by examining existing source files containing :DEVICE blocks. The structure of the :INTRANS block and of the :OUTTRANS block are documented as part of the :FONT block. The :PAGEOFFSET block is not documented at all (except for an error message for a missing :ePAGEOFFSET tag).
+The README documents the removal of the :RULE block, which used the tags :RULE and :eRULE and which is no longer allowed, and the changes to the :BOX block (using the tag :DBOX instead of :BOX, which is confusing since :DBOX is a valid tag used in :DRIVER blocks), but the presence of the :PAGEOFFSET block, :INTRANS block, and :OUTTRANS block is not documented in either the [WGML 4 Reference](WGML-References#reference1) or in the wgml 3.33 README as possible blocks inside a :DEVICE block; instead, they were discovered by examining existing source files containing :DEVICE blocks. The structure of the :INTRANS block and of the :OUTTRANS block are documented as part of the :FONT block. The :PAGEOFFSET block is not documented at all (except for an error message for a missing :ePAGEOFFSET tag).
 
 These included blocks are required (the error triggered by each if absent is also shown):
 
@@ -642,8 +634,7 @@ Here is the overall format of the binary device file, starting with the first by
 
 The field **next\_codeblock** requires some explanation. This is the same sort of value found in the fields **pauses.start\_pause**, **pauses.document\_pause**, **pauses.docpage\_pause**, **pauses.devpage\_pause**, and **devicefont.devicefonts\[\].font\_pause**: it is the sum of the values of all fields **functions.codeblocks\[\].count**.
 
-Now that it is known that the compiled code in field **CodeBlock.function** is, on its highest level, a linked list with a termination indicator, so that the length of the field is not needed to interpret it, a possible use for the field **next\_codeblock** appears: perhaps wgml is using it to allocate a block of memory, copying the **CodeBlock.function** fields into it in order, and then using the values in the fields **pauses.start\_pause**, **pauses.document\_pause**, **pauses.docpage\_pause**, **pauses
-.devpage\_pause**, and **devicefont.devicefonts\[\].font\_pause** as offsets into this block.
+Now that it is known that the compiled code in field **CodeBlock.function** is, on its highest level, a linked list with a termination indicator, so that the length of the field is not needed to interpret it, a possible use for the field **next\_codeblock** appears: perhaps wgml is using it to allocate a block of memory, copying the **CodeBlock.function** fields into it in order, and then using the values in the fields **pauses.start\_pause**, **pauses.document\_pause**, **pauses.docpage\_pause**, **pauses.devpage\_pause**, and **devicefont.devicefonts\[\].font\_pause** as offsets into this block.
 
 This structure has these properties:
 
@@ -906,36 +897,37 @@ This structure has these properties:
 
 This table shows the number of bytes allocated for the cop\_driver object, the number of bytes actually used, and the size of each binary driver file in the Open Watcom repository development branch:
 
-    Device File:   Allocated   Used    File Size
-    HELPDRV        2048             710    1520
-    PSDRV          8192            8074    9120
-    TASADRV        2048             874    1920
-    TERMDRV        2048             325    1600
-    WHELPDRV       3072            2586    3920
+| Device File | Allocated | Used | File Size |
+| ----------- | --------- | ---- | --------- |
+| HELPDRV | 2048 | 710 | 1520
+| PSDRV | 8192 | 8074 | 9120
+| TASADRV | 2048 | 874 | 1920
+| TERMDRV | 2048 | 325 | 1600
+| WHELPDRV | 3072 | 2586 | 3920
 
 This table shows the number of bytes allocated for the cop\_driver object, the number of bytes actually used, and the size of each binary driver file produced by gendev 4.1 from the source files provided in the [WGML 3.33 Update](WGML-References#reference2):
 
-    Device File:   Allocated   Used    File Size
-    ASADRV         2048             856    1840
-    D630DRV        2048            1352    2560
-    DR850DRV       2048            1556    2560
-    HPLDRV         2048            1377    2240
-    HPLPDRV        3072            2976    4000
-    HPLPLDRV       3072            2976    4000
-    LQ850DRV       2048            1881    3120
-    MLTDRV         2048            1535    2400
-    MLTEDRV        2048            1942    2800
-    PCMADRV        2048            1083    2000
-    PSDRV          8192            7368    8320
-    QUMEDRV        2048            1633    2800
-    TASADRV        2048             874    1920
-    TERMDRV        2048             313    1520
-    TTYDRV         2048             844    1920
-    X24EDRV        2048            1478    2560
-    X2700DRV       2048            1963    2640
+| Device File | Allocated | Used | File Size |
+| ----------- | --------- | ---- | --------- |
+| ASADRV | 2048 | 856 | 1840
+| D630DRV | 2048 | 1352 | 2560
+| DR850DRV | 2048 | 1556 | 2560
+| HPLDRV | 2048 | 1377 | 2240
+| HPLPDRV | 3072 | 2976 | 4000
+| HPLPLDRV | 3072 | 2976 | 4000
+| LQ850DRV | 2048 | 1881 | 3120
+| MLTDRV | 2048 | 1535 | 2400
+| MLTEDRV | 2048 | 1942 | 2800
+| PCMADRV | 2048 | 1083 | 2000
+| PSDRV | 8192 | 7368 | 8320
+| QUMEDRV | 2048 | 1633 | 2800
+| TASADRV | 2048 | 874 | 1920
+| TERMDRV | 2048 | 313 | 1520
+| TTYDRV | 2048 | 844 | 1920
+| X24EDRV | 2048 | 1478 | 2560
+| X2700DRV | 2048 | 1963 | 2640
 
-The code currently begins by allocating 2048 bytes and then increases the block, if necessary, by multiples of 1024. The above suggests that an initial value of 3072 (for WHLPDRV) and an increase of 5120 (for PS) would work well for the drivers actually in use. However, it appears that realloc() could be used to shrink each the cop\_driver instance to the actual size needed, freeing the additional space, in which case starting at 8192 would be fastest for all of the drivers listed above, whether used by Op
-en Watcom or not, since no expansion would be needed.
+The code currently begins by allocating 2048 bytes and then increases the block, if necessary, by multiples of 1024. The above suggests that an initial value of 3072 (for WHLPDRV) and an increase of 5120 (for PS) would work well for the drivers actually in use. However, it appears that realloc() could be used to shrink each the cop\_driver instance to the actual size needed, freeing the additional space, in which case starting at 8192 would be fastest for all of the drivers listed above, whether used by Open Watcom or not, since no expansion would be needed.
 
 #### Font File Format
 
@@ -990,460 +982,462 @@ At this level of abstraction, this format is not very complicated at all. The Ch
 
 This table shows the number of bytes allocated for the cop\_font object, the number of bytes actually used, and the size of each binary font file in the Open Watcom repository development branch:
 
-    Font File:  Allocated   Used   File Size
-    MONO01          2048              52     80
-    PSAB            2048            1092   1120
-    PSABO           2048            1099   1120
-    PSAD            2048            1092   1120
-    PSADO           2048            1099   1120
-    PSBD            2048            1089   1120
-    PSBDI           2048            1095   1120
-    PSBL            2048            1090   1120
-    PSBLI           2048            1096   1120
-    PSCB            2048              65     80
-    PSCO            2048              60     80
-    PSCOB           2048              68     80
-    PSCOBO          2048              72     80
-    PSHN            2048            1093   1120
-    PSHNB           2048            1098   1120
-    PSHNBO          2048            1105   1120
-    PSHNO           2048            1101   1120
-    PSHV            2048            1086   1120
-    PSHVB           2048            1091   1120
-    PSHVBO          2048            1098   1120
-    PSHVO           2048            1094   1120
-    PSNB            2048            1098   1120
-    PSNBI           2048            1104   1120
-    PSNI            2048            1100   1120
-    PSNR            2048            1099   1120
-    PSPB            2048            1090   1120
-    PSPBI           2048            1096   1120
-    PSPI            2048            1092   1120
-    PSPR            2048            1091   1120
-    PSSHADE         2048              52     80
-    PSSYM           3072            2519   2000
-    PSTR            2048            1088   1120
-    PSTRB           2048            1087   1120
-    PSTRBI          2048            1093   1120
-    PSTRI           2048            1089   1120
-    PSZAP           2048            1089   1120
+| Font File | Allocated | Used | File Size |
+| --------- | --------- | ---- | --------- |
+| MONO01 | 2048 | 52 | 80
+| PSAB | 2048 | 1092 | 1120
+| PSABO | 2048 | 1099 | 1120
+| PSAD | 2048 | 1092 | 1120
+| PSADO | 2048 | 1099 | 1120
+| PSBD | 2048 | 1089 | 1120
+| PSBDI | 2048 | 1095 | 1120
+| PSBL | 2048 | 1090 | 1120
+| PSBLI | 2048 | 1096 | 1120
+| PSCB | 2048 | 65 | 80
+| PSCO | 2048 | 60 | 80
+| PSCOB | 2048 | 68 | 80
+| PSCOBO | 2048 | 72 | 80
+| PSHN | 2048 | 1093 | 1120
+| PSHNB | 2048 | 1098 | 1120
+| PSHNBO | 2048 | 1105 | 1120
+| PSHNO | 2048 | 1101 | 1120
+| PSHV | 2048 | 1086 | 1120
+| PSHVB | 2048 | 1091 | 1120
+| PSHVBO | 2048 | 1098 | 1120
+| PSHVO | 2048 | 1094 | 1120
+| PSNB | 2048 | 1098 | 1120
+| PSNBI | 2048 | 1104 | 1120
+| PSNI | 2048 | 1100 | 1120
+| PSNR | 2048 | 1099 | 1120
+| PSPB | 2048 | 1090 | 1120
+| PSPBI | 2048 | 1096 | 1120
+| PSPI | 2048 | 1092 | 1120
+| PSPR | 2048 | 1091 | 1120
+| PSSHADE | 2048 | 52 | 80
+| PSSYM | 3072 | 2519 | 2000
+| PSTR | 2048 | 1088 | 1120
+| PSTRB | 2048 | 1087 | 1120
+| PSTRBI | 2048 | 1093 | 1120
+| PSTRI | 2048 | 1089 | 1120
+| PSZAP | 2048 | 1089 | 1120
 
 This table shows the number of bytes allocated for the cop\_font object, the number of bytes actually used, and the size of each binary font file produced by gendev 4.1 from the source files provided in the [WGML 3.33 Update](WGML-References#reference2):
 
-    Font File:  Allocated   Used   File Size
-    DIAPROP         2048            1076    320
-    HP1C10B8        2048              73     80
-    HP1C10BC        2048              74     80
-    HP1C10BE        2048              73     80
-    HP1C10BN        2048              74     80
-    HP1C10I8        2048              73     80
-    HP1C10IC        2048              74     80
-    HP1C10IE        2048              73     80
-    HP1C10IN        2048              74     80
-    HP1C10M8        2048              73     80
-    HP1C10MC        2048              74     80
-    HP1C10ME        2048              73     80
-    HP1C10MN        2048              74     80
-    HP1C12I8        2048              73     80
-    HP1C12IC        2048              74     80
-    HP1C12IE        2048              73     80
-    HP1C12IN        2048              74     80
-    HP2H14B8        2048            1097    400
-    HP2H14BC        2048            1098    400
-    HP2H14BE        2048            1097    400
-    HP2H14BN        2048            1098    400
-    HP2T08M8        2048            1095    400
-    HP2T08MC        2048            1096    400
-    HP2T08ME        2048            1095    400
-    HP2T08MN        2048            1096    400
-    HP2T12B8        2048            1097    400
-    HP2T12BC        2048            1098    400
-    HP2T12BE        2048            1097    400
-    HP2T12BN        2048            1098    400
-    HP2T12I8        2048            1097    400
-    HP2T12IC        2048            1098    400
-    HP2T12IE        2048            1097    400
-    HP2T12IN        2048            1098    400
-    HP2T12M8        2048            1097    400
-    HP2T12MC        2048            1098    400
-    HP2T12ME        2048            1097    400
-    HP2T12MN        2048            1098    400
-    HPAC12B8        2048              73     80
-    HPAC12I8        2048              73     80
-    HPBH14BA        2048            1101    400
-    HPBT08MA        2048            1095    400
-    HPBT10BA        2048            1097    400
-    HPBT10IA        2048            1097    400
-    HPBT10MA        2048            1097    400
-    HPCC12B8        2048              73     80
-    HPCC12BA        2048              73     80
-    HPCC12BF        2048              73     80
-    HPCC12BG        2048              73     80
-    HPCC12BH        2048              73     80
-    HPCC12BI        2048              73     80
-    HPCC12BK        2048              73     80
-    HPCC12BS        2048              73     80
-    HPCC12BW        2048              73     80
-    HPCC12I8        2048              73     80
-    HPCC12IA        2048              73     80
-    HPCC12IF        2048              73     80
-    HPCC12IG        2048              73     80
-    HPCC12IH        2048              73     80
-    HPCC12II        2048              73     80
-    HPCC12IK        2048              73     80
-    HPCC12IS        2048              73     80
-    HPCC12IW        2048              73     80
-    HPCC12M8        2048              73     80
-    HPCC12MA        2048              73     80
-    HPCC12MF        2048              73     80
-    HPCC12MG        2048              73     80
-    HPCC12MH        2048              73     80
-    HPCC12MI        2048              73     80
-    HPCC12MK        2048              73     80
-    HPCC12MS        2048              73     80
-    HPCC12MW        2048              73     80
-    HPCN09M8        2048              77     80
-    HPCN09MA        2048              77     80
-    HPCN09MF        2048              77     80
-    HPCN09MG        2048              77     80
-    HPCN09MH        2048              77     80
-    HPCN09MI        2048              77     80
-    HPCN09MK        2048              77     80
-    HPCN09MS        2048              77     80
-    HPCN09MW        2048              77     80
-    HPDP10B8        2048              73     80
-    HPDP10BA        2048              73     80
-    HPDP10I8        2048              73     80
-    HPDP10IA        2048              73     80
-    HPDP10M8        2048              73     80
-    HPDP10MA        2048              73     80
-    HPEG12B8        2048              73     80
-    HPEG12BA        2048              73     80
-    HPEG12I8        2048              73     80
-    HPEG12IA        2048              73     80
-    HPEG12M8        2048              73     80
-    HPEG12MA        2048              73     80
-    HPFH14B8        2048            1101    400
-    HPFH14BA        2048            1101    400
-    HPFN09M8        2048              77     80
-    HPFN09MA        2048              77     80
-    HPFT08M8        2048            1095    400
-    HPFT08MA        2048            1095    400
-    HPFT10B8        2048            1097    400
-    HPFT10BA        2048            1097    400
-    HPFT10I8        2048            1097    400
-    HPFT10IA        2048            1097    400
-    HPFT10M8        2048            1097    400
-    HPFT10MA        2048            1097    400
-    HPFXC12B        2048              88    160
-    HPFXC12M        2048              88    160
-    HPFXH08M        2048            1096    400
-    HPFXH10B        2048            1096    400
-    HPFXH10I        2048            1096    400
-    HPFXH10M        2048            1096    400
-    HPFXH12B        2048            1096    400
-    HPFXH12I        2048            1096    400
-    HPFXH12M        2048            1096    400
-    HPFXH14B        2048            1096    400
-    HPFXH14I        2048            1096    400
-    HPFXH14M        2048            1096    400
-    HPFXH18B        2048            1096    400
-    HPFXH24B        2048            1096    400
-    HPFXT08M        2048            1096    400
-    HPFXT10B        2048            1096    400
-    HPFXT10I        2048            1096    400
-    HPFXT10M        2048            1096    400
-    HPFXT12B        2048            1096    400
-    HPFXT12I        2048            1096    400
-    HPFXT12M        2048            1096    400
-    HPFXT14B        2048            1096    400
-    HPFXT14I        2048            1096    400
-    HPFXT14M        2048            1096    400
-    HPFXT18M        2048            1096    400
-    HPFXT24M        2048            1096    400
-    HPGL12MD        2048              73     80
-    HPGP07MA        2048              75     80
-    HPGP07ML        2048              75     80
-    HPGP10BA        2048              73     80
-    HPGP10BL        2048              73     80
-    HPGP10IA        2048              73     80
-    HPGP10IL        2048              73     80
-    HPGP10MA        2048              73     80
-    HPGP10ML        2048              73     80
-    HPHC12BA        2048              73     80
-    HPHC12BL        2048              73     80
-    HPHC12IA        2048              73     80
-    HPHC12IL        2048              73     80
-    HPHC12MA        2048              73     80
-    HPHC12ML        2048              73     80
-    HPHL12MD        2048              73     80
-    HPHP07MA        2048              75     80
-    HPHP07ML        2048              75     80
-    HPIC12B8        2048              73     80
-    HPIC12BC        2048              74     80
-    HPIC12BE        2048              73     80
-    HPIC12BN        2048              74     80
-    HPIC12M8        2048              73     80
-    HPIC12MA        2048              73     80
-    HPIC12MC        2048              74     80
-    HPIC12ME        2048              73     80
-    HPIC12MN        2048              74     80
-    HPIC12MX        2048              73     80
-    HPIN09M8        2048              77     80
-    HPIN09MA        2048              77     80
-    HPIN09MC        2048              78     80
-    HPIN09ME        2048              77     80
-    HPIN09MN        2048              78     80
-    HPIN09MX        2048              77     80
-    HPJP07M8        2048              75     80
-    HPJP07MA        2048              75     80
-    HPJP07MM        2048              75     80
-    HPJP10B8        2048              73     80
-    HPJP10BA        2048              73     80
-    HPJP10I8        2048              73     80
-    HPJP10IA        2048              73     80
-    HPJP10M7        2048              73     80
-    HPJP10M8        2048              73     80
-    HPJP10MA        2048              73     80
-    HPJP10MM        2048              73     80
-    HPJP10MO        2048              74     80
-    HPKT08M8        2048            1095    400
-    HPKT08MA        2048            1095    400
-    HPKT08MM        2048            1095    400
-    HPKT10B8        2048            1097    400
-    HPKT10BA        2048            1097    400
-    HPKT10I8        2048            1097    400
-    HPKT10IA        2048            1097    400
-    HPKT10M7        2048            1097    400
-    HPKT10M8        2048            1097    400
-    HPKT10MA        2048            1097    400
-    HPKT10MM        2048            1097    400
-    HPKT10MO        2048            1098    400
-    HPLC12B8        2048              73     80
-    HPLC12I8        2048              73     80
-    HPLN09M8        2048              77     80
-    HPMP10B8        2048              73     80
-    HPMP10I8        2048              73     80
-    HPMP10M8        2048              73     80
-    HPNG12B8        2048              73     80
-    HPNG12I8        2048              73     80
-    HPNG12M8        2048              73     80
-    HPPT10B8        2048            1097    400
-    HPPT10I8        2048            1097    400
-    HPPT10M8        2048            1097    400
-    HPQC12B8        2048              73     80
-    HPQC12I8        2048              73     80
-    HPQG12B8        2048              73     80
-    HPQG12M8        2048              73     80
-    HPRG14MA        2048              73     80
-    HPRG14ML        2048              73     80
-    HPRL14MD        2048              73     80
-    HPRR14BA        2048              74     80
-    HPRR14BL        2048              74     80
-    HPRR16BA        2048              75     80
-    HPRR16BL        2048              75     80
-    HPRR18BA        2048              75     80
-    HPRR18BL        2048              75     80
-    HPTH06MA        2048            1095    400
-    HPTH08BA        2048            1095    400
-    HPTH08MA        2048            1095    400
-    HPTH10BA        2048            1097    400
-    HPTH12BA        2048            1097    400
-    HPTH14BA        2048            1097    400
-    HPUG10M8        2048              77     80
-    HPUH06M8        2048            1095    400
-    HPUH08M8        2048            1095    400
-    HPUH10B8        2048            1097    400
-    HPUH12B8        2048            1097    400
-    HPUH14B8        2048            1097    400
-    HPUL12MD        2048              73     80
-    HPVG10M8        2048              77     80
-    HPVH06M8        2048            1095    400
-    HPVH08M8        2048            1095    400
-    HPVH10B8        2048            1097    400
-    HPVH12B8        2048            1097    400
-    HPVH14B8        2048            1097    400
-    HPVL12MD        2048              73     80
-    HPW346M8        2048              74     80
-    HPW381M8        2048              74     80
-    HPWG10M8        2048              77     80
-    HPWG10MA        2048              77     80
-    HPWG14M8        2048              73     80
-    HPWG14MA        2048              73     80
-    HPWL12MD        2048              73     80
-    HPWO12MR        2048              73     80
-    HPXB12MB        2048              73     80
-    HPXG10M8        2048              77     80
-    HPXG10MA        2048              77     80
-    HPXG14M8        2048              73     80
-    HPXG14MA        2048              73     80
-    HPXL12MD        2048              73     80
-    HPYC12B8        2048              73     80
-    HPYC12I8        2048              73     80
-    HPYC12M8        2048              73     80
-    HPYN09M8        2048              77     80
-    HPZH08M8        2048            1095    400
-    HPZH08MA        2048            1095    400
-    HPZH08ME        2048            1095    400
-    HPZH10B8        2048            1097    400
-    HPZH10BA        2048            1097    400
-    HPZH10BE        2048            1097    400
-    HPZH10I8        2048            1097    400
-    HPZH10IA        2048            1097    400
-    HPZH10IE        2048            1097    400
-    HPZH10M8        2048            1097    400
-    HPZH10MA        2048            1097    400
-    HPZH10ME        2048            1097    400
-    HPZH12B8        2048            1097    400
-    HPZH12BA        2048            1097    400
-    HPZH12BE        2048            1097    400
-    HPZH12I8        2048            1097    400
-    HPZH12IA        2048            1097    400
-    HPZH12IE        2048            1097    400
-    HPZH12M8        2048            1097    400
-    HPZH12MA        2048            1097    400
-    HPZH12ME        2048            1097    400
-    HPZH14B8        2048            1097    400
-    HPZH14BA        2048            1097    400
-    HPZH14BE        2048            1097    400
-    HPZN09M8        2048              77     80
-    HPZN09MA        2048              77     80
-    HPZN09ME        2048              77     80
-    HPZT08M8        2048            1095    400
-    HPZT08MA        2048            1095    400
-    HPZT08ME        2048            1095    400
-    HPZT10B8        2048            1097    400
-    HPZT10BA        2048            1097    400
-    HPZT10BE        2048            1097    400
-    HPZT10I8        2048            1097    400
-    HPZT10IA        2048            1097    400
-    HPZT10IE        2048            1097    400
-    HPZT10M8        2048            1097    400
-    HPZT10MA        2048            1097    400
-    HPZT10ME        2048            1097    400
-    HPZT12B8        2048            1097    400
-    HPZT12BA        2048            1097    400
-    HPZT12BE        2048            1097    400
-    HPZT12I8        2048            1097    400
-    HPZT12IA        2048            1097    400
-    HPZT12IE        2048            1097    400
-    HPZT12M8        2048            1097    400
-    HPZT12MA        2048            1097    400
-    HPZT12ME        2048            1097    400
-    HPZT14B8        2048            1097    400
-    HPZT14BA        2048            1097    400
-    HPZT14BE        2048            1097    400
-    LQ850C17        2048              52     80
-    LQ850D10        2048              54     80
-    LQ850D12        2048              54     80
-    LQ850D15        2048              54     80
-    LQ850D17        2048              52     80
-    LQ850D20        2048              52     80
-    LQ850E12        2048              54     80
-    LQ850E20        2048              52     80
-    LQ850M15        2048              54     80
-    LQ850P10        2048              54     80
-    LQ850PRO        2048            1076    320
-    MLTRES          2048              52     80
-    MONO01          2048              52     80
-    MONO07          2048              52     80
-    MONO12          2048              52     80
-    MONO12H8        2048              52     80
-    MONO24          2048              52     80
-    PSAB            2048            1092   1120
-    PSABO           2048            1099   1120
-    PSAD            2048            1092   1120
-    PSADO           2048            1099   1120
-    PSBD            2048            1089   1120
-    PSBDI           2048            1095   1120
-    PSBL            2048            1090   1120
-    PSBLI           2048            1096   1120
-    PSCB            2048              65     80
-    PSCO            2048              60     80
-    PSCOB           2048              68     80
-    PSCOBO          2048              72     80
-    PSHN            2048            1093   1120
-    PSHNB           2048            1098   1120
-    PSHNBO          2048            1105   1120
-    PSHNO           2048            1101   1120
-    PSHV            2048            1096   1120
-    PSHVB           2048            1091   1120
-    PSHVBO          2048            1098   1120
-    PSHVO           2048            1094   1120
-    PSNB            2048            1098   1120
-    PSNBI           2048            1104   1120
-    PSNI            2048            1100   1120
-    PSNR            2048            1099   1120
-    PSPB            2048            1090   1120
-    PSPBI           2048            1096   1120
-    PSPI            2048            1092   1120
-    PSPR            2048            1091   1120
-    PSSYM           3072            2519   2000
-    PSTR            2048            1088   1120
-    PSTRB           2048            1087   1120
-    PSTRBI          2048            1093   1120
-    PSTRI           2048            1089   1120
-    PSZAP           2048            1089   1120
-    QUME10          2048              52     80
-    QUME12          2048              52     80
-    QUMEPROP        2048            1076    320
-    X24EC10         2048              52     80
-    X24EC17         2048              52     80
-    X24EE12         2048              52     80
-    X24EPRO         2048            1076    320
-    XBOPS           2048            1094    400
-    XBOPSBIO        3072            2150    640
-    XBOPSBO         3072            2149    640
-    XBOPSIO         3072            2149    640
-    XBOPSO          3072            2148    640
-    XCP125O         2048            1125    400
-    XCP14           2048            1093    400
-    XEL12           2048            1095    400
-    XEL12BO         3072            2150    640
-    XEL12O          3072            2149    640
-    XKO10           2048            1096    400
-    XKO10B          2048            1097    400
-    XKO12           2048            1096    400
-    XKO12B          2048            1097    400
-    XKO14           2048            1096    400
-    XKO6            2048            1095    400
-    XKO8            2048            1095    400
-    XKO8B           2048            1096    400
-    XLG10BO         3072            2157    640
-    XLG10O          3072            2156    640
-    XLG12           2048            1102    400
-    XLG12BO         3072            2157    640
-    XLG12O          3072            2156    640
-    XLG15BO         3072            2157    640
-    XLG15O          3072            2156    640
-    XMA12BO         3072            2151    640
-    XMA12O          3072            2150    640
-    XOA10           2048            1094    400
-    XOB10           2048            1094    400
-    XSC10           2048            1097    400
-    XSP10           2048            1099    400
-    XSP10BO         3072            2154    640
-    XSP10O          3072            2153    640
-    XTI10           2048            1095    400
-    XTI10B          2048            1096    400
-    XTI10BIO        3072            2151    640
-    XTI10BO         3072            2150    640
-    XTI10I          2048            1096    400
-    XTI10IO         3072            2150    640
-    XTI10O          3072            2149    640
-    XTI12BO         3072            2150    640
-    XTI12IO         3072            2150    640
-    XTI12O          3072            2149    640
-    XTJ10BO         3072            2151    640
-    XTJ10O          3072            2150    640
-    XTRPS           2048            1095    400
-    XTRPSBO         3072            2150    640
-    XTRPSO          3072            2149    640
-    XVI10BO         3072            2152    640
-    XVI10O          3072            2151    640
-    XVI12           2048            1097    400
-    XVI12BO         3072            2152    640
-    XVI12O          3072            2151    640
+| Font File | Allocated | Used | File Size |
+| --------- | --------- | ---- | --------- |
+| DIAPROP | 2048 | 1076 | 320
+| HP1C10B8 | 2048 | 73 | 80
+| HP1C10BC | 2048 | 74 | 80
+| HP1C10BE | 2048 | 73 | 80
+| HP1C10BN | 2048 | 74 | 80
+| HP1C10I8 | 2048 | 73 | 80
+| HP1C10IC | 2048 | 74 | 80
+| HP1C10IE | 2048 | 73 | 80
+| HP1C10IN | 2048 | 74 | 80
+| HP1C10M8 | 2048 | 73 | 80
+| HP1C10MC | 2048 | 74 | 80
+| HP1C10ME | 2048 | 73 | 80
+| HP1C10MN | 2048 | 74 | 80
+| HP1C12I8 | 2048 | 73 | 80
+| HP1C12IC | 2048 | 74 | 80
+| HP1C12IE | 2048 | 73 | 80
+| HP1C12IN | 2048 | 74 | 80
+| HP2H14B8 | 2048 | 1097 | 400
+| HP2H14BC | 2048 | 1098 | 400
+| HP2H14BE | 2048 | 1097 | 400
+| HP2H14BN | 2048 | 1098 | 400
+| HP2T08M8 | 2048 | 1095 | 400
+| HP2T08MC | 2048 | 1096 | 400
+| HP2T08ME | 2048 | 1095 | 400
+| HP2T08MN | 2048 | 1096 | 400
+| HP2T12B8 | 2048 | 1097 | 400
+| HP2T12BC | 2048 | 1098 | 400
+| HP2T12BE | 2048 | 1097 | 400
+| HP2T12BN | 2048 | 1098 | 400
+| HP2T12I8 | 2048 | 1097 | 400
+| HP2T12IC | 2048 | 1098 | 400
+| HP2T12IE | 2048 | 1097 | 400
+| HP2T12IN | 2048 | 1098 | 400
+| HP2T12M8 | 2048 | 1097 | 400
+| HP2T12MC | 2048 | 1098 | 400
+| HP2T12ME | 2048 | 1097 | 400
+| HP2T12MN | 2048 | 1098 | 400
+| HPAC12B8 | 2048 | 73 | 80
+| HPAC12I8 | 2048 | 73 | 80
+| HPBH14BA | 2048 | 1101 | 400
+| HPBT08MA | 2048 | 1095 | 400
+| HPBT10BA | 2048 | 1097 | 400
+| HPBT10IA | 2048 | 1097 | 400
+| HPBT10MA | 2048 | 1097 | 400
+| HPCC12B8 | 2048 | 73 | 80
+| HPCC12BA | 2048 | 73 | 80
+| HPCC12BF | 2048 | 73 | 80
+| HPCC12BG | 2048 | 73 | 80
+| HPCC12BH | 2048 | 73 | 80
+| HPCC12BI | 2048 | 73 | 80
+| HPCC12BK | 2048 | 73 | 80
+| HPCC12BS | 2048 | 73 | 80
+| HPCC12BW | 2048 | 73 | 80
+| HPCC12I8 | 2048 | 73 | 80
+| HPCC12IA | 2048 | 73 | 80
+| HPCC12IF | 2048 | 73 | 80
+| HPCC12IG | 2048 | 73 | 80
+| HPCC12IH | 2048 | 73 | 80
+| HPCC12II | 2048 | 73 | 80
+| HPCC12IK | 2048 | 73 | 80
+| HPCC12IS | 2048 | 73 | 80
+| HPCC12IW | 2048 | 73 | 80
+| HPCC12M8 | 2048 | 73 | 80
+| HPCC12MA | 2048 | 73 | 80
+| HPCC12MF | 2048 | 73 | 80
+| HPCC12MG | 2048 | 73 | 80
+| HPCC12MH | 2048 | 73 | 80
+| HPCC12MI | 2048 | 73 | 80
+| HPCC12MK | 2048 | 73 | 80
+| HPCC12MS | 2048 | 73 | 80
+| HPCC12MW | 2048 | 73 | 80
+| HPCN09M8 | 2048 | 77 | 80
+| HPCN09MA | 2048 | 77 | 80
+| HPCN09MF | 2048 | 77 | 80
+| HPCN09MG | 2048 | 77 | 80
+| HPCN09MH | 2048 | 77 | 80
+| HPCN09MI | 2048 | 77 | 80
+| HPCN09MK | 2048 | 77 | 80
+| HPCN09MS | 2048 | 77 | 80
+| HPCN09MW | 2048 | 77 | 80
+| HPDP10B8 | 2048 | 73 | 80
+| HPDP10BA | 2048 | 73 | 80
+| HPDP10I8 | 2048 | 73 | 80
+| HPDP10IA | 2048 | 73 | 80
+| HPDP10M8 | 2048 | 73 | 80
+| HPDP10MA | 2048 | 73 | 80
+| HPEG12B8 | 2048 | 73 | 80
+| HPEG12BA | 2048 | 73 | 80
+| HPEG12I8 | 2048 | 73 | 80
+| HPEG12IA | 2048 | 73 | 80
+| HPEG12M8 | 2048 | 73 | 80
+| HPEG12MA | 2048 | 73 | 80
+| HPFH14B8 | 2048 | 1101 | 400
+| HPFH14BA | 2048 | 1101 | 400
+| HPFN09M8 | 2048 | 77 | 80
+| HPFN09MA | 2048 | 77 | 80
+| HPFT08M8 | 2048 | 1095 | 400
+| HPFT08MA | 2048 | 1095 | 400
+| HPFT10B8 | 2048 | 1097 | 400
+| HPFT10BA | 2048 | 1097 | 400
+| HPFT10I8 | 2048 | 1097 | 400
+| HPFT10IA | 2048 | 1097 | 400
+| HPFT10M8 | 2048 | 1097 | 400
+| HPFT10MA | 2048 | 1097 | 400
+| HPFXC12B | 2048 | 88 | 160
+| HPFXC12M | 2048 | 88 | 160
+| HPFXH08M | 2048 | 1096 | 400
+| HPFXH10B | 2048 | 1096 | 400
+| HPFXH10I | 2048 | 1096 | 400
+| HPFXH10M | 2048 | 1096 | 400
+| HPFXH12B | 2048 | 1096 | 400
+| HPFXH12I | 2048 | 1096 | 400
+| HPFXH12M | 2048 | 1096 | 400
+| HPFXH14B | 2048 | 1096 | 400
+| HPFXH14I | 2048 | 1096 | 400
+| HPFXH14M | 2048 | 1096 | 400
+| HPFXH18B | 2048 | 1096 | 400
+| HPFXH24B | 2048 | 1096 | 400
+| HPFXT08M | 2048 | 1096 | 400
+| HPFXT10B | 2048 | 1096 | 400
+| HPFXT10I | 2048 | 1096 | 400
+| HPFXT10M | 2048 | 1096 | 400
+| HPFXT12B | 2048 | 1096 | 400
+| HPFXT12I | 2048 | 1096 | 400
+| HPFXT12M | 2048 | 1096 | 400
+| HPFXT14B | 2048 | 1096 | 400
+| HPFXT14I | 2048 | 1096 | 400
+| HPFXT14M | 2048 | 1096 | 400
+| HPFXT18M | 2048 | 1096 | 400
+| HPFXT24M | 2048 | 1096 | 400
+| HPGL12MD | 2048 | 73 | 80
+| HPGP07MA | 2048 | 75 | 80
+| HPGP07ML | 2048 | 75 | 80
+| HPGP10BA | 2048 | 73 | 80
+| HPGP10BL | 2048 | 73 | 80
+| HPGP10IA | 2048 | 73 | 80
+| HPGP10IL | 2048 | 73 | 80
+| HPGP10MA | 2048 | 73 | 80
+| HPGP10ML | 2048 | 73 | 80
+| HPHC12BA | 2048 | 73 | 80
+| HPHC12BL | 2048 | 73 | 80
+| HPHC12IA | 2048 | 73 | 80
+| HPHC12IL | 2048 | 73 | 80
+| HPHC12MA | 2048 | 73 | 80
+| HPHC12ML | 2048 | 73 | 80
+| HPHL12MD | 2048 | 73 | 80
+| HPHP07MA | 2048 | 75 | 80
+| HPHP07ML | 2048 | 75 | 80
+| HPIC12B8 | 2048 | 73 | 80
+| HPIC12BC | 2048 | 74 | 80
+| HPIC12BE | 2048 | 73 | 80
+| HPIC12BN | 2048 | 74 | 80
+| HPIC12M8 | 2048 | 73 | 80
+| HPIC12MA | 2048 | 73 | 80
+| HPIC12MC | 2048 | 74 | 80
+| HPIC12ME | 2048 | 73 | 80
+| HPIC12MN | 2048 | 74 | 80
+| HPIC12MX | 2048 | 73 | 80
+| HPIN09M8 | 2048 | 77 | 80
+| HPIN09MA | 2048 | 77 | 80
+| HPIN09MC | 2048 | 78 | 80
+| HPIN09ME | 2048 | 77 | 80
+| HPIN09MN | 2048 | 78 | 80
+| HPIN09MX | 2048 | 77 | 80
+| HPJP07M8 | 2048 | 75 | 80
+| HPJP07MA | 2048 | 75 | 80
+| HPJP07MM | 2048 | 75 | 80
+| HPJP10B8 | 2048 | 73 | 80
+| HPJP10BA | 2048 | 73 | 80
+| HPJP10I8 | 2048 | 73 | 80
+| HPJP10IA | 2048 | 73 | 80
+| HPJP10M7 | 2048 | 73 | 80
+| HPJP10M8 | 2048 | 73 | 80
+| HPJP10MA | 2048 | 73 | 80
+| HPJP10MM | 2048 | 73 | 80
+| HPJP10MO | 2048 | 74 | 80
+| HPKT08M8 | 2048 | 1095 | 400
+| HPKT08MA | 2048 | 1095 | 400
+| HPKT08MM | 2048 | 1095 | 400
+| HPKT10B8 | 2048 | 1097 | 400
+| HPKT10BA | 2048 | 1097 | 400
+| HPKT10I8 | 2048 | 1097 | 400
+| HPKT10IA | 2048 | 1097 | 400
+| HPKT10M7 | 2048 | 1097 | 400
+| HPKT10M8 | 2048 | 1097 | 400
+| HPKT10MA | 2048 | 1097 | 400
+| HPKT10MM | 2048 | 1097 | 400
+| HPKT10MO | 2048 | 1098 | 400
+| HPLC12B8 | 2048 | 73 | 80
+| HPLC12I8 | 2048 | 73 | 80
+| HPLN09M8 | 2048 | 77 | 80
+| HPMP10B8 | 2048 | 73 | 80
+| HPMP10I8 | 2048 | 73 | 80
+| HPMP10M8 | 2048 | 73 | 80
+| HPNG12B8 | 2048 | 73 | 80
+| HPNG12I8 | 2048 | 73 | 80
+| HPNG12M8 | 2048 | 73 | 80
+| HPPT10B8 | 2048 | 1097 | 400
+| HPPT10I8 | 2048 | 1097 | 400
+| HPPT10M8 | 2048 | 1097 | 400
+| HPQC12B8 | 2048 | 73 | 80
+| HPQC12I8 | 2048 | 73 | 80
+| HPQG12B8 | 2048 | 73 | 80
+| HPQG12M8 | 2048 | 73 | 80
+| HPRG14MA | 2048 | 73 | 80
+| HPRG14ML | 2048 | 73 | 80
+| HPRL14MD | 2048 | 73 | 80
+| HPRR14BA | 2048 | 74 | 80
+| HPRR14BL | 2048 | 74 | 80
+| HPRR16BA | 2048 | 75 | 80
+| HPRR16BL | 2048 | 75 | 80
+| HPRR18BA | 2048 | 75 | 80
+| HPRR18BL | 2048 | 75 | 80
+| HPTH06MA | 2048 | 1095 | 400
+| HPTH08BA | 2048 | 1095 | 400
+| HPTH08MA | 2048 | 1095 | 400
+| HPTH10BA | 2048 | 1097 | 400
+| HPTH12BA | 2048 | 1097 | 400
+| HPTH14BA | 2048 | 1097 | 400
+| HPUG10M8 | 2048 | 77 | 80
+| HPUH06M8 | 2048 | 1095 | 400
+| HPUH08M8 | 2048 | 1095 | 400
+| HPUH10B8 | 2048 | 1097 | 400
+| HPUH12B8 | 2048 | 1097 | 400
+| HPUH14B8 | 2048 | 1097 | 400
+| HPUL12MD | 2048 | 73 | 80
+| HPVG10M8 | 2048 | 77 | 80
+| HPVH06M8 | 2048 | 1095 | 400
+| HPVH08M8 | 2048 | 1095 | 400
+| HPVH10B8 | 2048 | 1097 | 400
+| HPVH12B8 | 2048 | 1097 | 400
+| HPVH14B8 | 2048 | 1097 | 400
+| HPVL12MD | 2048 | 73 | 80
+| HPW346M8 | 2048 | 74 | 80
+| HPW381M8 | 2048 | 74 | 80
+| HPWG10M8 | 2048 | 77 | 80
+| HPWG10MA | 2048 | 77 | 80
+| HPWG14M8 | 2048 | 73 | 80
+| HPWG14MA | 2048 | 73 | 80
+| HPWL12MD | 2048 | 73 | 80
+| HPWO12MR | 2048 | 73 | 80
+| HPXB12MB | 2048 | 73 | 80
+| HPXG10M8 | 2048 | 77 | 80
+| HPXG10MA | 2048 | 77 | 80
+| HPXG14M8 | 2048 | 73 | 80
+| HPXG14MA | 2048 | 73 | 80
+| HPXL12MD | 2048 | 73 | 80
+| HPYC12B8 | 2048 | 73 | 80
+| HPYC12I8 | 2048 | 73 | 80
+| HPYC12M8 | 2048 | 73 | 80
+| HPYN09M8 | 2048 | 77 | 80
+| HPZH08M8 | 2048 | 1095 | 400
+| HPZH08MA | 2048 | 1095 | 400
+| HPZH08ME | 2048 | 1095 | 400
+| HPZH10B8 | 2048 | 1097 | 400
+| HPZH10BA | 2048 | 1097 | 400
+| HPZH10BE | 2048 | 1097 | 400
+| HPZH10I8 | 2048 | 1097 | 400
+| HPZH10IA | 2048 | 1097 | 400
+| HPZH10IE | 2048 | 1097 | 400
+| HPZH10M8 | 2048 | 1097 | 400
+| HPZH10MA | 2048 | 1097 | 400
+| HPZH10ME | 2048 | 1097 | 400
+| HPZH12B8 | 2048 | 1097 | 400
+| HPZH12BA | 2048 | 1097 | 400
+| HPZH12BE | 2048 | 1097 | 400
+| HPZH12I8 | 2048 | 1097 | 400
+| HPZH12IA | 2048 | 1097 | 400
+| HPZH12IE | 2048 | 1097 | 400
+| HPZH12M8 | 2048 | 1097 | 400
+| HPZH12MA | 2048 | 1097 | 400
+| HPZH12ME | 2048 | 1097 | 400
+| HPZH14B8 | 2048 | 1097 | 400
+| HPZH14BA | 2048 | 1097 | 400
+| HPZH14BE | 2048 | 1097 | 400
+| HPZN09M8 | 2048 | 77 | 80
+| HPZN09MA | 2048 | 77 | 80
+| HPZN09ME | 2048 | 77 | 80
+| HPZT08M8 | 2048 | 1095 | 400
+| HPZT08MA | 2048 | 1095 | 400
+| HPZT08ME | 2048 | 1095 | 400
+| HPZT10B8 | 2048 | 1097 | 400
+| HPZT10BA | 2048 | 1097 | 400
+| HPZT10BE | 2048 | 1097 | 400
+| HPZT10I8 | 2048 | 1097 | 400
+| HPZT10IA | 2048 | 1097 | 400
+| HPZT10IE | 2048 | 1097 | 400
+| HPZT10M8 | 2048 | 1097 | 400
+| HPZT10MA | 2048 | 1097 | 400
+| HPZT10ME | 2048 | 1097 | 400
+| HPZT12B8 | 2048 | 1097 | 400
+| HPZT12BA | 2048 | 1097 | 400
+| HPZT12BE | 2048 | 1097 | 400
+| HPZT12I8 | 2048 | 1097 | 400
+| HPZT12IA | 2048 | 1097 | 400
+| HPZT12IE | 2048 | 1097 | 400
+| HPZT12M8 | 2048 | 1097 | 400
+| HPZT12MA | 2048 | 1097 | 400
+| HPZT12ME | 2048 | 1097 | 400
+| HPZT14B8 | 2048 | 1097 | 400
+| HPZT14BA | 2048 | 1097 | 400
+| HPZT14BE | 2048 | 1097 | 400
+| LQ850C17 | 2048 | 52 | 80
+| LQ850D10 | 2048 | 54 | 80
+| LQ850D12 | 2048 | 54 | 80
+| LQ850D15 | 2048 | 54 | 80
+| LQ850D17 | 2048 | 52 | 80
+| LQ850D20 | 2048 | 52 | 80
+| LQ850E12 | 2048 | 54 | 80
+| LQ850E20 | 2048 | 52 | 80
+| LQ850M15 | 2048 | 54 | 80
+| LQ850P10 | 2048 | 54 | 80
+| LQ850PRO | 2048 | 1076 | 320
+| MLTRES | 2048 | 52 | 80
+| MONO01 | 2048 | 52 | 80
+| MONO07 | 2048 | 52 | 80
+| MONO12 | 2048 | 52 | 80
+| MONO12H8 | 2048 | 52 | 80
+| MONO24 | 2048 | 52 | 80
+| PSAB | 2048 | 1092 | 1120
+| PSABO | 2048 | 1099 | 1120
+| PSAD | 2048 | 1092 | 1120
+| PSADO | 2048 | 1099 | 1120
+| PSBD | 2048 | 1089 | 1120
+| PSBDI | 2048 | 1095 | 1120
+| PSBL | 2048 | 1090 | 1120
+| PSBLI | 2048 | 1096 | 1120
+| PSCB | 2048 | 65 | 80
+| PSCO | 2048 | 60 | 80
+| PSCOB | 2048 | 68 | 80
+| PSCOBO | 2048 | 72 | 80
+| PSHN | 2048 | 1093 | 1120
+| PSHNB | 2048 | 1098 | 1120
+| PSHNBO | 2048 | 1105 | 1120
+| PSHNO | 2048 | 1101 | 1120
+| PSHV | 2048 | 1096 | 1120
+| PSHVB | 2048 | 1091 | 1120
+| PSHVBO | 2048 | 1098 | 1120
+| PSHVO | 2048 | 1094 | 1120
+| PSNB | 2048 | 1098 | 1120
+| PSNBI | 2048 | 1104 | 1120
+| PSNI | 2048 | 1100 | 1120
+| PSNR | 2048 | 1099 | 1120
+| PSPB | 2048 | 1090 | 1120
+| PSPBI | 2048 | 1096 | 1120
+| PSPI | 2048 | 1092 | 1120
+| PSPR | 2048 | 1091 | 1120
+| PSSYM | 3072 | 2519 | 2000
+| PSTR | 2048 | 1088 | 1120
+| PSTRB | 2048 | 1087 | 1120
+| PSTRBI | 2048 | 1093 | 1120
+| PSTRI | 2048 | 1089 | 1120
+| PSZAP | 2048 | 1089 | 1120
+| QUME10 | 2048 | 52 | 80
+| QUME12 | 2048 | 52 | 80
+| QUMEPROP | 2048 | 1076 | 320
+| X24EC10 | 2048 | 52 | 80
+| X24EC17 | 2048 | 52 | 80
+| X24EE12 | 2048 | 52 | 80
+| X24EPRO | 2048 | 1076 | 320
+| XBOPS | 2048 | 1094 | 400
+| XBOPSBIO | 3072 | 2150 | 640
+| XBOPSBO | 3072 | 2149 | 640
+| XBOPSIO | 3072 | 2149 | 640
+| XBOPSO | 3072 | 2148 | 640
+| XCP125O | 2048 | 1125 | 400
+| XCP14 | 2048 | 1093 | 400
+| XEL12 | 2048 | 1095 | 400
+| XEL12BO | 3072 | 2150 | 640
+| XEL12O | 3072 | 2149 | 640
+| XKO10 | 2048 | 1096 | 400
+| XKO10B | 2048 | 1097 | 400
+| XKO12 | 2048 | 1096 | 400
+| XKO12B | 2048 | 1097 | 400
+| XKO14 | 2048 | 1096 | 400
+| XKO6 | 2048 | 1095 | 400
+| XKO8 | 2048 | 1095 | 400
+| XKO8B | 2048 | 1096 | 400
+| XLG10BO | 3072 | 2157 | 640
+| XLG10O | 3072 | 2156 | 640
+| XLG12 | 2048 | 1102 | 400
+| XLG12BO | 3072 | 2157 | 640
+| XLG12O | 3072 | 2156 | 640
+| XLG15BO | 3072 | 2157 | 640
+| XLG15O | 3072 | 2156 | 640
+| XMA12BO | 3072 | 2151 | 640
+| XMA12O | 3072 | 2150 | 640
+| XOA10 | 2048 | 1094 | 400
+| XOB10 | 2048 | 1094 | 400
+| XSC10 | 2048 | 1097 | 400
+| XSP10 | 2048 | 1099 | 400
+| XSP10BO | 3072 | 2154 | 640
+| XSP10O | 3072 | 2153 | 640
+| XTI10 | 2048 | 1095 | 400
+| XTI10B | 2048 | 1096 | 400
+| XTI10BIO | 3072 | 2151 | 640
+| XTI10BO | 3072 | 2150 | 640
+| XTI10I | 2048 | 1096 | 400
+| XTI10IO | 3072 | 2150 | 640
+| XTI10O | 3072 | 2149 | 640
+| XTI12BO | 3072 | 2150 | 640
+| XTI12IO | 3072 | 2150 | 640
+| XTI12O | 3072 | 2149 | 640
+| XTJ10BO | 3072 | 2151 | 640
+| XTJ10O | 3072 | 2150 | 640
+| XTRPS | 2048 | 1095 | 400
+| XTRPSBO | 3072 | 2150 | 640
+| XTRPSO | 3072 | 2149 | 640
+| XVI10BO | 3072 | 2152 | 640
+| XVI10O | 3072 | 2151 | 640
+| XVI12 | 2048 | 1097 | 400
+| XVI12BO | 3072 | 2152 | 640
+| XVI12O | 3072 | 2151 | 640
 
 The code currently begins by allocating 2048 bytes and then increases the block, if necessary, by multiples of 1024. The above suggests that this should work all right in almost all cases. It appears that realloc() could be used to shrink each the cop\_font instance to the actual size needed, freeing the additional space, in which case starting at 3072 would be fastest for all of the fonts listed above, whether used by Open Watcom or not, since no expansion would be needed.
 
