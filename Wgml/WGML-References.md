@@ -8,8 +8,4 @@
 <span id=reference3></span>
 
 [Waterloo SCRIPT](https://github.com/open-watcom/open-watcom-v2/blob/master/docs/gml/manuals/script-tso.txt) - Waterloo SCRIPT Version 88.1 (87DEC11) Reference Manual
-<span id=reference4></span>
-
-[Waterloo SCRIPT](http://ftp.uga.edu/pub/doc/ids) - old Waterloo archive for wgml/gendev related items
-
 
