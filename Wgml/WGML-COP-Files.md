@@ -190,7 +190,8 @@ There are some differences between version 3.33 and version 4.1. This section pr
 
 The order in which items appear in a binary device file does not depend on the order in which the various components of the encoded block appear in the source file. It does not matter if the order in the source file is fixed or if it can vary.
 
-The order shown for all fields of all structs shown is the only order in which those fields appear. All of these fields are required in the sense that, if they are not present, the file contains a clear indicator that they are not present, which is to say that all fields are present, if only vistigially. This is the reason that a file error or premature end-of-file while reading a binary device file is the same as an error in the format: the format requires that all fields be present, if only vistigially, so their complete absence is a formatting error.
+The order shown for all fields of all structs shown is the only order in which those fields appear. All of these fields are required in the sense that, if they are not present, the file contains a clear indicator that they are not present, which is to say that all fields are present, if only vistigially. This is the reason that a file error or premature end-of-file while reading a binary device file is the same as an error in the format: the format requires that all fields be present, if only vistigially,
+so their complete absence is a formatting error.
 
 ### Common Semantic Elements
 
@@ -223,11 +224,13 @@ The basic tool in analyzing the binary device file format was a small set of tes
 
 Attributes with character or string values were located in the binary device file by providing them with a known value in the source file and looking for it in the binary device file, and then changing it in the source file to confirm that the value found in the binary device file also changed.
 
-Attributes with numeric values were located using the decimal equivalents of such values as "0x1111", "0x2222" and so on for 16-bit integers and "0x11111111", "0x22222222" and so on for 32-bit integers (note that each attribute was given a distinct value) and then looking for those values in the binary file. Once the location were found, since I am using a x86 processor which stores integers in "little-endian" format, values such as "0x1122" or "0x11223344" were used to confirm that they are, in fact, stored as integers and not just as arrays of bytes.
+Attributes with numeric values were located using the decimal equivalents of such values as "0x1111", "0x2222" and so on for 16-bit integers and "0x11111111", "0x22222222" and so on for 32-bit integers (note that each attribute was given a distinct value) and then looking for those values in the binary file. Once the location were found, since I am using a x86 processor which stores integers in "little-endian" format, values such as "0x1122" or "0x11223344" were used to confirm that they are, in fact, stor
+ed as integers and not just as arrays of bytes.
 
 The remaining unsigned integers are produced by gendev all on its own, so it is not possible to be certain that they are, in fact, unsigned integers. It is, perhaps, a personal bias that I identify these as integers rather than as arrays of bytes. Unless a big-endian version of one or more binary device files appears, it will never be possible to be certain that these identifications are correct.
 
-As each major type of binary device file was analyzed, the corresponding test file was reworked to form a set of test files which could be used with wgml to determine which [CodeBlocks](WGML-Device-Functions#The-CodeBlock-Structure) are invoked at what points in creating the output file. This was used to determine, for those [:INIT blocks](WGML-Driver-File-Blocks#The-INIT-Block) which produce multiple CodeBlocks, the order in which the CodeBlocks are invoked. This led to the interesting discovery that they are invoked by wgml 4.0 in the order given in the source, and that the CodeBlocks encoding :FONTVALUE blocks are invoked multiple times, which, insofar as the struct used for parsing is concerned, meant that each CodeBlock had to be identified as encoding a :VALUE block or a :FONTVALUE block as well as having their order preserved. I expect this sort of investigation to be very helpful when the time comes to produce the output side of wgml.
+As each major type of binary device file was analyzed, the corresponding test file was reworked to form a set of test files which could be used with wgml to determine which [CodeBlocks](WGML-Device-Functions#The-CodeBlock-Structure) are invoked at what points in creating the output file. This was used to determine, for those [:INIT blocks](WGML-Driver-File-Blocks#The-INIT-Block) which produce multiple CodeBlocks, the order in which the CodeBlocks are invoked. This led to the interesting discovery that they
+ are invoked by wgml 4.0 in the order given in the source, and that the CodeBlocks encoding :FONTVALUE blocks are invoked multiple times, which, insofar as the struct used for parsing is concerned, meant that each CodeBlock had to be identified as encoding a :VALUE block or a :FONTVALUE block as well as having their order preserved. I expect this sort of investigation to be very helpful when the time comes to produce the output side of wgml.
 
 Device Library File Formats
 ---------------------------
@@ -371,7 +374,8 @@ The page [Directory File Format](WGML-Directory-File-Format) should be consulted
 
 ### Device Library Member Files
 
-The entire point of a device library is to provide files encoding information used by wgml to format a document for a particular device. The term used for all such files up to this section has been "binary device file". However, now that the directory file has been examined, the term "binary member file" will be used to refer to any of the three remaining types of binary device file. Thus, up to this point, the terms "directory file" and "binary member file" refer to the two main varieties of binary device files.
+The entire point of a device library is to provide files encoding information used by wgml to format a document for a particular device. The term used for all such files up to this section has been "binary device file". However, now that the directory file has been examined, the term "binary member file" will be used to refer to any of the three remaining types of binary device file. Thus, up to this point, the terms "directory file" and "binary member file" refer to the two main varieties of binary device
+ files.
 
 The three types of binary member files, each corresponding to a particular source code block, are:
 
@@ -379,7 +383,8 @@ The three types of binary member files, each corresponding to a particular sourc
 -   A **driver** file provides code which, when executed, will produce the proper commands to control the device.
 -   A **font** file describes a particular font, usually for use with a specific device or set of devices.
 
-When these terms are used by themselves, they should be understood to refer to the *concepts* rather than any specific file. When **source** or **binary** is prepended, then they should be understood to refer to the source format or to the binary format (respectively). When **file** is appended, then the they should be understood to refer to an actual file containing either the source or the binary data, unless "source" or "binary" is prepended to indicate that the reference is specific. Thus, in this section, a "binary device file" is a binary member file which encodes a :DEVICE block describing the device.
+When these terms are used by themselves, they should be understood to refer to the *concepts* rather than any specific file. When **source** or **binary** is prepended, then they should be understood to refer to the source format or to the binary format (respectively). When **file** is appended, then the they should be understood to refer to an actual file containing either the source or the binary data, unless "source" or "binary" is prepended to indicate that the reference is specific. Thus, in this sect
+ion, a "binary device file" is a binary member file which encodes a :DEVICE block describing the device.
 
 Since both version 3.33 and version 4.1 headers use the same type byte (0x03) for these files, and the directory files use the same types (0x101, 0x201 and 0x401) to identify them, it should come as no surprise that there are very few differences between the two versions. A summary of those differences can be found [here](WGML-Binary-Device-Files#Differences-Between-Versions).
 
@@ -392,9 +397,11 @@ The first item in each binary member file is a three-byte discriminator:
      'D','R','V' for a driver, or
      'F','O','N' for a font>
 
-gendev does check to see that a source file whose defined name already exists in the directory file has the same member name as found for that defined name in the directory file, but whether it checks that the value in the field **DirEntry.type** is consistent with whether the member source file being processed is a device, driver, or font file is not known at this time -- and, even if it did, checking the descriminator of the existing file would appear to be pointless, since that file will be overwritten by a new one based on the block being processed.
+gendev does check to see that a source file whose defined name already exists in the directory file has the same member name as found for that defined name in the directory file, but whether it checks that the value in the field **DirEntry.type** is consistent with whether the member source file being processed is a device, driver, or font file is not known at this time -- and, even if it did, checking the descriminator of the existing file would appear to be pointless, since that file will be overwritten
+by a new one based on the block being processed.
 
-wgml always knows what type of binary member file it is searching for: the only defined name that can correspond to a :DEVICE block is the defined name entered with the DEVICE command line option; the only defined name that can correspond to a :DRIVER block is the one given as the value of the attribute **driver\_name** (which is an attribute found only in a :DEVICE block); and the only defined names that can correspond to :FONT blocks are those given as the values of the various attributes **font** or **fontname** (which attributes are found only in a :DEVICE block).
+wgml always knows what type of binary member file it is searching for: the only defined name that can correspond to a :DEVICE block is the defined name entered with the DEVICE command line option; the only defined name that can correspond to a :DRIVER block is the one given as the value of the attribute **driver\_name** (which is an attribute found only in a :DEVICE block); and the only defined names that can correspond to :FONT blocks are those given as the values of the various attributes **font** or **f
+ontname** (which attributes are found only in a :DEVICE block).
 
 The discriminator, then, can be treated as a final sanity check: if it is the value expected, the file is to be processed; if not, an error is to be reported.
 
@@ -428,7 +435,8 @@ This is the :DEVICE block:
 
 [Device File Blocks](WGML-Device-File-Blocks) uses the tags (or "Attributes") to identify the blocks.
 
-The README documents the removal of the :RULE block, which used the tags :RULE and :eRULE and which is no longer allowed, and the changes to the :BOX block (using the tag :DBOX instead of :BOX, which is confusing since :DBOX is a valid tag used in :DRIVER blocks), but the presence of the :PAGEOFFSET block, :INTRANS block, and :OUTTRANS block is not documented in either the [WGML 4 Reference](WGML-References#reference1) or in the wgml 3.33 README as possible blocks inside a :DEVICE block; instead, they were discovered by examining existing source files containing :DEVICE blocks. The structure of the :INTRANS block and of the :OUTTRANS block are documented as part of the :FONT block. The :PAGEOFFSET block is not documented at all (except for an error message for a missing :ePAGEOFFSET tag).
+The README documents the removal of the :RULE block, which used the tags :RULE and :eRULE and which is no longer allowed, and the changes to the :BOX block (using the tag :DBOX instead of :BOX, which is confusing since :DBOX is a valid tag used in :DRIVER blocks), but the presence of the :PAGEOFFSET block, :INTRANS block, and :OUTTRANS block is not documented in either the [WGML 4 Reference](WGML-References#reference1) or in the wgml 3.33 README as possible blocks inside a :DEVICE block; instead, they were
+ discovered by examining existing source files containing :DEVICE blocks. The structure of the :INTRANS block and of the :OUTTRANS block are documented as part of the :FONT block. The :PAGEOFFSET block is not documented at all (except for an error message for a missing :ePAGEOFFSET tag).
 
 These included blocks are required (the error triggered by each if absent is also shown):
 
@@ -634,7 +642,8 @@ Here is the overall format of the binary device file, starting with the first by
 
 The field **next\_codeblock** requires some explanation. This is the same sort of value found in the fields **pauses.start\_pause**, **pauses.document\_pause**, **pauses.docpage\_pause**, **pauses.devpage\_pause**, and **devicefont.devicefonts\[\].font\_pause**: it is the sum of the values of all fields **functions.codeblocks\[\].count**.
 
-Now that it is known that the compiled code in field **CodeBlock.function** is, on its highest level, a linked list with a termination indicator, so that the length of the field is not needed to interpret it, a possible use for the field **next\_codeblock** appears: perhaps wgml is using it to allocate a block of memory, copying the **CodeBlock.function** fields into it in order, and then using the values in the fields **pauses.start\_pause**, **pauses.document\_pause**, **pauses.docpage\_pause**, **pauses.devpage\_pause**, and **devicefont.devicefonts\[\].font\_pause** as offsets into this block.
+Now that it is known that the compiled code in field **CodeBlock.function** is, on its highest level, a linked list with a termination indicator, so that the length of the field is not needed to interpret it, a possible use for the field **next\_codeblock** appears: perhaps wgml is using it to allocate a block of memory, copying the **CodeBlock.function** fields into it in order, and then using the values in the fields **pauses.start\_pause**, **pauses.document\_pause**, **pauses.docpage\_pause**, **pauses
+.devpage\_pause**, and **devicefont.devicefonts\[\].font\_pause** as offsets into this block.
 
 This structure has these properties:
 
@@ -646,38 +655,41 @@ This structure has these properties:
 
 This table shows the number of bytes allocated for the cop\_device object, the number of bytes actually used, and the size of each binary device file in the Open Watcom repository development branch:
 
-    Device File:   Allocated   Used    File Size
-    HELP         2048             530    560
-    PS       4096            3324   2480
-    TASA         2048             530    560
-    TERM         2048             686    720
-    WHELP        2048             531    560
+| Device File | Allocated | Used | File Size |
+| ----------- | --------- | ---- | --------- |
+| HELP | 2048 | 530 | 560
+| PS | 4096 | 3324 | 2480
+| TASA | 2048 | 530 | 560
+| TERM | 2048 | 686 | 720
+| WHELP | 2048 | 531 | 560
 
 This table shows the number of bytes allocated for the cop\_device object, the number of bytes actually used, and the size of each binary device file produced by gendev 4.1 from the source files provided in the [WGML 3.33 Update](WGML-References#reference2):
 
-    Device File:   Allocated   Used    File Size
-    ASA             2048             529    560
-    DIA630          2048             579    640
-    ELQ850DR        2048             829    880
-    ELQ805LQ        2048             808    800
-    HPFAXSYS        2048            1798   1600
-    HPLASER        11264           10333   8160
-    HPLASRII       13312           12424   9760
-    HPLASRPL       11264           10568   8320
-    HPLPLEGL       11264           10566   8320
-    MLT             2048             559    640
-    MLTEXP          2048             576    640
-    PCGRAPH         2048             609    640
-    PCMATRIX        2048             571    640
-    PROX24E         2048             732    800
-    PS              4096            3268   2480
-    QUME            2048             634    640
-    TASA            2048             530    560
-    TERM            2048             686    720
-    TTY             2048             529    560
-    X2700           2048             853    880
+| Device File | Allocated | Used | File Size |
+| ----------- | --------- | ---- | --------- |
+| ASA | 2048 | 529 | 560
+| DIA630 | 2048 | 579 | 640
+| ELQ850DR | 2048 | 829 | 880
+| ELQ805LQ | 2048 | 808 | 800
+| HPFAXSYS | 2048 | 1798 | 1600
+| HPLASER | 11264 | 10333 | 8160
+| HPLASRII | 13312 | 12424 | 9760
+| HPLASRPL | 11264 | 10568 | 8320
+| HPLPLEGL | 11264 | 10566 | 8320
+| MLT | 2048 | 559 | 640
+| MLTEXP | 2048 | 576 | 640
+| PCGRAPH | 2048 | 609 | 640
+| PCMATRIX | 2048 | 571 | 640
+| PROX24E | 2048 | 732 | 800
+| PS | 4096 | 3268 | 2480
+| QUME | 2048 | 634 | 640
+| TASA | 2048 | 530 | 560
+| TERM | 2048 | 686 | 720
+| TTY | 2048 | 529 | 560
+| X2700 | 2048 | 853 | 880
 
-The code currently begins by allocating 2048 bytes and then increases the block, if necessary, by multiples of 1024. The above suggests that an initial value of 1024 and an increase of 3072 (for PS) would work as well (or better, since PS would then require only one reallocation) for the devices actually in use. However, it appears that realloc() could be used to shrink each the cop\_device instance to the actual size needed, freeing the additional space, in which case starting at 4096 would be fastest for the devices used by Open Watcom since, for those devices, no expansion would be needed.
+The code currently begins by allocating 2048 bytes and then increases the block, if necessary, by multiples of 1024. The above suggests that an initial value of 1024 and an increase of 3072 (for PS) would work as well (or better, since PS would then require only one reallocation) for the devices actually in use. However, it appears that realloc() could be used to shrink each the cop\_device instance to the actual size needed, freeing the additional space, in which case starting at 4096 would be fastest for
+ the devices used by Open Watcom since, for those devices, no expansion would be needed.
 
 #### Driver File Format
 
@@ -922,7 +934,8 @@ This table shows the number of bytes allocated for the cop\_driver object, the n
     X24EDRV        2048            1478    2560
     X2700DRV       2048            1963    2640
 
-The code currently begins by allocating 2048 bytes and then increases the block, if necessary, by multiples of 1024. The above suggests that an initial value of 3072 (for WHLPDRV) and an increase of 5120 (for PS) would work well for the drivers actually in use. However, it appears that realloc() could be used to shrink each the cop\_driver instance to the actual size needed, freeing the additional space, in which case starting at 8192 would be fastest for all of the drivers listed above, whether used by Open Watcom or not, since no expansion would be needed.
+The code currently begins by allocating 2048 bytes and then increases the block, if necessary, by multiples of 1024. The above suggests that an initial value of 3072 (for WHLPDRV) and an increase of 5120 (for PS) would work well for the drivers actually in use. However, it appears that realloc() could be used to shrink each the cop\_driver instance to the actual size needed, freeing the additional space, in which case starting at 8192 would be fastest for all of the drivers listed above, whether used by Op
+en Watcom or not, since no expansion would be needed.
 
 #### Font File Format
 
