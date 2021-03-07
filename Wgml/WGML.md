@@ -70,7 +70,7 @@ Preliminary Notes
 
 ### Existing Documentation
 
-The oldest documentation I have found for wgml/gendev was located <http://ftp.uga.edu/pub/doc/ids>. The document [Waterloo SCRIPT](WGML-References#reference3) is the only documentation of most of the control words supported (or not) by wgml. This is for version 88.1, which is dated "87DEC11".
+The oldest documentation I have found for wgml/gendev were located at <http://ftp.uga.edu/pub/doc/ids> (not available anymore). The document [Waterloo SCRIPT](WGML-References#reference3) is the only documentation of most of the control words supported (or not) by wgml. This is for version 88.1, which is dated "87DEC11".
 
 The other files in that directory with names beginning with "script" document the state of wgml, including how to use various printers, in 1988. While interesting historically, they are not of much (if any) use in understanding and recreating the source for wgml 4.0 and gendev 4.1.
 
