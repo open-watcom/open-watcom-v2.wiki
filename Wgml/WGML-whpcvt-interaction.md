@@ -110,7 +110,7 @@ Topic text may follow immediately, or a topic section.
 - <_text_> is any arbitrary text which represents the definition link.
 
 ## WHP_TOPIC ( Topic Section )
-- **Location**: column 0
+- **Location**: column 0, no following text
 - **Format**: **WHP_TOPIC**<_ctx_name_>[**WHP_TOPIC**<_order_nun_>]
 - <_ctx_name_> name of new topic section.
 - <_order_num_> can be 0 or greater.
