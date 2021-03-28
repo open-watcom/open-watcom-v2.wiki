@@ -212,9 +212,10 @@ Useful for RTF, when boxing and other wierd stuff require a paragraph reset to g
 
 ## WHP_BMP ( Bitmap Picture )
 - **Location**: in text lines
-- **Format**: **WHP_BMP**[**i**|**l**|**r**|**c**]**WHP_BMP**<_file_>**WHP_BMP**
-- '**i**' is for inline, '**l**' for left, '**r**' for right, and '**c**' for centered.
-- <_file_> is the name of the bitmap file.
+- **Format**: **WHP_BMP**<_alignment_>**WHP_BMP**<_file_>**WHP_BMP**
+
+<_alignment_> is one of ('**i**', '**l**', '**r**', '**c**'). '**i**' is for inline, '**l**' for left, '**r**' for right, and '**c**' for centered.\
+<_file_> is the name of the bitmap file.
 
 ## WHP_FONTSTYLE_START ( Font Style start )
 ## WHP_FONTSTYLE_END ( Font Style end )
