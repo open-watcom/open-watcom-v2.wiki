@@ -86,15 +86,15 @@ The title will not scroll away as the topic is scrolled.
 - **Location**: column 0
 - **Format**: **WHP_CTX_DEF**<_level_>**WHP_CTX_DEF**[**WHP_TOPIC_NOLN**|**WHP_TOPIC_LN**]<_ctx_name_>**WHP_CTX_DEF**<_title_>[**WHP_CTX_DEF**<_browse_list_>[**WHP_CTX_DEF**<_keywords_>]]
 
-<_level_> is the heading level of this topic.
+<**_level_**> is the heading level of this topic.
 This is used for OS/2 IPF help, as well as in RTF and InfoBench "up" buttons.
 Heading levels can be skipped. Valid heading levels are from 0 to 6.\
-<_ctx_name_> is the help topic context name for the topic.
+<**_ctx_name_**> is the help topic context name for the topic.
 Blanks (and other non-variable-like characters) are not allowed in this name.\
-<_title_> is the Title displayed at the top of the Topic. It may be any text.\
-<_keywords_> is a list of search keywords (actually, key word groupings), separated by commas and semi-colons.
+<**_title_**> is the Title displayed at the top of the Topic. It may be any text.\
+<**_keywords_**> is a list of search keywords (actually, key word groupings), separated by commas and semi-colons.
 The <_title_> is usually put in here as well.\
-<_browse_list_> is the name of the browse list that this topic belongs to.
+<**_browse_list_**> is the name of the browse list that this topic belongs to.
 
 Topic text may follow immediately, or a topic section.
 
@@ -102,22 +102,22 @@ Topic text may follow immediately, or a topic section.
 - **Location**: in text lines, not split across lines
 - **Format**: **WHP_HLINK**<_ctx_name_>**WHP_HLINK**<_text_>**WHP_HLINK**
 
-<_ctx_name_> is the help topic context name to which this hyperlink should go.\
-<_text_> is any arbitrary text which represents the hyperlink.
+<**_ctx_name_**> is the help topic context name to which this hyperlink should go.\
+<**_text_**> is any arbitrary text which represents the hyperlink.
 
 ## WHP_DFN ( Definition popup )
 - **Location**: in text lines, not split across lines
 - **Format**: **WHP_DFN**<_ctx_name_>**WHP_DFN**<_text_>**WHP_DFN**
 
-<_ctx_name_> is the help topic context name to which this popup definition should go.\
-<_text_> is any arbitrary text which represents the definition link.
+<**_ctx_name_**> is the help topic context name to which this popup definition should go.\
+<**_text_**> is any arbitrary text which represents the definition link.
 
 ## WHP_TOPIC ( Topic Section )
 - **Location**: column 0, no following text
 - **Format**: **WHP_TOPIC**<_ctx_name_>[**WHP_TOPIC**<_order_nun_>]
 
-<_ctx_name_> name of new topic section.\
-<_order_num_> can be 0 or greater.
+<**_ctx_name_**> name of new topic section.\
+<**_order_num_**> can be 0 or greater.
 
 Defines a new topic section.
 If no <_order_num_> is provided, then this section is placed as the next unordered topic.
@@ -142,9 +142,10 @@ Ends an unordered list.
 - **Location**: column 0, no following text
 - **Format**: **WHP_OLIST_START**[**c**]
 
-Starts an ordered and numbered list.
 '**c**' is optional, and indicates a compact list (no spaces between list items).
 Otherwise, spacing is as indicated in the definition.
+
+Starts an ordered and numbered list.
 
 ## WHP_OLIST_END ( Order List End )
 - **Location**: column 0, no following text
@@ -156,9 +157,10 @@ Ends an ordered list.
 - **Location**: column 0, no following text
 - **Format**: **WHP_SLIST_START**[**c**]
 
-Starts a simple list (no bullets).
 '**c**' is optional, and indicates a compact list (no spaces between list items).
 Otherwise, spacing is as indicated in the definition.
+
+Starts a simple list (no bullets).
 
 ## WHP_SLIST_END ( Simple list End )
 - **Location**: column 0, no following text
@@ -189,7 +191,7 @@ There is nothing closer for defined terms since font styling and other effects c
 - **Location**: column 0
 - **Format**: **WHP_DLIST_DESC**<_description_>
 
-<_description_> Definition Description Text
+<**_description_**> Definition Description Text
 
 Starts a definition description.
 
@@ -197,7 +199,7 @@ Starts a definition description.
 - **Location**: column 0
 - **Format**: **WHP_LIST_ITEM**<_list_item_>
 
-<_list_item_> List Item Text
+<**_list_item_**> List Item Text
 
 Item for a unordered, ordered or simple list.
 All list types can be nested arbitrarily.
@@ -206,7 +208,7 @@ All list types can be nested arbitrarily.
 - **Location**: in text lines, or on their own lines
 - **Format**: **WHP_CTX_KW**<_keyword_>**WHP_CTX_KW**
 
-<_keyword_> is added to the list of keywords for the current topic.
+<**_keyword_**> is added to the list of keywords for the current topic.
 If a line is defined containing only keywords, it does not generate a blank line.
 
 ## WHP_PAR_RESET ( Paragraph Reset )
@@ -220,15 +222,15 @@ Useful for RTF, when boxing and other wierd stuff require a paragraph reset to g
 - **Location**: in text lines
 - **Format**: **WHP_BMP**<_alignment_>**WHP_BMP**<_file_>**WHP_BMP**
 
-<_alignment_> is one of ('**i**', '**l**', '**r**', '**c**'). '**i**' is for inline, '**l**' for left, '**r**' for right, and '**c**' for centered.\
-<_file_> is the name of the bitmap file.
+<**_alignment_**> is one of ('**i**', '**l**', '**r**', '**c**'). '**i**' is for inline, '**l**' for left, '**r**' for right, and '**c**' for centered.\
+<**_file_**> is the name of the bitmap file.
 
 ## WHP_FONTSTYLE_START ( Font Style start )
 ## WHP_FONTSTYLE_END ( Font Style end )
 - **Location**: in text lines
 - **Format**: **WHP_FONTSTYLE_START**<_font_styles_>**WHP_FONTSTYLE_START** ... **WHP_FONTSTYLE_END**
 
-<_font_styles_> is any combination of the following characters: **b** (bold), **i** (italic), **u** (underline), **s** (underscore).
+<**_font_styles_**> is any combination of the following characters: **b** (bold), **i** (italic), **u** (underline), **s** (underscore).
 
 The ending **WHP_FONTSTYLE_END** restores the font to plain with no styles.
 Hence, font stylings do NOT nest (this is due to the stupidity of OS/2 IPF).
@@ -237,8 +239,8 @@ Hence, font stylings do NOT nest (this is due to the stupidity of OS/2 IPF).
 - **Location**: in text lines
 - **Format**: **WHP_FONTTYPE**<_facename_>**WHP_FONTTYPE**<_point_size_>**WHP_FONTTYPE**
 
-<_facename_> valid are recognized by the following subwords: Courier, Helv, Roman, Tmns, Symbol.\
-<_point_size_> common are: 8, 10, 12, 14, 18, 24.
+<**_facename_**> valid are recognized by the following subwords: Courier, Helv, Roman, Tmns, Symbol.\
+<**_point_size_**> common are: 8, 10, 12, 14, 18, 24.
 
 Setup new Font Type.
 The Windows default is Helv 10.
@@ -259,8 +261,8 @@ Turns box mode off.
 - **Location**: column 0
 - **Format 1**: **WHP_TABXMP**<_tab_char_>[ <_stops_>]*
 
-<_tab_char_> TAB character used\
-<_stops_> TAB stop positions used
+<**_tab_char_**> TAB character used\
+<**_stops_**> TAB stop positions used
 
 Setups up a tabbed example.
 
@@ -273,9 +275,9 @@ Ends a tabbed example.
 - **Location**: in text lines, not split across lines
 - **Format**: **WHP_FLINK**<_file_name_>**WHP_FLINK**<_topic_title_>**WHP_FLINK**<_text_>**WHP_FLINK**
 
-<_file_name_> is the name of help file to jump to.\
-<_topic_title_> is the help topic name to which this hyperlink should go.\
-<_text_> is any arbitrary text which represents the hyperlink.
+<**_file_name_**> is the name of help file to jump to.\
+<**_topic_title_**> is the help topic name to which this hyperlink should go.\
+<**_text_**> is any arbitrary text which represents the hyperlink.
 
 ## WHP_SPACE_NOBREAK ( Hard space )
 - **Location**: in text lines
