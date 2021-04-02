@@ -2,8 +2,7 @@
 - [Building](Build)
 - [Debugging](Debugging)
 - [Notes](Notes)
-- [Open Watcom Documentation (html)](Open-Watcom-Documentation-(html))
-- [Open Watcom Documentation (PDF)](Open-Watcom-Documentation-(PDF))
+- [Open Watcom Documentation](Open-Watcom-Documentation)
 - [Source Code Style Guidelines](Source-Code-Style-Guidelines)
 <details><summary>C++</summary>
 
