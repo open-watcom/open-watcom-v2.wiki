@@ -29,5 +29,7 @@
     + Open Watcom Developer's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/devguide.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/devguide.pdf) )
     + Watcom Script/GML Tutorial and Reference Manual ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) )
     + Code Generator ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/cgdoc.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/cgdoc.pdf) )
-    + Debugger ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/wddoc.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/wddoc.pdf) )
+    + Dwarf Writer ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/dwdoc.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/dwdoc.pdf) )
+    + Debugger Developers Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/wddoc.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/wddoc.pdf) )
+    + Windows Programming Interface WPI ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/wpidoc.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/wpidoc.pdf) )
     + Open Watcom STL ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/owstl.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/owstl.pdf) )
