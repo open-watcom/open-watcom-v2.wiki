@@ -11,9 +11,9 @@
 
 * FORTRAN Documentation
     + Open Watcom FORTRAN 77 Getting Started ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/f_readme.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/f_readme.pdf) )
-    + Open Watcom FORTRAN 77 Graphics Library Reference ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/f77graph.html) or       [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/f77graph.pdf) )
     + Open Watcom FORTRAN 77 Language Reference ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/f77lr.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/f77lr.pdf) )
     + Open Watcom FORTRAN 77 Programmer's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/fpguide.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/fpguide.pdf) )
+    + Open Watcom FORTRAN 77 Graphics Library Reference ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/f77graph.html) or       [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/f77graph.pdf) )
     + Open Watcom FORTRAN 77 Tools User's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/ftools.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/ftools.pdf) )
     + Open Watcom FORTRAN 77 User's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/fuguide.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/fuguide.pdf) )
     + Open Watcom FORTRAN 77 Diagnostic Messages ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/wfcerrs.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/wfcerrs.pdf) )
