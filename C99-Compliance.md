@@ -49,9 +49,9 @@ When and if other C99 features will be added depends purely on how much effort c
 | empty macro arguments | yes ||
 | new structure type compatibility rules (tag compatibility) | ??? ||
 | additional predefined macro names | ??? ||
-| _Pragma preprocessing operator | yes ||
+| \_Pragma preprocessing operator | yes ||
 | standard pragmas | ??? ||
-| __func__ predefined identifier | yes ||
+| \_\_func\_\_ predefined identifier | yes ||
 | va_copy macro | yes ||
 | additional strftime conversion specifiers | yes ||
 | LIA compatibility annex | ??? ||
