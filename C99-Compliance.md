@@ -6,17 +6,55 @@ When and if other C99 features will be added depends purely on how much effort c
 
 | Feature | Support | Notes |
 | ---------------------------------- | ----- | -------------------------------------------------------------------------------- |
-| restricted character set support via digraphs and <iso646.h> (originally specified in AMD1) | - | digraphs not fully :> is used as OW operator |
-| wide character library support in <wchar.h> and <wctype.h> (originally specified in AMD1) | yes |  |
-| restricted pointers | yes |  |
-| more precise aliasing rules via effective type | - |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| restricted character set support via digraphs | partialy | not fully :> is used as OW operator |
+| restricted character set support via <iso646.h> | yes ||
+| wide character library support in <wchar.h> and <wctype.h> | yes ||
+| restricted pointers | yes | with -za99 option |
+| more precise aliasing rules via effective type | no ||
+| variable length arrays | no ||
+| flexible array members | no ||
+| static and type qualifiers in parameter array declarators | no ||
+| complex (and imaginary) support | yes | including <complex.h> |
+| type-generic math macros in <tgmath.h> | no ||
+| the long long int type and library functions | yes ||
+| increased minimum translation limits | yes | generally no fixed limits in compiler |
+| additional floating-point characteristics in <float.h> | yes ||
+| remove implicit int | yes | diagnosed via W304, W305 |
+| reliable integer division | no ||
+| universal character names (\u and \U) | no ||
+| extended identifiers | yes | all characters of an identifier are significant |
+| hexadecimal floating-point constants and %a and %A printf/scanf conversion specifiers | yes ||
+| compound literals | no ||
+| designated initializers | yes ||
+| // comments | yes ||
+| extended integer types and library functions in <inttypes.h> and <stdint.h> | yes ||
+| remove implicit function declaration | yes | 	diagnosed via W131 |
+| preprocessor arithmetic done in intmax_t/uintmax_t | yes | by -za99 option |
+| mixed declarations and code | yes ||
+| new block scopes for selection and iteration statements | no ||
+| integer constant type rules | ??? ||
+| integer promotion rules | ??? ||
+| macros with a variable number of arguments | yes ||
+| the vscanf family of functions in <stdio.h> and <wchar.h> | yes ||
+| additional math library functions in <math.h> | partial ||
+| treatment of error conditions by math library functions (math_errhandling) | ??? ||
+| floating-point environment access in <fenv.h> | yes ||
+| trailing comma allowed in enum declaration | yes ||
+| %lf conversion specifier allowed in printf | no ||
+| inline functions | yes ||
+| boolean type _Bool and <stdbool.h> | yes ||
+| empty macro arguments | yes ||
+| new structure type compatibility rules (tag compatibility) | ??? ||
+| additional predefined macro names | ??? ||
+| _Pragma preprocessing operator | yes ||
+| standard pragmas | ??? ||
+| __func__ predefined identifier | yes ||
+| va_copy macro | yes ||
+| additional strftime conversion specifiers | yes ||
+| LIA compatibility annex | ??? ||
+| deprecate ungetc at the beginning of a binary file | ??? ||
+| remove deprecation of aliased array parameters | ??? ||
+| conversion of array to pointer not limited to lvalues | ??? ||
+| relaxed constraints on aggregate and union initialization | yes | by -aa option |
+| relaxed restrictions on portable header names | yes ||
+| return without expression not permitted in function that returns a value (and vice versa) | yes | diagnosed via W107, E1051, E1096 |
