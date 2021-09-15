@@ -12,21 +12,21 @@ When and if other C99 features will be added depends purely on how much effort c
 | wide character library support in <wchar.h> and <wctype.h> | yes ||
 | restricted pointers | yes | with -za99 option |
 | more precise aliasing rules via effective type | ??? ||
-| variable length arrays | no ||
-| flexible array members | no ||
-| static and type qualifiers in parameter array declarators | no ||
+| variable length arrays | - ||
+| flexible array members | - ||
+| static and type qualifiers in parameter array declarators | - ||
 | complex and imaginary support | yes | including <complex.h> |
-| type-generic math macros in <tgmath.h> | no ||
+| type-generic math macros in <tgmath.h> | - ||
 | the long long int type and library functions | yes ||
 | increased minimum translation limits | yes | generally no fixed limits in compiler |
 | additional floating-point characteristics in <float.h> | yes ||
 | remove implicit int | yes | diagnosed via W304, W305 |
 | reliable integer division | ??? ||
-| universal character names (\u and \U) | no ||
+| universal character names (\u and \U) | - ||
 | extended identifiers | yes | all characters of an identifier are significant |
 | hexadecimal floating-point constants | yes ||
 | %a and %A printf/scanf conversion specifiers | yes ||
-| compound literals | no ||
+| compound literals | - ||
 | designated initializers | yes ||
 | // comments | yes ||
 | extended integer types and library functions | yes | include <inttypes.h> and <stdint.h> |
@@ -60,3 +60,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | relaxed constraints on aggregate and union initialization | yes | by -aa option |
 | relaxed restrictions on portable header names | yes ||
 | return without expression not permitted in function that returns a value (and vice versa) | yes | diagnosed via W107, E1051, E1096 |
+
+`-` means not yet implemented
+
+`???` means unclear
