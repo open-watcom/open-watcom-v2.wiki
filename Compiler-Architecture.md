@@ -12,10 +12,10 @@ Contrary to what many people belive, the Watcom back end was never x86 specific,
 Contents
 --------
 
-*   [1 C Front End](C_Front_End)
-*   [2 C++ Front End](#C.2B.2B_Front_End)
-*   [3 Fortran Front End](#Fortran_Front_End)
-*   [4 Code Generator](#Code_Generator)
+*   [1 C Front End](#c-front-end)
+*   [2 C++ Front End](#c-front-end-1)
+*   [3 Fortran Front End](#fortran-front-end)
+*   [4 Code Generator](#code-generator)
 
 ### C Front End
 
