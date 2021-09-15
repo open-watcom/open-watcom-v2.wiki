@@ -32,7 +32,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | designated initializers | yes ||
 | // comments | yes ||
 | extended integer types and library functions | yes | include <inttypes.h> and <stdint.h> |
-| preprocessor arithmetic done in intmax_t/uintmax_t | yes | by -za99 option |
+| preprocessor arithmetic done in intmax_t/uintmax_t | yes | with -za99 option |
 | mixed declarations and code | yes ||
 | new block scopes for selection and iteration statements | ??? ||
 | integer constant type rules | ??? ||
@@ -45,7 +45,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | trailing comma allowed in enum declaration | yes ||
 | %lf conversion specifier allowed in printf | ??? ||
 | inline functions | yes ||
-| boolean type _Bool | yes | by -za99 option |
+| boolean type _Bool | yes | with -za99 option |
 | <stdbool.h> header file | yes ||
 | empty macro arguments | yes ||
 | new structure type compatibility rules (tag compatibility) | ??? ||
@@ -59,7 +59,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | deprecate ungetc at the beginning of a binary file | ??? ||
 | remove deprecation of aliased array parameters | ??? ||
 | conversion of array to pointer not limited to lvalues | ??? ||
-| relaxed constraints on aggregate and union initialization | yes | by -aa option |
+| relaxed constraints on aggregate and union initialization | yes | with -aa option |
 | relaxed restrictions on portable header names | yes ||
 
 `-` means not yet implemented
