@@ -1,13 +1,9 @@
 Compiler Architecture
 =====================
 
-### From Open Watcom
-
-Jump to: [navigation](#column-one), [search](#searchInput)
-
 The architecture of Open Watcom compilers is not unusual. Like many other compilers, the compilers are separated into a language-specific front end and an architecture-specific back end. They are often referred to in shorthand; for instance cfe is the C Front End, and cg is the Code Generator or back end.
 
-Unlike some other compilers, however, Open Watcom does not separate the front and back ends into separate executables that communicate through intermediate files. There also isn't a formalized intermediate language that would be used for this purpose. Instead, the back end is structured as a library with callable [public interface](https://web.archive.org/web/20130524165509/http://www.openwatcom.org/ftp/devel/docs/cgdoc.html "http://www.openwatcom.org/ftp/devel/docs/cgdoc.html").
+Unlike some other compilers, however, Open Watcom does not separate the front and back ends into separate executables that communicate through intermediate files. There also isn't a formalized intermediate language that would be used for this purpose. Instead, the back end is structured as a library with callable public interface ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/cgdoc.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/cgdoc.pdf) )
 
 Currently there are three front ends available: C, C++, F77. There is no reason why other languages could not be supported, such as Pascal or Ada. Around 1996, Watcom worked on a Java compiler using the same technology. The F77 front end is very old, with a lineage going back to the 1970s. The C compiler originated in the early 1980s and like the F77 front end, it was originally written in a language called WSL (Watcom Systems Language) and later converted into C. The C++ front end is far more modern and better written and was initially developed around 1991.
 
@@ -20,10 +16,6 @@ Contents
 *   [2 C++ Front End](#C.2B.2B_Front_End)
 *   [3 Fortran Front End](#Fortran_Front_End)
 *   [4 Code Generator](#Code_Generator)
-
-if (window.showTocToggle) { var tocShowText = "show"; var tocHideText = "hide"; showTocToggle(); }
-
-\[[edit](/web/20130524165509/http://openwatcom.org/index.php?title=Compiler_Architecture&action=edit&section=1 "Edit section: C Front End")\]
 
 ### C Front End
 
@@ -43,21 +35,15 @@ Once all code is parsed, checked for errors, and found acceptable, the back end 
 
 There is relatively very little architecture-specific code in the cfe. The largest portion of it is support for auxiliary pragmas and x86-specific extensions (near/far/huge pointers, based pointers, etc.). Inline assembly is processed separately by libraries in the wasm directory (for x86) and as directory (for other platforms). The inline assembly support is shared by all front ends.
 
-\[[edit](/web/20130524165509/http://openwatcom.org/index.php?title=Compiler_Architecture&action=edit&section=2 "Edit section: C++ Front End")\]
-
 ### C++ Front End
 
 To be written by people who know something about it.
-
-\[[edit](/web/20130524165509/http://openwatcom.org/index.php?title=Compiler_Architecture&action=edit&section=3 "Edit section: Fortran Front End")\]
 
 ### Fortran Front End
 
 Currently only Fortran 77 including some Watcom specific extensions is implemented.
 
 Details soon to come.
-
-\[[edit](/web/20130524165509/http://openwatcom.org/index.php?title=Compiler_Architecture&action=edit&section=4 "Edit section: Code Generator")\]
 
 ### Code Generator
 
