@@ -55,7 +55,7 @@ When and if other C99 features will be added depends purely on how much effort c
 
 `???` means unclear
 
-## Library and C Header file Compliance
+## Library and C Header files Compliance
 
 | Feature | Status | Notes |
 | ---------------------------------- | ----- | -------------------------------------------------------------------------------- |
@@ -65,15 +65,14 @@ When and if other C99 features will be added depends purely on how much effort c
 | the long long int type and library functions | yes ||
 | additional floating-point characteristics in <float.h> | yes ||
 | %a and %A printf/scanf conversion specifiers | yes ||
-| extended integer types and library functions | yes | include <inttypes.h> and <stdint.h> |
-| the vscanf family of functions | yes | include <stdio.h> and <wchar.h> |
+| extended integer types and library functions <inttypes.h> and <stdint.h> | yes ||
+| the vscanf family of functions <stdio.h> and <wchar.h> | yes ||
 | additional math library functions in <math.h> | partial ||
 | floating-point environment access in <fenv.h> | yes ||
 | %lf conversion specifier allowed in printf | ??? ||
 | <stdbool.h> header file | yes ||
 | va_copy macro | yes ||
 | additional strftime conversion specifiers | yes ||
-
 
 `-` means not yet implemented
 
