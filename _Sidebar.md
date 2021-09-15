@@ -1,6 +1,7 @@
 - [Welcome](Home)
 - [Building](Build)
 - [Debugging](Debugging)
+- [Compiler Architecture](Compiler-Architecture)
 - [Compiler and Code Generator Debugging](Compiler-and-Code-Generator-Debugging)
 - [Notes](Notes)
 - [Open Watcom Documentation](Open-Watcom-Documentation)
