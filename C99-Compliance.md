@@ -67,7 +67,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | %a and %A printf/scanf conversion specifiers | yes ||
 | extended integer types and library functions <inttypes.h> and <stdint.h> | yes ||
 | the vscanf family of functions <stdio.h> and <wchar.h> | yes ||
-| additional math library functions in <math.h> | partial ||
+| additional math library functions in <math.h> | partial | need to add missing float and long double versions for some functions |
 | floating-point environment access in <fenv.h> | yes ||
 | %lf conversion specifier allowed in printf | ??? ||
 | <stdbool.h> header file | yes ||
