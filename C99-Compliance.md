@@ -21,6 +21,8 @@ When and if other C99 features will be added depends purely on how much effort c
 | increased minimum translation limits | yes | generally no fixed limits in compiler |
 | additional floating-point characteristics in <float.h> | yes ||
 | remove implicit int | yes | diagnosed via W304, W305 |
+| remove implicit function declaration | yes | 	diagnosed via W131 |
+| return without expression not permitted in function that returns a value (and vice versa) | yes | diagnosed via W107, E1051, E1096 |
 | reliable integer division | ??? ||
 | universal character names (\u and \U) | - ||
 | extended identifiers | yes | all characters of an identifier are significant |
@@ -30,7 +32,6 @@ When and if other C99 features will be added depends purely on how much effort c
 | designated initializers | yes ||
 | // comments | yes ||
 | extended integer types and library functions | yes | include <inttypes.h> and <stdint.h> |
-| remove implicit function declaration | yes | 	diagnosed via W131 |
 | preprocessor arithmetic done in intmax_t/uintmax_t | yes | by -za99 option |
 | mixed declarations and code | yes ||
 | new block scopes for selection and iteration statements | ??? ||
@@ -60,7 +61,6 @@ When and if other C99 features will be added depends purely on how much effort c
 | conversion of array to pointer not limited to lvalues | ??? ||
 | relaxed constraints on aggregate and union initialization | yes | by -aa option |
 | relaxed restrictions on portable header names | yes ||
-| return without expression not permitted in function that returns a value (and vice versa) | yes | diagnosed via W107, E1051, E1096 |
 
 `-` means not yet implemented
 
