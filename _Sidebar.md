@@ -4,6 +4,7 @@
 - [Notes](Notes)
 - [Open Watcom Documentation](Open-Watcom-Documentation)
 - [Source Code Style Guidelines](Source-Code-Style-Guidelines)
+- [C99 Compliance](C99-Compliance)
 - [Open Watcom 1.9 Wiki](https://github.com/open-watcom/owp4v1copy-wikidocs/wiki)
 <details><summary>C++</summary>
 
