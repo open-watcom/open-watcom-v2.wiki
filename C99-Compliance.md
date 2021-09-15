@@ -11,7 +11,6 @@ When and if other C99 features will be added depends purely on how much effort c
 | restricted character set support via trigraphs | yes ||
 | wide character library support in <wchar.h> and <wctype.h> | yes ||
 | restricted pointers | yes | with -za99 option |
-| more precise aliasing rules via effective type | ??? ||
 | variable length arrays | - ||
 | flexible array members | - ||
 | static and type qualifiers in parameter array declarators | - ||
@@ -23,7 +22,6 @@ When and if other C99 features will be added depends purely on how much effort c
 | remove implicit int | yes | diagnosed via W304, W305 |
 | remove implicit function declaration | yes | 	diagnosed via W131 |
 | return without expression not permitted in function that returns a value (and vice versa) | yes | diagnosed via W107, E1051, E1096 |
-| reliable integer division | ??? ||
 | universal character names (\u and \U) | - ||
 | extended identifiers | yes | all characters of an identifier are significant |
 | hexadecimal floating-point constants | yes ||
@@ -34,13 +32,9 @@ When and if other C99 features will be added depends purely on how much effort c
 | extended integer types and library functions | yes | include <inttypes.h> and <stdint.h> |
 | preprocessor arithmetic done in intmax_t/uintmax_t | yes | with -za99 option |
 | mixed declarations and code | yes ||
-| new block scopes for selection and iteration statements | ??? ||
-| integer constant type rules | ??? ||
-| integer promotion rules | ??? ||
 | macros with a variable number of arguments | yes ||
 | the vscanf family of functions | yes | include <stdio.h> and <wchar.h> |
 | additional math library functions in <math.h> | partial ||
-| treatment of error conditions by math library functions (math_errhandling) | ??? ||
 | floating-point environment access in <fenv.h> | yes ||
 | trailing comma allowed in enum declaration | yes ||
 | %lf conversion specifier allowed in printf | ??? ||
@@ -48,19 +42,25 @@ When and if other C99 features will be added depends purely on how much effort c
 | boolean type _Bool | yes | with -za99 option |
 | <stdbool.h> header file | yes ||
 | empty macro arguments | yes ||
-| new structure type compatibility rules (tag compatibility) | ??? ||
-| additional predefined macro names | ??? ||
 | \_Pragma preprocessing operator | yes ||
-| standard pragmas | ??? ||
 | \_\_func\_\_ predefined identifier | yes ||
 | va_copy macro | yes ||
 | additional strftime conversion specifiers | yes ||
+| relaxed constraints on aggregate and union initialization | yes | with -aa option |
+| relaxed restrictions on portable header names | yes ||
+| more precise aliasing rules via effective type | ??? ||
+| treatment of error conditions by math library functions (math_errhandling) | ??? ||
+| reliable integer division | ??? ||
+| new block scopes for selection and iteration statements | ??? ||
+| integer constant type rules | ??? ||
+| integer promotion rules | ??? ||
+| new structure type compatibility rules (tag compatibility) | ??? ||
+| additional predefined macro names | ??? ||
+| standard pragmas | ??? ||
 | LIA compatibility annex | ??? ||
 | deprecate ungetc at the beginning of a binary file | ??? ||
 | remove deprecation of aliased array parameters | ??? ||
 | conversion of array to pointer not limited to lvalues | ??? ||
-| relaxed constraints on aggregate and union initialization | yes | with -aa option |
-| relaxed restrictions on portable header names | yes ||
 
 `-` means not yet implemented
 
