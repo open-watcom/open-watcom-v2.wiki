@@ -115,107 +115,33 @@ Working status for functions
 
 | Function | Header | Implementation Status | 
 | -------- | ------------ | ----------------------------------------|
-| mkdir | direct.h | working |
-| chdir | direct.h | working |
-| rmdir | direct.h | working |
-| getcwd/\_getdcwd | direct.h | working |
+| mkdir, _mkdir | direct.h | working |
+| chdir, _chdir | direct.h | working |
+| rmdir, _rmdir | direct.h | working |
+| getcwd, \_getdcwd | direct.h | working |
 | opendir | direct.h | working |
 | readdir | direct.h | working |
 | closedir | direct.h | working |
 | \_dos\_creat | dos.h | working |
-\_dos\_creatnew
-dos.h
-working
-\_dos\_open
-dos.h
-working
-\_dos\_findfirst
-dos.h
-working
-\_dos\_findnext
-dos.h
-working
-\_dos\_getfileattr
-dos.h
-working
-\_dos\_setfileattr
-dos.h
-working
-\_dos\_findclose
-
-dos.h
-
-working
-
-access
-
-io.h
-
-working (but not in Win2k, patches welcome)
-
-chmod
-
-io.h
-
-working
-
-open
-
-io.h
-
-working
-
-unlink/remove
-
-io.h
-
-working
-
-\_findfirst
-
-io.h
-
-working but needs further testing
-
-\_findclose
-
-io.h
-
-needs further testing
-
-\_findnext
-
-io.h
-
-not working
-
-execve
-
-process.h
-
-working (patch still to be committed)
-
-spawnve
-
-process.h
-
-working (patch still to be committed)
-
-stat/lstat
-
-sys/stat.h
-
-working
-
-fopen
-
-stdio.h
-
-working
-
-rename
-
-stdio.h
-
-working
-
+| \_dos\_creatnew | dos.h | working |
+| \_dos\_open | dos.h | working |
+| \_dos\_findfirst | dos.h | working |
+| \_dos\_findnext | dos.h | working |
+| \_dos\_getfileattr | dos.h | working |
+| \_dos\_setfileattr | dos.h | working |
+| \_dos\_findclose | dos.h | working |
+| access, _access | io.h | working (but not in Win2k, patches welcome) |
+| chmod. _chmod | io.h | working |
+| open, _open | io.h | working |
+| sopen, _sopen | io.h | working |
+| unlink, _unlink | io.h | working |
+| remove | io.h | working |
+| \_findfirst | io.h | working but needs further testing |
+| \_findclose | io.h | needs further testing |
+| \_findnext | io.h | not working |
+| execve, _execve | process.h | working (patch still to be committed) |
+| spawnve, _spawnve | process.h | working (patch still to be committed) |
+| stat, _stat | sys/stat.h | working |
+| lstat. _lstat | sys/stat.h | working |
+| fopen | stdio.h | working |
+| rename | stdio.h | working |
