@@ -1,17 +1,17 @@
 Compiler Debugging
 ==================
 
-This page contains notes and tips related to debugging the Open Watcom compilers and especially the code generator. It is assumed the reader is familiar with the pertinent [Compiler Architecture](/web/20130524172416/http://openwatcom.org/index.php/Compiler_Architecture "Compiler Architecture").
+This page contains notes and tips related to debugging the Open Watcom compilers and especially the code generator. It is assumed the reader is familiar with the pertinent [Compiler Architecture](Compiler-Architecture).
 
 Contents
 --------
 
-*   [1 Isolating Problems](#Isolating_Problems)
-*   [2 Debug Builds of Compilers](#Debug_Builds_of_Compilers)
-*   [3 Debugging Front/Back End Interface](#Debugging_Front.2FBack_End_Interface)
-*   [4 Debugging the C Front End](#Debugging_the_C_Front_End)
-*   [5 Debugging the C++ Front End](#Debugging_the_C.2B.2B_Front_End)
-*   [6 Debugging the Code Generator](#Debugging_the_Code_Generator)
+*   [1 Isolating Problems](#isolating-problems)
+*   [2 Debug Builds of Compilers](#debug-builds-of-compilers)
+*   [3 Debugging Front/Back End Interface](#debugging-frontback-end-interface)
+*   [4 Debugging the C Front End](#debugging-the-c-front-end)
+*   [5 Debugging the C++ Front End](#debugging-the-c-front-end-1)
+*   [6 Debugging the Code Generator](#debugging-the-code-generator)
 
 #### Isolating Problems
 
