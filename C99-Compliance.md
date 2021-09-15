@@ -44,7 +44,8 @@ When and if other C99 features will be added depends purely on how much effort c
 | trailing comma allowed in enum declaration | yes ||
 | %lf conversion specifier allowed in printf | ??? ||
 | inline functions | yes ||
-| boolean type _Bool | yes | include <stdbool.h> |
+| boolean type _Bool | yes | by -za99 option |
+| <stdbool.h> header file | yes ||
 | empty macro arguments | yes ||
 | new structure type compatibility rules (tag compatibility) | ??? ||
 | additional predefined macro names | ??? ||
