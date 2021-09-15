@@ -1,4 +1,4 @@
-DOS Long Filenames CRTL Extension
+DOS Long File Name CRTL Extension
 =================================
 
 Although for the most part, the support of LFNs should be transparent when compiling, some changes in headers are necessary.
