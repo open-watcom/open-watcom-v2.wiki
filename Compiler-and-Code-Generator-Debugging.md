@@ -46,13 +46,13 @@ There are, however, several useful routines callable from the debugger. Most of 
 
 The most basic way to use those routines is to simply execute them from the debugger using the call command, such as executing
 
-call DumpProgram
+`call DumpProgram`
 
 on the debugger command line (reminder: the command line may be brought up by hitting colon, ala vi). This will execute the routine and print information on the debuggee's console.
 
 A more interesting way is capturing the program's output and displaying it within the debugger. Note that this works well on OS/2 but may not work on other platforms, depending on debugger trap file capabilities.
 
-vc DumpProgram
+`vc DumpProgram`
 
 will call the DumpProgram and View its Captured output in a debugger window.
 
@@ -60,17 +60,17 @@ The above mentioned DumpProgram routine will print a human-readable version of t
 
 For instance the DumpStmt function takes a single argument of TREEPTR type. If you call it without any argument, it's almost certainly going to crash. But suppose you're debugging the AddrFold function in cdinit.c and the debugger stopped in the middle of it. You could run
 
-vc DumpStmt(CurFuncNode)
+`vc DumpStmt(CurFuncNode)`
 
 to see what goodies the CurFuncNode global is pointing to. But you can also execute
 
-vc DumpStmt(tree)
+`vc DumpStmt(tree)`
 
 to dump what the tree argument to AddrFold represents.
 
 The debugger includes a good expression evaluator so you shouldn't feel constrained in what information you can dump; you could for instance run
 
-vc DumpStmt(tree->left->right)
+`vc DumpStmt(tree->left->right)`
 
 to dig a little deeper into the expression tree.
 
@@ -78,7 +78,7 @@ to dig a little deeper into the expression tree.
 
 The C++ front end provides a good amount of debug instrumentation in several flavours. There is considerable passive debugging help in the form of debug assertions. In some cases, simply running a debug version of the compiler will trigger an assertion and point in the direction of the problem.
 
-The C++ compiler also provides a way to dump various internal structures to the console. This is controlled through #pragma statements. See bld/plusplus/notes/debug.txt for further information. \[ed. note - C++ maintainers may wish to move that information from Perforce to wiki\]
+The C++ compiler also provides a way to dump various internal structures to the console. This is controlled through #pragma statements. See bld/plusplus/notes/debug.txt for further information.
 
 #### Debugging the Code Generator
 
@@ -91,10 +91,12 @@ The most useful function is DumpBlk. This function will dump the pseudo-assembly
 
 An example may be helpful. Consider the following C source code:
 
+```
 int foo( int a, int b )
 {
     return( a > b ? 3 : 4 );
 }
+```
 
 Running DumpBlk early inside Generate will show the following output:
 
@@ -115,7 +117,7 @@ Running DumpBlk early inside Generate will show the following output:
      00000000000000000000000000000000 00000000
 002A9488           Destinations: L002A9830
 
-002A9FB0 Block 2(2) L002A9830 \*\*\* NULL \*\*\* Depth 0
+002A9FB0 Block 2(2) L002A9830 *** NULL *** Depth 0
 --------Cond -------------------------------------------------------------------
 00000000           Origins: 
      DADADADADADADADADADADADADADADADA DADADADA  EDX:ESP:GS:FS:DS:CS:SS:AL:BL:CH:DI:ST(1):ST(3):ST(4):ST(6):ST(7):
@@ -124,7 +126,7 @@ Running DumpBlk early inside Generate will show the following output:
      00000000000000000000000000000000 00000000
 002AA088           Destinations: L002AA1D0, L002A9E70
 
-002A9870 Block 3(3) L002AA1D0 \*\*\* NULL \*\*\* label dies Depth 0
+002A9870 Block 3(3) L002AA1D0 *** NULL *** label dies Depth 0
 ----Jmp ------------------------------------------------------------------------
 00000000           Origins: 
      DADADADADADADADADADADADADADADADA DADADADA  EDX:ESP:GS:FS:DS:CS:SS:AL:BL:CH:DI:ST(1):ST(3):ST(4):ST(6):ST(7):
@@ -132,7 +134,7 @@ Running DumpBlk early inside Generate will show the following output:
      00000000000000000000000000000000 00000000
 002A9948           Destinations: L002A9EB0
 
-002AA2D0 Block 4(4) L002A9E70 \*\*\* NULL \*\*\* label dies Depth 0
+002AA2D0 Block 4(4) L002A9E70 *** NULL *** label dies Depth 0
 ----Jmp ------------------------------------------------------------------------
 00000000           Origins: 
      DADADADADADADADADADADADADADADADA DADADADA  EDX:ESP:GS:FS:DS:CS:SS:AL:BL:CH:DI:ST(1):ST(3):ST(4):ST(6):ST(7):
@@ -140,7 +142,7 @@ Running DumpBlk early inside Generate will show the following output:
      00000000000000000000000000000000 00000000
 002AA3A8           Destinations: L002A9EB0
 
-002AA450 Block 5(5) L002A9EB0 \*\*\* NULL \*\*\* label dies Depth 0
+002AA450 Block 5(5) L002A9EB0 *** NULL *** label dies Depth 0
 Ret ----------------------------------------------------------------------------
 00000000           Origins: 
      DADADADADADADADADADADADADADADADA DADADADA  EDX:ESP:GS:FS:DS:CS:SS:AL:BL:CH:DI:ST(1):ST(3):ST(4):ST(6):ST(7):
@@ -190,7 +192,7 @@ LOAD 00000000000000000000000000000000 STOR 00000000000000000000000000000000
      00000006000000000000000000000000 00000000  ESP:FS:ES:DS:CS:SS
 002A9488           Destinations: Block 2(5)
 
-002AA450 Block 2(5) L002A9830 \*\*\* NULL \*\*\* label dies Depth 0
+002AA450 Block 2(5) L002A9830 *** NULL *** label dies Depth 0
 Ret ----------------------------------------------------------------------------
 002A9488           Origins: Block 1(1)
 IN   00000006000000000000000000000000 OUT  00000000000000000000000000000000
@@ -233,7 +235,7 @@ LOAD 00000000000000000000000000000000 STOR 00000000000000000000000000000000
      00000000000000000000000000000000 00000000  EAX:EDX:ESP:FS:ES:DS:CS:SS:ST(0):ST(1):ST(2):ST(3):ST(4):ST(5):ST(6):ST(7)
 002A9488           Destinations: L002A9830
 
-002AA450 Block 2(5) L002A9830 \*\*\* NULL \*\*\* label dies Depth 0
+002AA450 Block 2(5) L002A9830 *** NULL *** label dies Depth 0
 Ret ----------------------------------------------------------------------------
 00000000           Origins: 
 IN   00000006000000000000000000000000 OUT  00000000000000000000000000000000
@@ -258,7 +260,7 @@ LOAD 00000000000000000000000000000000 STOR 00000000000000000000000000000000
 The prolog is now empty because parameters arrived in registers and didn't need any further work. There are now only three instructions left. It may be easiest to compare them with the final generated code:
 
 ```
-0000                          foo\_:
+0000                          foo_:
 0000    39 D0                     cmp         eax,edx 
 0002    0F 9E C0                  setle       al 
 0005    0F B6 C0                  movzx       eax,al 
