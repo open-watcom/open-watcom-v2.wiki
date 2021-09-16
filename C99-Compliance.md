@@ -15,7 +15,8 @@ When and if other C99 features will be added depends purely on how much effort c
 | variable length arrays | - ||
 | flexible array members | - ||
 | static and type qualifiers in parameter array declarators | - ||
-| complex and imaginary support | yes ||
+| long long int type support | yes ||
+| complex and imaginary types support | yes ||
 | increased minimum translation limits | yes | generally no fixed limits in compiler |
 | remove implicit int | yes | diagnosed via W304, W305 |
 | remove implicit function declaration | yes | 	diagnosed via W131 |
@@ -59,15 +60,15 @@ When and if other C99 features will be added depends purely on how much effort c
 
 | Feature | Status | Notes |
 | ---------------------------------- | ----- | -------------------------------------------------------------------------------- |
-| wide character library support in <wchar.h> and <wctype.h> | yes ||
-| complex and imaginary support in <complex.h> | yes ||
+| wide character library support and in <wchar.h> and <wctype.h> | yes ||
+| complex and imaginary library support and in <complex.h> | yes ||
 | type-generic math macros in <tgmath.h> | - ||
 | the long long int type and library functions | yes ||
 | additional floating-point characteristics in <float.h> | yes ||
 | %a and %A printf/scanf conversion specifiers | yes ||
-| extended integer types and library functions <inttypes.h> and <stdint.h> | yes ||
-| the vscanf family of functions <stdio.h> and <wchar.h> | yes ||
-| additional math library functions in <math.h> | partial | need to add missing float and long double versions for some functions |
+| extended integer types, library functions and in <inttypes.h> and <stdint.h> | yes ||
+| the vscanf family of functions library support and in <stdio.h> and <wchar.h> | yes ||
+| additional math functions library support and in <math.h> | partial | need to add missing float and long double versions for some functions |
 | floating-point environment access in <fenv.h> | yes ||
 | %lf conversion specifier allowed in printf | ??? ||
 | <stdbool.h> header file | yes | uses _Bool with -za99 option, otherwise char |
