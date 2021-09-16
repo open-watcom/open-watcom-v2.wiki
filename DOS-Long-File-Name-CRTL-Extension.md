@@ -40,12 +40,12 @@ The find_t structure
 
 ```
 struct find_t {
-    unsigned short  cr_time;    /* creation time */
-    unsigned short  cr_date;    /* creation date */
-    unsigned short  ac_time;    /* last access time */
-    unsigned short  ac_date;    /* last access date */
-    unsigned long   sign;       /* LFN signature */
-    unsigned short  handle;     /* LFN search handle */
+    char            reserved[21];       /* reserved for use by DOS    */
+    char            attrib;             /* attribute byte for file    */
+    unsigned short  wr_time;            /* time of last write to file */
+    unsigned short  wr_date;            /* date of last write to file */
+    unsigned long   size;               /* length of file in bytes    */
+    char            name[NAME_MAX+1];   /* null-terminated filename   */
 };
 ```
 
