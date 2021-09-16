@@ -117,13 +117,12 @@ Working status for functions
 | spawnve, _spawnve | process.h | working (patch still to be committed) |
 | stat, _stat, _wstat | sys/stat.h | working |
 | fstat, _fstat | sys/stat.h | working |
-| lstat. _lstat | sys/stat.h | working |
-| fopen | stdio.h | working |
+| lstat | sys/stat.h | working |
 | remove, _wremove | stdio.h | working |
-| rename, _rename, _wrename | stdio.h | working |
-| _fullpath, _wfullpath | io.h | working |
-| _splitpath, _wsplitpath | io.h | working |
-| _splitpath2, _wsplitpath2 | io.h | working |
-| _searchenv, _wsearchenv | io.h | working |
-| tempnam, _wtempnam | io.h | working |
-| utime, _wutime | utime.h | working |
+| rename, _wrename | stdio.h | working |
+| _fullpath, _wfullpath | stdlib.h | working |
+| _splitpath, _wsplitpath | stdlib.h | working |
+| _splitpath2, _wsplitpath2 | stdlib.h | working |
+| _searchenv, _wsearchenv | stdlib.h | working |
+| _tempnam, _wtempnam | stdio.h | working |
+| utime, _utime, _wutime | utime.h | working |
