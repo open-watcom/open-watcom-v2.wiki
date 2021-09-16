@@ -120,9 +120,9 @@ Working status for functions
 | lstat | sys/stat.h | working |
 | remove, _wremove | stdio.h | working |
 | rename, _wrename | stdio.h | working |
+| _tempnam, _wtempnam | stdio.h | working |
 | _fullpath, _wfullpath | stdlib.h | working |
 | _splitpath, _wsplitpath | stdlib.h | working |
 | _splitpath2, _wsplitpath2 | stdlib.h | working |
 | _searchenv, _wsearchenv | stdlib.h | working |
-| _tempnam, _wtempnam | stdio.h | working |
 | utime, _utime, _wutime | utime.h | working |
