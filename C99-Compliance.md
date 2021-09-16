@@ -7,7 +7,7 @@ When and if other C99 features will be added depends purely on how much effort c
 ## Compiler Compliance
 
 | Feature | Status | Notes |
-| ----------------------------------------------- | ----- | ------------------------------------------------------------- |
+| ----------------------------------------------- | ----- | ------------------------------------ |
 | restricted character set support via digraphs | partialy | not fully :> is used as OW operator |
 | restricted character set support via <iso646.h> | yes ||
 | restricted character set support via trigraphs | yes ||
@@ -59,7 +59,7 @@ When and if other C99 features will be added depends purely on how much effort c
 ## Library and C Header files Compliance
 
 | Feature | Status | Notes |
-| ----------------------------------------------- | ----- | ------------------------------------------------------------- |
+| ----------------------------------------------- | ----- | ------------------------------------ |
 | wide character library support and in <wchar.h> and <wctype.h> | yes ||
 | complex and imaginary library support and in <complex.h> | yes ||
 | type-generic math macros in <tgmath.h> | - ||
