@@ -36,79 +36,22 @@ _MAX_EXT   = 5   should be _MAX_EXT   = 260
 _MAX_NAME  = 13  should be _MAX_NAME  = 260
 ```
 
-and the following structs would need modification:
+Structures `find_t` and `dirent` need to hold LFN specific data. SFN related DOS calls uses reserved data area (21 bytes) but LFN related doesn't. This data area is used to hold LFN specific data similary then SFN related DOS calls for appropriate data. Therefore no change of `find_t` or `dirent` structure is required. LFN DOS calls use following __doslfn_dta structure to save necesary LFN data.
 
 ```
-struct find_t {
-    char reserved[21];
-    char attrib;
-    unsigned short wr_time;
-    unsigned short wr_date;
-    unsigned long  size;
-    char name[13];
-};
+typedef struct __doslfn_dta {
+    unsigned short  cr_time;
+    unsigned short  cr_date;
+    unsigned short  ac_time;
+    unsigned short  ac_date;
+    unsigned long   sign;
+    unsigned short  handle;
+} __doslfn_dta;
 ```
 
-should be
+This structure overlaying the standard reserved data area (21 bytes) used by SFN DOS calls. It is used only internally by C run-time library that is not part of public declaration.
 
-```
-struct find_t {
-    unsigned short cr_time; /* time of file creation      */
-    unsigned short cr_date; /* date of file creation      */
-    unsigned short ac_time; /* time of last file access   */
-    unsigned short ac_date; /* date of last file access   */
-    unsigned short lfnax;   /* DOS LFN search handle      */
-    unsigned char  lfnsup;  /* DOS LFN support status     */
-    char reserved[10];      /* reserved for use by DOS    */
-    char attrib;            /* attribute byte for file    */
-    unsigned short wr_time; /* time of last write to file */
-    unsigned short wr_date; /* date of last write to file */
-    unsigned long  size;    /* length of file in bytes    */
-    char name[256];         /* null-terminated filename   */
-};
-```
-
-and...
-
-```
-struct dirent {
-    char               d_dta[21];
-    char               d_attr;
-    unsigned short int d_time;
-    unsigned short int d_date;
-    long               d_size;
-    char               d_name[NAME_MAX+1];
-    unsigned short     d_ino;
-    char               d_first;
-    char *             d_openpath;
-};
-```
-
-should be
-
-```
-struct dirent {
-    char               d_dta[10];       /* disk transfer area */
-    unsigned short int d_ctime;         /* file's creation time */
-    unsigned short int d_cdate;         /* file's creation date */
-    unsigned short int d_atime;         /* file's last access time */
-    unsigned short int d_adate;         /* file's last access date */
-    unsigned short     d_lfnax;         /* DOS LFN search handle */
-    unsigned char      d_lfnsup;        /* DOS LFN support status */
-    char               d_attr;          /* file's attribute */
-    unsigned short int d_time;          /* file's time */
-    unsigned short int d_date;          /* file's date */
-    long               d_size;          /* file's size */
-    char               d_name[NAME_MAX+1];/* file's name */
-    unsigned short     d_ino;           /* serial number (not used) */
-    char               d_first;         /* flag for 1st time */
-    char *             d_openpath;      /* path specified to opendir */
-};
-```
-
-where the 21-byte reserved block would be replaced with actual values that could be filled with relevant LFN data, namely whether LFN is supported, the LFN find handle, the creation time, the creation date, the last access time, and the last access date. Structure members overlaying the previously defined 21-byte DTA would naturally only be available when not using SFN system/drive.
-
-The `name[]` value would be extended to support a full long filename and the same struct would be at the same time compatible with the non-LFN equivalent - to the extent that on DOS without LFN and non-DOS systems the layout of existing fields and size of the structure would be completely unchanged, while on new LFN-enabled DOS builds the structure would have different size and layout but still be source compatible and only require a recompilation to use.
+The `name` field length in `find_t` and `dirent` structures would be extended to support a full long filename and the same struct would be at the same time compatible with the non-LFN equivalent - to the extent that on DOS without LFN and non-DOS systems the layout of existing fields and size of the structure would be completely unchanged, while on new LFN-enabled DOS builds the structure would have different size and layout but still be source compatible and only require a recompilation to use.
 
 Working status for functions
 ----------------------------
