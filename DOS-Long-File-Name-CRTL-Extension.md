@@ -36,7 +36,36 @@ _MAX_EXT   = 5   should be _MAX_EXT   = 260
 _MAX_NAME  = 13  should be _MAX_NAME  = 260
 ```
 
-The `find_t` and` dirent` structures must contain LFN-specific data. SFN-related DOS calls use a dedicated data area (21 bytes), but LFN-related calls do not. Therefore, this data area can be used for LFN-specific data and there is no need to change the `find_t` or `dirent` structure.
+The `find_t` structure
+
+```
+struct find_t {
+    char            reserved[21];       /* reserved for use by DOS    */
+    char            attrib;             /* attribute byte for file    */
+    unsigned short  wr_time;            /* time of last write to file */
+    unsigned short  wr_date;            /* date of last write to file */
+    unsigned long   size;               /* length of file in bytes    */
+    char            name[NAME_MAX+1];   /* null-terminated filename   */
+};
+```
+
+and `dirent` structure
+
+```
+struct dirent {
+    char                d_dta[21];          /* disk transfer area */
+    char                d_attr;             /* file's attribute */
+    unsigned short      d_time;             /* file's time */
+    unsigned short      d_date;             /* file's date */
+    long                d_size;             /* file's size */
+    unsigned short      d_ino;              /* serial number (not used) */
+    char                d_first;            /* flag for 1st time */
+    char                *d_openpath;        /* path specified to opendir */
+    char                d_name[NAME_MAX+1]; /* file's name */
+};
+```
+
+must contain LFN-specific data. SFN-related DOS calls use a dedicated data area (21 bytes), but LFN-related calls do not. Therefore, this data area can be used for LFN-specific data and there is no need to change the `find_t` or `dirent` structure.
 
 The following `__doslfn_dta` structure is used to store the required LFN data.
 
