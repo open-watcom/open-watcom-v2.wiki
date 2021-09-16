@@ -36,20 +36,22 @@ _MAX_EXT   = 5   should be _MAX_EXT   = 260
 _MAX_NAME  = 13  should be _MAX_NAME  = 260
 ```
 
-Structures `find_t` and `dirent` need to hold LFN specific data. SFN related DOS calls uses reserved data area (21 bytes) but LFN related doesn't. This data area is used to hold LFN specific data similary then SFN related DOS calls for appropriate data. Therefore no change of `find_t` or `dirent` structure is required. LFN DOS calls use following __doslfn_dta structure to save necesary LFN data.
+Structures `find_t` and `dirent` need to hold LFN specific data. SFN related DOS calls uses reserved data area (21 bytes) but LFN related doesn't. This data area is used to hold LFN specific data similary then SFN related DOS calls do for SFN specific data. Therefore no change of `find_t` or `dirent` structure is required. 
+
+LFN DOS calls use following __doslfn_dta structure to save necesary LFN data.
 
 ```
 typedef struct __doslfn_dta {
-    unsigned short  cr_time;
-    unsigned short  cr_date;
-    unsigned short  ac_time;
-    unsigned short  ac_date;
-    unsigned long   sign;
-    unsigned short  handle;
+    unsigned short  cr_time;  /* creation time */
+    unsigned short  cr_date;  /* creation date */
+    unsigned short  ac_time;  /* last access time */
+    unsigned short  ac_date;  /* last access date */
+    unsigned long   sign;     /* LFN signature */
+    unsigned short  handle;   /* LFN search handle */
 } __doslfn_dta;
 ```
 
-This structure overlaying the standard reserved data area (21 bytes) used by SFN DOS calls. It is used only internally by C run-time library that is not part of public declaration.
+This structure overlaying the reserved data area (21 bytes) in both structures. It is used only internally by C run-time library that is not a part of public declaration.
 
 The `name` field length in `find_t` and `dirent` structures would be extended to support a full long filename and the same struct would be at the same time compatible with the non-LFN equivalent - to the extent that on DOS without LFN and non-DOS systems the layout of existing fields and size of the structure would be completely unchanged, while on new LFN-enabled DOS builds the structure would have different size and layout but still be source compatible and only require a recompilation to use.
 
