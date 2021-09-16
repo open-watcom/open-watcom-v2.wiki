@@ -71,7 +71,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | additional math functions library support and in <math.h> | partial | need to add missing float and long double versions for some functions |
 | floating-point environment access in <fenv.h> | yes ||
 | %lf conversion specifier allowed in printf | ??? ||
-| <stdbool.h> header file | yes | uses _Bool with -za99 option, otherwise char |
+| <stdbool.h> header file | yes | uses _Bool with -za99 option, otherwise unsigned char |
 | va_copy macro | yes ||
 | additional strftime conversion specifiers | yes ||
 
