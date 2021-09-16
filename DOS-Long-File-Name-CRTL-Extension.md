@@ -110,7 +110,6 @@ Working status for functions
 | open, _open, _wopen | io.h | working |
 | sopen, _sopen, _wsopen | io.h | working |
 | unlink, _unlink, _wunlink | io.h | working |
-| remove | io.h | working |
 | \_findfirst, \_wfindfirst | io.h | working but needs further testing |
 | \_findclose, \_wfindclose | io.h | needs further testing |
 | \_findnext, \_wfindnext | io.h | not working |
@@ -120,6 +119,7 @@ Working status for functions
 | fstat, _fstat | sys/stat.h | working |
 | lstat. _lstat | sys/stat.h | working |
 | fopen | stdio.h | working |
+| remove, _wremove | stdio.h | working |
 | rename, _rename, _wrename | stdio.h | working |
 | _fullpath, _wfullpath | io.h | working |
 | _splitpath, _wsplitpath | io.h | working |
