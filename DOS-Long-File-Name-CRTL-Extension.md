@@ -25,18 +25,18 @@ Functions that still need LFN support include:
 
 *   unknown
 
-The following values should be changed:
+The following macros definition are conditionally changed for LFN.
 
-```
-NAME_MAX   = 12  should be NAME_MAX   = 260
-_MAX_PATH  = 144 should be _MAX_PATH  = 260
-_MAX_DIR   = 130 should be _MAX_DIR   = 260
-_MAX_FNAME = 9   should be _MAX_FNAME = 260
-_MAX_EXT   = 5   should be _MAX_EXT   = 260
-_MAX_NAME  = 13  should be _MAX_NAME  = 260
-```
+| Macro | DOS | DOS LFN | Windows | OS/2 |
+| --- | --: | --: | --: | --: |
+| NAME_MAX | 12 | 259 | 259 | 255 |
+| _MAX_PATH | 144 | 256 | 256 | 256 |
+| _MAX_DIR | 130 | 256 | 256 | 256 |
+| _MAX_FNAME | 9 | 256 | 256 | 256 |
+| _MAX_EXT | 5 | 256 | 256 | 256 |
 
-The `find_t` structure
+
+The find_t structure
 
 ```
 struct find_t {
@@ -49,7 +49,7 @@ struct find_t {
 };
 ```
 
-and `dirent` structure
+and dirent structure
 
 ```
 struct dirent {
@@ -82,40 +82,48 @@ typedef struct __doslfn_dta {
 
 It overlaps the reserved data area (21 bytes) in both structures. This structure is used only internally by the C run-time library, so it is not part of the public definition.
 
-The length of the `name` field in the find_t` and` dirent` structures is extended to support the entire long file name by changing the NAME_MAX macro. The LFN structure is a different size, but the layout is still the same and only recompilation is required.
+The length of the `name` field in the `find_t` and `dirent` structures is extended to support the entire long file name by changing the NAME_MAX macro. The LFN version of structure is a different size, but the layout is still the same and only recompilation is required.
 
 Working status for functions
 ----------------------------
 
 | Function | Header | Implementation Status | 
-| -------- | ------------ | ----------------------------------------|
-| mkdir, _mkdir | direct.h | working |
-| chdir, _chdir | direct.h | working |
-| rmdir, _rmdir | direct.h | working |
-| getcwd, \_getdcwd | direct.h | working |
-| opendir | direct.h | working |
-| readdir | direct.h | working |
-| closedir | direct.h | working |
+| --- | --- | --- |
+| mkdir, \_mkdir, \_wmkdir | direct.h | working |
+| chdir, \_chdir, \_wchdir | direct.h | working |
+| rmdir, \_rmdir, \_wrmdir | direct.h | working |
+| getcwd, \_getcwd, \_wgetcwd | direct.h | working |
+| opendir, _wopendir | direct.h | working |
+| readdir, _wreaddir | direct.h | working |
+| closedir, _wclosedir | direct.h | working |
+| rewinddir, _wrewinddir | direct.h | working |
 | \_dos\_creat | dos.h | working |
 | \_dos\_creatnew | dos.h | working |
 | \_dos\_open | dos.h | working |
-| \_dos\_findfirst | dos.h | working |
-| \_dos\_findnext | dos.h | working |
+| \_dos\_findfirst, \_wdos\_findfirst | dos.h | working |
+| \_dos\_findnext, \_wdos\_findnext | dos.h | working |
 | \_dos\_getfileattr | dos.h | working |
 | \_dos\_setfileattr | dos.h | working |
-| \_dos\_findclose | dos.h | working |
-| access, _access | io.h | working (but not in Win2k, patches welcome) |
-| chmod. _chmod | io.h | working |
-| open, _open | io.h | working |
-| sopen, _sopen | io.h | working |
-| unlink, _unlink | io.h | working |
+| \_dos\_findclose, \_wdos\_findclose | dos.h | working |
+| access, _access, _waccess | io.h | working (but not in Win2k, patches welcome) |
+| chmod. _chmod, _wchmod | io.h | working |
+| open, _open, _wopen | io.h | working |
+| sopen, _sopen, _wsopen | io.h | working |
+| unlink, _unlink, _wunlink | io.h | working |
 | remove | io.h | working |
-| \_findfirst | io.h | working but needs further testing |
-| \_findclose | io.h | needs further testing |
-| \_findnext | io.h | not working |
+| \_findfirst, \_wfindfirst | io.h | working but needs further testing |
+| \_findclose, \_wfindclose | io.h | needs further testing |
+| \_findnext, \_wfindnext | io.h | not working |
 | execve, _execve | process.h | working (patch still to be committed) |
 | spawnve, _spawnve | process.h | working (patch still to be committed) |
-| stat, _stat | sys/stat.h | working |
+| stat, _stat, _wstat | sys/stat.h | working |
+| fstat, _fstat | sys/stat.h | working |
 | lstat. _lstat | sys/stat.h | working |
 | fopen | stdio.h | working |
-| rename | stdio.h | working |
+| rename, _rename, _wrename | stdio.h | working |
+| _fullpath, _wfullpath | io.h | working |
+| _splitpath, _wsplitpath | io.h | working |
+| _splitpath2, _wsplitpath2 | io.h | working |
+| _searchenv, _wsearchenv | io.h | working |
+| tempnam, _wtempnam | io.h | working |
+| utime, _wutime | utime.h | working |
