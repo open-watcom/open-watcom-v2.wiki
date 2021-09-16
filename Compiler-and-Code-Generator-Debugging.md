@@ -1,17 +1,14 @@
-Compiler Debugging
-==================
+<details><summary>Table of Contents</summary>
+
+* [1 Isolating Problems](#isolating-problems)
+* [2 Debug Builds of Compilers](#debug-builds-of-compilers)
+* [3 Debugging Front/Back End Interface](#debugging-frontback-end-interface)
+* [4 Debugging the C Front End](#debugging-the-c-front-end)
+* [5 Debugging the C++ Front End](#debugging-the-c-front-end-1)
+* [6 Debugging the Code Generator](#debugging-the-code-generator)
+</details>
 
 This page contains notes and tips related to debugging the Open Watcom compilers and especially the code generator. It is assumed the reader is familiar with the pertinent [Compiler Architecture](Compiler-Architecture).
-
-Contents
---------
-
-*   [1 Isolating Problems](#isolating-problems)
-*   [2 Debug Builds of Compilers](#debug-builds-of-compilers)
-*   [3 Debugging Front/Back End Interface](#debugging-frontback-end-interface)
-*   [4 Debugging the C Front End](#debugging-the-c-front-end)
-*   [5 Debugging the C++ Front End](#debugging-the-c-front-end-1)
-*   [6 Debugging the Code Generator](#debugging-the-code-generator)
 
 #### Isolating Problems
 
@@ -21,20 +18,19 @@ For C code, if the initial testcase is complex, it is recommended to run it thro
 
 For debugging front end issues, it is necessary to get rid of headers and as many redundant declarations as possible so that they don't get in the way. For back end problems, headers don't matter much but it is critical to minimize the amount of generated code and reduce its complexity. The only exception to this rule is a situation where the compiler crashes (not that this ever happens!), in which case executing the compiler under debugger control may be enough.
 
-Tip: If the compiler is not crashing but dying with an internal error, place a breakpoint on a function called Zoiks.
+Tip: If the compiler is not crashing but dying with an internal error, place a breakpoint on a function called `Zoiks`.
 
 #### Debug Builds of Compilers
 
 The next step in debugging the compilers is getting a debug build. Apart from having full debugging information, debug builds include a number of routines to dump internal data structures, and especially in the case of the C++ front end also a number of additional sanity checks.
 
-Depending on one's area of interest, a debug build of the code generator may or may not be needed. For work that is restricted purely to the language front end, this is not necessary. For anything involving lower level code generation, debug cg is needed. It is often useful even for bugs in the front ends where the calls to the cg are incorrect. Pre-made debug directories are supplied for Win32 and OS/2, for instance bld/cg/intel/386/nt386.dbg (Win32-hosted 386 code generator). Simply run wmake in the appr
-opriate directory. Feel free to create new ones for your host platform.
+Depending on one's area of interest, a debug build of the code generator may or may not be needed. For work that is restricted purely to the language front end, this is not necessary. For anything involving lower level code generation, debug cg is needed. It is often useful even for bugs in the front ends where the calls to the cg are incorrect. Pre-made debug directories are supplied for Win32 and OS/2, for instance `bld/cg/intel/386/nt386.dbg` (Win32-hosted 386 code generator). Simply run wmake in the appropriate directory. Feel free to create new ones for your host platform.
 
-Similarly, there are pre-made debug directories for the front ends, such as bld/cc/dnt386.386 (Win32-hosted 386 C front end). Note that the makefiles turn on debugging and wmake may be run without any additional input, unlike the usual situation where debugging needs to be explicitly requested.
+Similarly, there are pre-made debug directories for the front ends, such as `bld/cc/dnt386.386` (Win32-hosted 386 C front end). Note that the makefiles turn on debugging and wmake may be run without any additional input, unlike the usual situation where debugging needs to be explicitly requested.
 
 #### Debugging Front/Back End Interface
 
-Once a debug compiler is built, a number of avenues are available. One of the simplest is tracing of the cg library calls. This is accomplished using the \-lc switch (C compiler only), or specifying `#pragma on( dump_cg )` in the source. Understanding the output takes a little practice, but isn't tremendously difficult.
+Once a debug compiler is built, a number of avenues are available. One of the simplest is tracing of the cg library calls. This is accomplished using the `-lc` switch (C compiler only), or specifying `#pragma on( dump_cg )` in the source. Understanding the output takes a little practice, but isn't tremendously difficult.
 
 Tracing the cg interface calls is often a good starting point when it isn't clear whether a problem is in the front end or back end. A review of the call trace typically shows whether the generated code corresponds to the calls (and hence the front end is incorrect) or the generated code is different (and hence the back end is incorrect).
 
@@ -42,7 +38,7 @@ Tracing the cg interface calls is often a good starting point when it isn't clea
 
 The C front end does not offer a whole lot in the way of debug instrumentation and hence a debugger with cleverly planted breakpoints and strategically selected watches is by far the most productive tool.
 
-There are, however, several useful routines callable from the debugger. Most of them are located in cfedump.c, but a few are also in cmac1.c.
+There are, however, several useful routines callable from the debugger. Most of them are located in `cfedump.c`, but a few are also in `cmac1.c`.
 
 The most basic way to use those routines is to simply execute them from the debugger using the call command, such as executing
 
@@ -54,19 +50,19 @@ A more interesting way is capturing the program's output and displaying it withi
 
 `vc DumpProgram`
 
-will call the DumpProgram and View its Captured output in a debugger window.
+will call the `DumpProgram` and View its Captured output in a debugger window.
 
-The above mentioned DumpProgram routine will print a human-readable version of the cfe's representation of the source module. Examine the cfedump.c module to see which functions are available. Keep in mind that if a function takes arguments, you must supply them.
+The above mentioned `DumpProgram` routine will print a human-readable version of the cfe's representation of the source module. Examine the `cfedump.c` module to see which functions are available. Keep in mind that if a function takes arguments, you must supply them.
 
-For instance the DumpStmt function takes a single argument of TREEPTR type. If you call it without any argument, it's almost certainly going to crash. But suppose you're debugging the AddrFold function in cdinit.c and the debugger stopped in the middle of it. You could run
+For instance the `DumpStmt` function takes a single argument of TREEPTR type. If you call it without any argument, it's almost certainly going to crash. But suppose you're debugging the `AddrFold` function in `cdinit.c` and the debugger stopped in the middle of it. You could run
 
 `vc DumpStmt(CurFuncNode)`
 
-to see what goodies the CurFuncNode global is pointing to. But you can also execute
+to see what goodies the `CurFuncNode` global is pointing to. But you can also execute
 
 `vc DumpStmt(tree)`
 
-to dump what the tree argument to AddrFold represents.
+to dump what the tree argument to `AddrFold` represents.
 
 The debugger includes a good expression evaluator so you shouldn't feel constrained in what information you can dump; you could for instance run
 
@@ -78,16 +74,16 @@ to dig a little deeper into the expression tree.
 
 The C++ front end provides a good amount of debug instrumentation in several flavours. There is considerable passive debugging help in the form of debug assertions. In some cases, simply running a debug version of the compiler will trigger an assertion and point in the direction of the problem.
 
-The C++ compiler also provides a way to dump various internal structures to the console. This is controlled through #pragma statements. See bld/plusplus/notes/debug.txt for further information.
+The C++ compiler also provides a way to dump various internal structures to the console. This is controlled through `#pragma` statements. See `bld/plusplus/notes/debug.txt` for further information.
 
 #### Debugging the Code Generator
 
-For diagnosing many problems related to code generation, a good way to start is with a breakpoint at the call to FixReturns in function Generate (in generate.c). Generate is called for every function in the program to generate its code.
+For diagnosing many problems related to code generation, a good way to start is with a breakpoint at the call to `FixReturns` in function Generate (in `generate.c`). Generate is called for every function in the program to generate its code.
 
 The code generator provides a wealth of debug routines to print internal data structures. These are mostly located in modules whose names start with dump. Taking a brief look at these modules to see what's available is highly recommended (needless to say, implementing additional dumping functions is always an option).
 
-The most useful function is DumpBlk. This function will dump the pseudo-assembly representation of the current function, with some additional information. While this pseudo-assembly is not formally documented, reading it is easy for anyone passingly familiar with assembler. All instructions are simple operations such as MOV, ADD, XOR, CALL, NOP. Results and operands are 'names', often machine registers or memory locations, but also constants and (initially) temporaries. It is often instructive to watch how
- the pseudo-assembly changes in the process of optimization and code generation, and running DumpBlk after each function call and viewing its output often shows where the code generation went wrong.
+The most useful function is `DumpBlk`. This function will dump the pseudo-assembly representation of the current function, with some additional information. While this pseudo-assembly is not formally documented, reading it is easy for anyone passingly familiar with assembler. All instructions are simple operations such as MOV, ADD, XOR, CALL, NOP. Results and operands are 'names', often machine registers or memory locations, but also constants and (initially) temporaries. It is often instructive to watch how
+ the pseudo-assembly changes in the process of optimization and code generation, and running `DumpBlk` after each function call and viewing its output often shows where the code generation went wrong.
 
 An example may be helpful. Consider the following C source code:
 
@@ -98,7 +94,7 @@ int foo( int a, int b )
 }
 ```
 
-Running DumpBlk early inside Generate will show the following output:
+Running `DumpBlk` early inside Generate will show the following output:
 
 ```
 002A93B0 Block 1(1) L002A4260 foo Depth 0
