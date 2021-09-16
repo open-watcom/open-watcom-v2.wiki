@@ -40,12 +40,12 @@ The `find_t` structure
 
 ```
 struct find_t {
-    char            reserved[21];       /* reserved for use by DOS    */
-    char            attrib;             /* attribute byte for file    */
-    unsigned short  wr_time;            /* time of last write to file */
-    unsigned short  wr_date;            /* date of last write to file */
-    unsigned long   size;               /* length of file in bytes    */
-    char            name[NAME_MAX+1];   /* null-terminated filename   */
+    unsigned short  cr_time;    /* creation time */
+    unsigned short  cr_date;    /* creation date */
+    unsigned short  ac_time;    /* last access time */
+    unsigned short  ac_date;    /* last access date */
+    unsigned long   sign;       /* LFN signature */
+    unsigned short  handle;     /* LFN search handle */
 };
 ```
 
@@ -80,9 +80,9 @@ typedef struct __doslfn_dta {
 } __doslfn_dta;
 ```
 
-This structure overlaps the reserved data area (21 bytes) in both structures. It is used only internally by the C run-time library, so it is not part of the public definition.
+It overlaps the reserved data area (21 bytes) in both structures. This structure is used only internally by the C run-time library, so it is not part of the public definition.
 
-The length of the `name` field in the find_t` and` dirent` structures is extended to support the entire long filename by changing the NAME_MAX macro. The LFN structure is a different size, but the layout is still same and only recompilation is required.
+The length of the `name` field in the find_t` and` dirent` structures is extended to support the entire long file name by changing the NAME_MAX macro. The LFN structure is a different size, but the layout is still the same and only recompilation is required.
 
 Working status for functions
 ----------------------------
