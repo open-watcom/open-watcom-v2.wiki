@@ -102,9 +102,9 @@ Working status for functions
 | \_dos\_open | dos.h | working |
 | \_dos\_findfirst, \_wdos\_findfirst | dos.h | working |
 | \_dos\_findnext, \_wdos\_findnext | dos.h | working |
+| \_dos\_findclose, \_wdos\_findclose | dos.h | working |
 | \_dos\_getfileattr | dos.h | working |
 | \_dos\_setfileattr | dos.h | working |
-| \_dos\_findclose, \_wdos\_findclose | dos.h | working |
 | access, _access, _waccess | io.h | working (but not in Win2k, patches welcome) |
 | chmod. _chmod, _wchmod | io.h | working |
 | open, _open, _wopen | io.h | working |
