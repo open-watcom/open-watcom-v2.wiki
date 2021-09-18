@@ -24,6 +24,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | designated initializers | yes ||
 | // comments | yes ||
 | preprocessor arithmetic done in intmax_t/uintmax_t | yes | with -za99 option |
+| preprocessor #line directive line number extended range 1-2147483647 | yes ||
 | mixed declarations and code | yes ||
 | macros with a variable number of arguments | yes ||
 | trailing comma allowed in enum declaration | yes ||
