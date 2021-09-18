@@ -9,7 +9,6 @@ When and if other C99 features will be added depends purely on how much effort c
 | Feature | Status | Notes |
 | ----------------------------------------------- | ----- | ------------------------------------ |
 | restricted character set support via digraphs | partialy | not fully :> is used as OW operator |
-| restricted character set support via trigraphs | yes ||
 | restricted pointers | yes | with -za99 option |
 | variable length arrays | - ||
 | flexible array members | - ||
