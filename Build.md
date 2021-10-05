@@ -44,19 +44,18 @@ Linux x64 64-bit        OW*                        gcc, clang
 Building the documentation requires additional tools some of which may not be readily available
 for all platforms. See [`docs/howto.txt`](https://raw.githubusercontent.com/open-watcom/open-watcom-v2/master/docs/howto.txt) for more information.
 
-Start by modifying `setvars.bat` (DOS/Windows), `setvars.cmd` (OS/2), or `setvars.sh` (Linux) to
-reflect your system. Copy appropriate `setvars` script outside OW directory tree and rename it
-to something useful (you can have multiple configurations). See the comments in the file for
-additional information. Of particular interest is the `OWROOT` variable that specifies the
-location of the source tree and the `OWTOOLS` variable that specifies which build compiler you
-intend to use.
-On Linux, remember to `source setvars.sh'.
+Start by modifying `your copy` of `setvars.bat` (DOS/Windows), `setvars.cmd` (OS/2), or `setvars.sh` 
+(Linux) to reflect your system. Copy appropriate `setvars` script outside OW directory tree and 
+rename it to something useful (you can have multiple files with different configuration). See 
+the comments in the file for additional information. Of particular interest is the `OWROOT` variable 
+that specifies the location of the OW source tree and the `OWTOOLS` variable that specifies which 
+build compiler you intend to use.
 
-In addition you need to configure your compiler's environment in `setvars`. This can typically
-be accomplished by calling an appropriate batch file or shell script. For example, Open Watcom
-comes with a script `owsetenv` that specifies how the path and other environment variables
-should be set. Visual C++ comes with similar batch files. We recommend that you make a copy of
-the the `setvars` script before modifying it.
+In addition you need to configure your compiler's environment. This can typically be accomplished 
+by calling an appropriate batch file or shell script. For example, Open Watcom comes with a script 
+`owsetenv` that specifies how the path and other environment variables should be set. 
+Visual C++ comes with similar batch files. You can add such calling on the beginning of
+`your copy of setvars`.
 
 *WARNING*: Some platforms (notably Windows 9x) require DOS style line endings in batch files.
 
