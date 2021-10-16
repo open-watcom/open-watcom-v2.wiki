@@ -74,8 +74,8 @@ The build and clean-up processes are handled by following scripts.
     You may want to run `builder cprel` from inside the `bld` directory after successfully
     building everything to copy the complete system to the release tree `rel`.
     
-    If you want build and copy binaries to the release tree `rel` then you can run build script
-    with parameter rel.
+    If you want build and copy binaries to the release tree `rel` then you can run `build rel` 
+    command instead of `build` command.
 
 2. `clean.bat` (DOS/Windows), `clean.cmd` (OS/2), or `clean.sh` (Linux). This script erases all
     the object files, executable files, etc. created by any part of build process so you can
