@@ -27,13 +27,13 @@ Functions that still need LFN support include:
 
 The following macros definition are conditionally changed for LFN.
 
-| Macro | DOS | DOS LFN | Windows | OS/2 |
-| --- | --: | --: | --: | --: |
-| NAME_MAX | 12 | 259 | 259 | 255 |
-| _MAX_PATH | 144 | 256 | 256 | 256 |
-| _MAX_DIR | 130 | 256 | 256 | 256 |
-| _MAX_FNAME | 9 | 256 | 256 | 256 |
-| _MAX_EXT | 5 | 256 | 256 | 256 |
+| Macro | DOS LFN || DOS | Windows | OS/2 |
+| --- | --: | --- | --: | --: | --: |
+| NAME_MAX | 259 || 12 | 259 | 255 |
+| _MAX_PATH | 256 || 144 | 256 | 256 |
+| _MAX_DIR | 256 || 130 | 256 | 256 |
+| _MAX_FNAME | 256 || 9 | 256 | 256 |
+| _MAX_EXT | 256 || 5 | 256 | 256 |
 
 
 The find_t structure
@@ -80,7 +80,7 @@ typedef struct __doslfn_dta {
 } __doslfn_dta;
 ```
 
-It overlaps the reserved data area (21 bytes) in both structures. This structure is used only internally by the C run-time library, so it is not part of the public definition.
+It overlaps the reserved data area (21 bytes) in both structures. This structure is used only internally by the C run-time library, so it is not part of the public definition. The `time/date` fields are handled by appropriate C run-time library function. The `sign` and `handle` fields are used by LFN internal processing.
 
 The length of the `name` field in the `find_t` and `dirent` structures is extended to support the entire long file name by changing the NAME_MAX macro. The LFN version of structure is a different size, but the layout is still the same and only recompilation is required.
 
