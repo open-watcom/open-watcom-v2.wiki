@@ -56,7 +56,7 @@ Some editors can only display 80 characters on a line, and using more
 can cause them to exhibit line wrap. This is only a guideline, and if
 more than 80 characters will enhance the legibility of the code, use
 wider source lines---but not too much wider. Lines longer than 100
-characters are supect and more than 130 columns is absolutely out of
+characters are suspect and more than 130 columns is absolutely out of
 the question.
 
 == C/{cpp} Source Code Formatting
