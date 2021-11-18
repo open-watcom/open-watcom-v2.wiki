@@ -608,7 +608,7 @@ do_something( array[3] );
 
 === Preprocessor Directives
 
-When a series of preprocessor directives (`#define`, `#include`, etc.) is conditionally processed, the directives between `#if` or `#ifdef` and the corresponding `#endif` should indented four or two spaces. For example:
+When a series of preprocessor directives (`#define`, `#include`, etc.) is conditionally processed, the directives between `#if` or `#ifdef` and the corresponding `#endif` should be indented four or two spaces. For example:
 
 ----
 #ifdef A_SYMBOL
