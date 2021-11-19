@@ -1140,7 +1140,7 @@ important on platforms where misaligned accesses incur significant penalties
 exceptions.
 
 However, for structures that describe external data stored in files, received
-over network links etc., proper alignment is ''critical''. In ideal case,
+over network links etc., proper alignment is ''critical''. In ideal cases,
 structures are designed to be naturally aligned and structure packing
 becomes irrelevant. In reality, many structures aren't naturally aligned
 (especially those designed on non-RISC architectures or by incompetent
