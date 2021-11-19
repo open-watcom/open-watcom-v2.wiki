@@ -1106,7 +1106,7 @@ modifier may help the compiler take advantage of additional optimization
 opportunities, and more importantly it helps programmers. If a programmer sees
 that a function takes a pointer to `const char`, he or she will
 know that the string won't be modified so it's not necessary to create a copy
-and it could be stored read-only memory.
+and it could be stored in read-only memory.
 
 === Use of 'static'
 
