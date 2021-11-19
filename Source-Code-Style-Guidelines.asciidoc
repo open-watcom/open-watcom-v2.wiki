@@ -841,7 +841,7 @@ body, and having a single function per line makes it easy to browse
 header files to find a specific function prototype. Note also that this
 is one case where you must violate the 80 characters per line guideline
 and not break the function prototype across multiple lines. For instance
-a couple of prototypes might declared as follows:
+a couple of prototypes might be declared as follows:
 
 ----
 extern bool          my_function( int arg1, int arg2 );
