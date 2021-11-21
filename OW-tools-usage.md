@@ -49,32 +49,32 @@ Following environment variables are setup per installation.
 
 Following environment variables are setup per \<host system\>.
 |Variable|Value|Description|
-|---|---|---|
+|---|---|:--|
 |PATH|\<path\>|add to PATH where OW host binaries are located, by example %WATCOM%\binw for DOS|
 
 For cross compilation following environment variables must be changed per \<target system\>.
 |Variable|Value|Description|
-|---|---|---|
+|---|---|:--|
 |INCLUDE|\<path\>|where target header files are located, by example %WATCOM%\h for DOS|
 
 ### DOS 16-bit target
 
 |compiler|target option|
-|---|---|
+|---|:--|
 |wcc|-bt=dos|
 |wpp|-bt=dos|
 |wcl|-bcl=dos|
 |owcc|-bdos|
 
 |Variable|host|Value|
-|---|---|---|
+|---|---|:--|
 |INCLUDE|Linux|$WATCOM/h|
 |INCLUDE|non-Linux|%WATCOM%\h|
 
 ### DOS 32-bit target (with DOS 32-bit Extender)
 
 |compiler|target option|DOS Extender|
-|---|---|---|
+|---|:--|:--|
 |wcc386|-bt=dos|any|
 |wpp386|-bt=dos|any|
 |wcl386|-bt=dos -l=dos4g|DOS4GW|
@@ -85,7 +85,7 @@ For cross compilation following environment variables must be changed per \<targ
 |owcc|-bdos32a|DOS32A|
 
 |Variable|host|Value|
-|---|---|---|
+|---|---|:--|
 |INCLUDE|Linux|$WATCOM/h|
 |INCLUDE|non-Linux|%WATCOM%\h|
 
@@ -93,7 +93,7 @@ For cross compilation following environment variables must be changed per \<targ
 
 16-bit target
 |compiler|target option|
-|---|---|
+|---|:--|
 |wcc|-bt=windows|
 |wpp|-bt=windows|
 |wcl|-bcl=windows|
@@ -101,84 +101,84 @@ For cross compilation following environment variables must be changed per \<targ
 
 32-bit target (with OW 32-bit WIN386 Extender)
 |compiler|target option|
-|---|---|
+|---|:--|
 |wcc386|-bt=windows|
 |wpp386|-bt=windows|
 |wcl386|-bt=windows -l=win386|
 |owcc|-bwin386|
 
 |Variable|host|Value|
-|---|---|---|
+|---|---|:--|
 |INCLUDE|Linux|$WATCOM/h:$WATCOM/h/win|
 |INCLUDE|non-Linux|%WATCOM%\h;%WATCOM%\h\win|
 
 ### Windows WIN32 target (32-bit)
 
 |compiler|target option|
-|---|---|
+|---|:--|
 |wcc386|-bt=nt|
 |wpp386|-bt=nt|
 |wcl386|-bcl=nt|
 |owcc|-bnt|
 
 |Variable|host|Value|
-|---|---|---|
+|---|---|:--|
 |INCLUDE|Linux|$WATCOM/h:$WATCOM/h/nt|
 |INCLUDE|non-Linux|%WATCOM%\h;%WATCOM%\h\nt|
 
 ## Linux target (32-bit only)
 
 |compiler|target option|
-|---|---|
+|---|:--|
 |wcc386|-bt=linux|
 |wpp386|-bt=linux|
 |wcl386|-bcl=linux|
 |owcc|-blinux|
 
 |Variable|host|Value|
-|---|---|---|
+|---|---|:--|
 |INCLUDE|Linux|$WATCOM/lh|
 |INCLUDE|non-Linux|%WATCOM%\lh|
 
 ### OS/2 16-bit target
 
 |compiler|target option|
-|---|---|
+|---|:--|
 |wcc|-bt=os2|
 |wpp|-bt=os2|
 |wcl|-bcl=os2|
 |owcc|-bos2|
 
 |Variable|host|Value|
-|---|---|---|
+|---|---|:--|
 |INCLUDE|Linux|$WATCOM/h:$WATCOM/h/os21x|
 |INCLUDE|non-Linux|%WATCOM%\h;%WATCOM%\h\os21x|
 
 ### OS/2 32-bit target
 
 |compiler|target option|
-|---|---|
+|---|:--|
 |wcc386|-bt=os2|
 |wpp386|-bt=os2|
 |wcl386|-bt=os2 -l=os2v2|
 |owcc|-bos2v2|
 
 |Variable|host|Value|
-|---|---|---|
+|---|---|:--|
 |INCLUDE|Linux|$WATCOM/h:$WATCOM/h/os2|
 |INCLUDE|non-Linux|%WATCOM%\h;%WATCOM%\h\os2|
 
 ### Netware target (32-bit)
 
 |compiler|target option|
-|---|---|
+|---|:--|
 |wcc386|-bt=netware|
 |wpp386|-bt=netware|
 |wcl386|-bcl=netware|
 |owcc|-bnetware|
 
 |Variable|host|Value|
-|---|---|---|
+|---|---|:--|
 |INCLUDE|Linux|$WATCOM/h:$WATCOM/novh|
 |INCLUDE|non-Linux|%WATCOM%\h;%WATCOM%\novh|
 
