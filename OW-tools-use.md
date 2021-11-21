@@ -39,7 +39,7 @@ Some OSes might need extra library paths, which can be added by the **`LIBPATH`*
 To cross compile, set the correct environment variables and a compile flag telling the compiler which target is intended.
 Without compile flags defining target, a native build is assumed.
 
-By default OW is setup for native compilation `"\<compilation target\> == \<host system\>"` that for such compilation no extra setup is necessary.
+By default OW is setup for native compilation `"<compilation target> == <host system>"` that for such compilation no extra setup is necessary.
 Following environment variables are setup per \<host system\>.
 |Variable|Value|Description|
 |---|---|---|
