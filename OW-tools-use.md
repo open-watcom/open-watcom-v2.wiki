@@ -40,10 +40,16 @@ To cross compile, set the correct environment variables and a compile flag telli
 Without compile flags defining target, a native build is assumed.
 
 By default OW is setup for native compilation `"<compilation target> == <host system>"` that for such compilation no extra setup is necessary.
-Following environment variables are setup per \<host system\>.
+Following environment variables are setup per installation.
 |Variable|Value|Description|
 |---|---|---|
 |WATCOM|\<path\>|where OW installation is located \<OW root\>|
+|WIPFC|\<path\>|where wipfc compiler supplementaly files are located \<wipfc subdirectory\>|
+|EDPATH|\<path\>|where vi editor script files are located \<eddat subdirectory\>|
+
+Following environment variables are setup per \<host system\>.
+|Variable|Value|Description|
+|---|---|---|
 |PATH|\<path\>|add to PATH where OW host binaries are located, by example %WATCOM%\binw for DOS|
 
 For cross compilation following environment variables must be changed.
