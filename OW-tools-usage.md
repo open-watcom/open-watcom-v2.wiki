@@ -6,7 +6,7 @@ Open Watcom comes with a very efficient native 16-bit compiler supporting DOS an
 
 ## Comparisons to other (cross-)compilers
 
-A striking difference compared to the **binutils**-based compilers (**gcc**, **clang**, **pcc**) when used as a cross compiler is that Open watcom only uses a single compiler (one for each target CPU architecture) and the target OS is determined by a compilation flag (see "cross compiling" below). Further, many OS-independent libraries lives in a generic architecture-specific location (**`$WATCOM/lib286`** and **`$WATCOM/lib386`**) and only libraries with OS-specific features are put into OS-specific sub-directories - this is thanks to the Open Watcom C runtime that is distributed together with the compiler. This means that it is very easy to use a single install of Open Watcom as a cross compiler for a wide range of OSes. In contrast, a cross-compile toolchain based on binutils typically requires building a target-specific ["trinity" of binutils, compiler and libc](https://wiki.osdev.org/GCC_Cross-Compiler). Another advantage of Open Watcom as a Win32 cross compiler is that the resulting binaries and libraries integrate nicely with the target OS. For example, [Python compiled with Open Watcom](http://lightningpython.org/) can load plugins compiled with **Visual_C++**. This is similar to how the different **binutils**-based compilers (often) can use libraries built with another **binutils**-based compiler. At this moment, the resulting binaries are not as optimized as those made by GCC.
+A striking difference compared to the **binutils**-based compilers (**gcc**, **clang**, **pcc**) when used as a cross compiler is that Open watcom only uses a single compiler (one for each target CPU architecture) and the target OS is determined by a compilation flag (see "cross compiling" below). Further, many OS-independent libraries lives in a generic architecture-specific location (**`$WATCOM/lib286`** and **`$WATCOM/lib386`**) and only libraries with OS-specific features are put into OS-specific sub-directories - this is thanks to the Open Watcom C runtime that is distributed together with the compiler. This means that it is very easy to use a single install of Open Watcom as a cross compiler for a wide range of OSes. In contrast, a cross-compile toolchain based on **binutils** typically requires building a target-specific ["trinity" of binutils, compiler and libc](https://wiki.osdev.org/GCC_Cross-Compiler). Another advantage of Open Watcom as a cross compiler is that the resulting binaries and libraries integrate nicely with the target OS. For example, [Python compiled with Open Watcom](http://lightningpython.org/) can load plugins compiled with **Visual_C++**. This is similar to how the different **binutils**-based compilers (often) can use libraries built with another **binutils**-based compiler. At this moment, the resulting binaries are not as optimized as those made by GCC.
 
 ## OW tools description
 
@@ -40,22 +40,22 @@ To cross compile, set the correct environment variables and a compile flag telli
 Without compile flags defining target, a native build is assumed.
 
 By default OW is setup for native compilation `"<compilation target> == <host system>"` that for such compilation no extra setup is necessary.
-Following environment variables are setup per installation.
-|Variable|Value|Description|
-|---|---|---|
-|WATCOM|\<path\>|where OW installation is located \<OW root\>|
-|WIPFC|\<path\>|where wipfc compiler supplementaly files are located \<wipfc subdirectory\>|
-|EDPATH|\<path\>|where vi editor script files are located \<eddat subdirectory\>|
-
-Following environment variables are setup per \<host system\>.
+Following environment variables are setup per `<installation>`.
 |Variable|Value|Description|
 |---|---|:--|
-|PATH|\<path\>|add to PATH where OW host binaries are located, by example %WATCOM%\binw for DOS|
+|WATCOM|`<path>`|where OW installation is located `<OW root>`|
+|WIPFC|`<path>`|where wipfc compiler supplementaly files are located `<wipfc subdirectory>`|
+|EDPATH|`<path>`|where vi editor script files are located `<eddat subdirectory>`|
 
-For cross compilation following environment variables must be changed per \<target system\>.
+Following environment variables are setup per `<host system>`.
 |Variable|Value|Description|
 |---|---|:--|
-|INCLUDE|\<path\>|where target header files are located, by example %WATCOM%\h for DOS|
+|PATH|`<path>`|add to PATH where OW host binaries are located, by example `%WATCOM%\binw` for DOS|
+
+For cross compilation following environment variables must be changed per `<target system>`.
+|Variable|Value|Description|
+|---|---|:--|
+|INCLUDE|`<path>`|where target header files are located, by example `%WATCOM%\h` for DOS|
 
 ### DOS 16-bit target
 
@@ -70,8 +70,8 @@ For cross compilation following environment variables must be changed per \<targ
 
 |Variable|host|Value|
 |---|---|:--|
-|INCLUDE|Linux|$WATCOM/h|
-|INCLUDE|non-Linux|%WATCOM%\h|
+|INCLUDE|Linux|`$WATCOM/h`|
+|INCLUDE|non-Linux|`%WATCOM%\h`|
 
 ### DOS 32-bit target (with DOS 32-bit Extender)
 
@@ -92,8 +92,8 @@ For cross compilation following environment variables must be changed per \<targ
 
 |Variable|host|Value|
 |---|---|:--|
-|INCLUDE|Linux|$WATCOM/h|
-|INCLUDE|non-Linux|%WATCOM%\h|
+|INCLUDE|Linux|`$WATCOM/h`|
+|INCLUDE|non-Linux|`%WATCOM%\h`|
 
 ### Windows WIN16 16-bit or 32-bit targets
 
@@ -119,8 +119,8 @@ For cross compilation following environment variables must be changed per \<targ
 
 |Variable|host|Value|
 |---|---|:--|
-|INCLUDE|Linux|$WATCOM/h:$WATCOM/h/win|
-|INCLUDE|non-Linux|%WATCOM%\h;%WATCOM%\h\win|
+|INCLUDE|Linux|`$WATCOM/h:$WATCOM/h/win`|
+|INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\h\win`|
 
 ### Windows WIN32 target (32-bit)
 
@@ -135,8 +135,8 @@ For cross compilation following environment variables must be changed per \<targ
 
 |Variable|host|Value|
 |---|---|:--|
-|INCLUDE|Linux|$WATCOM/h:$WATCOM/h/nt|
-|INCLUDE|non-Linux|%WATCOM%\h;%WATCOM%\h\nt|
+|INCLUDE|Linux|`$WATCOM/h:$WATCOM/h/nt`|
+|INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\h\nt`|
 
 ## Linux target (32-bit only)
 
@@ -151,8 +151,8 @@ For cross compilation following environment variables must be changed per \<targ
 
 |Variable|host|Value|
 |---|---|:--|
-|INCLUDE|Linux|$WATCOM/lh|
-|INCLUDE|non-Linux|%WATCOM%\lh|
+|INCLUDE|Linux|`$WATCOM/lh`|
+|INCLUDE|non-Linux|`%WATCOM%\lh`|
 
 ### OS/2 16-bit target
 
@@ -167,8 +167,8 @@ For cross compilation following environment variables must be changed per \<targ
 
 |Variable|host|Value|
 |---|---|:--|
-|INCLUDE|Linux|$WATCOM/h:$WATCOM/h/os21x|
-|INCLUDE|non-Linux|%WATCOM%\h;%WATCOM%\h\os21x|
+|INCLUDE|Linux|`$WATCOM/h:$WATCOM/h/os21x`|
+|INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\h\os21x`|
 
 ### OS/2 32-bit target
 
@@ -183,8 +183,8 @@ For cross compilation following environment variables must be changed per \<targ
 
 |Variable|host|Value|
 |---|---|:--|
-|INCLUDE|Linux|$WATCOM/h:$WATCOM/h/os2|
-|INCLUDE|non-Linux|%WATCOM%\h;%WATCOM%\h\os2|
+|INCLUDE|Linux|`$WATCOM/h:$WATCOM/h/os2`|
+|INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\h\os2`|
 
 ### Netware target (32-bit)
 
@@ -199,7 +199,7 @@ For cross compilation following environment variables must be changed per \<targ
 
 |Variable|host|Value|
 |---|---|:--|
-|INCLUDE|Linux|$WATCOM/h:$WATCOM/novh|
-|INCLUDE|non-Linux|%WATCOM%\h;%WATCOM%\novh|
+|INCLUDE|Linux|`$WATCOM/h:$WATCOM/novh`|
+|INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\novh`|
 
 Some packages may need a [proprietary set of libraries and headers from Novell](https://archive.today/2014.10.17-203728/http://www.novell.com/coolsolutions/trench/411.html).
