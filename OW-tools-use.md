@@ -41,14 +41,16 @@ Without compile flags defining target, a native build is assumed.
 
 Common Environment variables for all targets:
 
-By default OW is setup for native compilation "<compilation target> == <host system>" that for such compilation no extra setup is necessary.
-Following environment variables are setup per <host system>.
+By default OW is setup for native compilation "\<compilation target\> == \<host system\>" that for such compilation no extra setup is necessary.
+Following environment variables are setup per \<host system\>.
 |Variable|Value|Description|
 |---|---|---|
 |WATCOM|\<path\>|where OW installation is located \<OW root\>|
 |PATH|\<path\>|add to PATH where OW host binaries are located, by example %WATCOM%\binw for DOS|
 
 For cross compilation following environment variables must be changed.
+|Variable|Value|Description|
+|---|---|---|
 |INCLUDE|\<path\>|where target header files are located, by example %WATCOM%\h for DOS|
 
 ### DOS 16-bit target
@@ -142,8 +144,6 @@ For cross compilation following environment variables must be changed.
 |---|---|---|
 |INCLUDE|Linux|$WATCOM/h:$WATCOM/h/os21x|
 |INCLUDE|non-Linux|%WATCOM%\h;%WATCOM%\h\os21x|
-|LIBPATH|Linux|$WATCOM/binp/dll|
-|LIBPATH|non-Linux|%WATCOM%\binp\dll|
 
 ### OS/2 32-bit target
 
@@ -158,8 +158,6 @@ For cross compilation following environment variables must be changed.
 |---|---|---|
 |INCLUDE|Linux|$WATCOM/h:$WATCOM/h/os2|
 |INCLUDE|non-Linux|%WATCOM%\h;%WATCOM%\h\os2|
-|LIBPATH|Linux|$WATCOM/binp/dll|
-|LIBPATH|non-Linux|%WATCOM%\binp\dll|
 
 ### Netware target (32-bit)
 
@@ -174,7 +172,5 @@ For cross compilation following environment variables must be changed.
 |---|---|---|
 |INCLUDE|Linux|$WATCOM/h:$WATCOM/novh|
 |INCLUDE|non-Linux|%WATCOM%\h;%WATCOM%\novh|
-|LIBPATH|Linux|$WATCOM/nlm|
-|LIBPATH|non-Linux|%WATCOM%\nlm|
 
-Some packages may need a [proprietary set of libraries and headers from Novell](https://archive.today/2014.10.17-203728/http://www.novell.com/coolsolutions/trench/411.html), which have been packaged in AUR: {{AUR|ow-netware_ndk}}{{Broken package link|package not found}}
+Some packages may need a [proprietary set of libraries and headers from Novell](https://archive.today/2014.10.17-203728/http://www.novell.com/coolsolutions/trench/411.html).
