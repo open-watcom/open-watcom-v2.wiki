@@ -2,6 +2,7 @@
 - [Building](Build)
 - [Notes](Notes)
 - [Debugging](Debugging)
+- [Use OW with CMake](Use OW with CMake)
 - [Compiler Architecture](Compiler-Architecture)
 - [Compiler and Code Generator Debugging](Compiler-and-Code-Generator-Debugging)
 - [Open Watcom Documentation](Open-Watcom-Documentation)
