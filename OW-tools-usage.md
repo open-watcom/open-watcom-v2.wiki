@@ -63,7 +63,9 @@ For cross compilation following environment variables must be changed per \<targ
 |---|:--|
 |wcc|-bt=dos|
 |wpp|-bt=dos|
+|wfc||
 |wcl|-bcl=dos|
+|wfl|-l=dos or -lr|
 |owcc|-bdos|
 
 |Variable|host|Value|
@@ -77,9 +79,13 @@ For cross compilation following environment variables must be changed per \<targ
 |---|:--|:--|
 |wcc386|-bt=dos|any|
 |wpp386|-bt=dos|any|
+|wfc386||any|
 |wcl386|-bt=dos -l=dos4g|DOS4GW|
 |wcl386|-bt=dos -l=causeway|Causeway|
 |wcl386|-bt=dos -l=dos32a|DOS32A|
+|wfl386|-l=dos4g|DOS4GW|
+|wfl386|-l=causeway|Causeway|
+|wfl386|-l=dos32a|DOS32A|
 |owcc|-bdos4g|DOS4GW|
 |owcc|-bcauseway|Causeway|
 |owcc|-bdos32a|DOS32A|
@@ -96,7 +102,9 @@ For cross compilation following environment variables must be changed per \<targ
 |---|:--|
 |wcc|-bt=windows|
 |wpp|-bt=windows|
+|wfc||
 |wcl|-bcl=windows|
+|wfl|-l=windows|
 |owcc|-bwindows|
 
 32-bit target (with OW 32-bit WIN386 Extender)
@@ -104,7 +112,9 @@ For cross compilation following environment variables must be changed per \<targ
 |---|:--|
 |wcc386|-bt=windows|
 |wpp386|-bt=windows|
+|wfc386||
 |wcl386|-bt=windows -l=win386|
+|wfl386|-l=win386|
 |owcc|-bwin386|
 
 |Variable|host|Value|
@@ -118,7 +128,9 @@ For cross compilation following environment variables must be changed per \<targ
 |---|:--|
 |wcc386|-bt=nt|
 |wpp386|-bt=nt|
+|wfc386||
 |wcl386|-bcl=nt|
+|wfl386|-l=nt|
 |owcc|-bnt|
 
 |Variable|host|Value|
@@ -132,7 +144,9 @@ For cross compilation following environment variables must be changed per \<targ
 |---|:--|
 |wcc386|-bt=linux|
 |wpp386|-bt=linux|
+|wfc386||
 |wcl386|-bcl=linux|
+|wfl386|-l=linux|
 |owcc|-blinux|
 
 |Variable|host|Value|
@@ -146,7 +160,9 @@ For cross compilation following environment variables must be changed per \<targ
 |---|:--|
 |wcc|-bt=os2|
 |wpp|-bt=os2|
+|wfc||
 |wcl|-bcl=os2|
+|wfl|-l=os2 or -lp|
 |owcc|-bos2|
 
 |Variable|host|Value|
@@ -160,7 +176,9 @@ For cross compilation following environment variables must be changed per \<targ
 |---|:--|
 |wcc386|-bt=os2|
 |wpp386|-bt=os2|
+|wfc386||
 |wcl386|-bt=os2 -l=os2v2|
+|wfl386|-l=os2v2|
 |owcc|-bos2v2|
 
 |Variable|host|Value|
@@ -174,7 +192,9 @@ For cross compilation following environment variables must be changed per \<targ
 |---|:--|
 |wcc386|-bt=netware|
 |wpp386|-bt=netware|
+|wfc386||
 |wcl386|-bcl=netware|
+|wfl386|-l=netware|
 |owcc|-bnetware|
 
 |Variable|host|Value|
