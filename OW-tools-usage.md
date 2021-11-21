@@ -1,4 +1,4 @@
-# Open Watcom tools use
+# Open Watcom tools usage
 
 ## Introduction
 
