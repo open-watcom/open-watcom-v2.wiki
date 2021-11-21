@@ -99,6 +99,7 @@ For cross compilation following environment variables must be changed per \<targ
 |compiler|target option|
 |---|---|
 |wcc386|-bt=windows|
+|wpp386|-bt=windows|
 |wcl386|-bt=windows -l=win386|
 |owcc|-bwin386|
 
