@@ -52,7 +52,7 @@ Following environment variables are setup per \<host system\>.
 |---|---|---|
 |PATH|\<path\>|add to PATH where OW host binaries are located, by example %WATCOM%\binw for DOS|
 
-For cross compilation following environment variables must be changed.
+For cross compilation following environment variables must be changed per \<target system\>.
 |Variable|Value|Description|
 |---|---|---|
 |INCLUDE|\<path\>|where target header files are located, by example %WATCOM%\h for DOS|
