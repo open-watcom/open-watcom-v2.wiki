@@ -8,9 +8,9 @@ Open Watcom comes with a very efficient native 16-bit compiler supporting DOS an
 
 A striking difference compared to the **binutils**-based compilers (**gcc**, **clang**, **pcc**) when used as a cross compiler is that Open watcom only uses a single compiler (one for each target CPU architecture) and the target OS is determined by a compilation flag (see "cross compiling" below). Further, many OS-independent libraries lives in a generic architecture-specific location (**`$WATCOM/lib286`** and **`$WATCOM/lib386`**) and only libraries with OS-specific features are put into OS-specific sub-directories - this is thanks to the Open Watcom C runtime that is distributed together with the compiler. This means that it is very easy to use a single install of Open Watcom as a cross compiler for a wide range of OSes. In contrast, a cross-compile toolchain based on binutils typically requires building a target-specific ["trinity" of binutils, compiler and libc](https://wiki.osdev.org/GCC_Cross-Compiler). Another advantage of Open Watcom as a Win32 cross compiler is that the resulting binaries and libraries integrate nicely with the target OS. For example, [Python compiled with Open Watcom](http://lightningpython.org/) can load plugins compiled with **Visual_C++**. This is similar to how the different **binutils**-based compilers (often) can use libraries built with another **binutils**-based compiler. At this moment, the resulting binaries are not as optimized as those made by GCC.
 
-# Open Watcom tools description
+## OW tools description
 
-## 16-bit x86 compilers
+### 16-bit x86 compilers
 
 The 16-bit x86 compilers finds its OS-independent libraries in the **`$WATCOM/lib286`** directory and its OS-dependent libraries in **`$WATCOM/lib286/${target_os}`** sub-directory.
 Some OSes might need extra library paths, which can be added by the **`LIBPATH`** environment variable.
@@ -22,7 +22,7 @@ Some OSes might need extra library paths, which can be added by the **`LIBPATH`*
 - **`wfl :`** the 16-bit "compile and link" utility for Fortran
 - **`owcc:`** the POSIX compatible "compile and link" utility. Set CC=owcc in a project depending on GNU makefiles.
 
-## 32-bit x86 compilers
+### 32-bit x86 compilers
 
 The 32-bit x86 compilers finds its OS-independent libraries in the **`$WATCOM/lib386`** directory and its OS-dependent libraries in **`$WATCOM/lib386/${target_os}`** sub-directory.
 Some OSes might need extra library paths, which can be added by the **`LIBPATH`** environment variable.
