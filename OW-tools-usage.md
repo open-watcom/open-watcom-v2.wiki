@@ -20,7 +20,7 @@ Some OSes might need extra library paths, which can be added by the **`LIBPATH`*
 - **`wfc :`** the 16-bit "compile only" Fortran compiler
 - **`wcl :`** the 16-bit "compile and link" utility for C/C++
 - **`wfl :`** the 16-bit "compile and link" utility for Fortran
-- **`owcc:`** the POSIX compatible "compile and link" utility. Set CC=owcc in a project depending on GNU makefiles.
+- **`owcc:`** the POSIX compatible "compile and link" utility. Set **`CC=owcc`** in a project depending on GNU makefiles.
 
 ### 32-bit x86 compilers
 
@@ -71,14 +71,18 @@ For cross compilation following environment variables must be changed per \<targ
 |INCLUDE|Linux|$WATCOM/h|
 |INCLUDE|non-Linux|%WATCOM%\h|
 
-### DOS 32-bit target (DOS4GW Extender)
+### DOS 32-bit target (with DOS 32-bit Extender)
 
-|compiler|target option|
-|---|---|
-|wcc386|-bt=dos|
-|wpp386|-bt=dos|
-|wcl386|-bt=dos -l=dos4g|
-|owcc|-bdos4g|
+|compiler|target option|DOS Extender|
+|---|---|---|
+|wcc386|-bt=dos|any|
+|wpp386|-bt=dos|any|
+|wcl386|-bt=dos -l=dos4g|DOS4GW|
+|wcl386|-bt=dos -l=causeway|Causeway|
+|wcl386|-bt=dos -l=dos32a|DOS32A|
+|owcc|-bdos4g|DOS4GW|
+|owcc|-bcauseway|Causeway|
+|owcc|-bdos32a|DOS32A|
 
 |Variable|host|Value|
 |---|---|---|
@@ -95,7 +99,7 @@ For cross compilation following environment variables must be changed per \<targ
 |wcl|-bcl=windows|
 |owcc|-bwindows|
 
-32-bit target (use OW 32-bit Extender)
+32-bit target (with OW 32-bit WIN386 Extender)
 |compiler|target option|
 |---|---|
 |wcc386|-bt=windows|
