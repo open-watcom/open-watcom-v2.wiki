@@ -4,7 +4,7 @@ For cross-compilation it is not necessary to create special CMake file, because 
 CMake with OW can be used only on Windows and Linux hosts (OW doesn't support OSX).
 Below is command line setup for native and cross-compilation build with OW.
 
-|Target build|CMake command line options|
+|Target build|CMake command line OW specific options|
 |---|---|
 |native Windows|-G "Watcom WMake"|
 |native Linux|-G "Watcom WMake"|
