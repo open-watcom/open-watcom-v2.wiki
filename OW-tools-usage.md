@@ -12,9 +12,6 @@ A striking difference compared to the **binutils**-based compilers (**gcc**, **c
 
 ### 16-bit x86 compilers
 
-The 16-bit x86 compilers finds its OS-independent libraries in the **`$WATCOM/lib286`** directory and its OS-dependent libraries in **`$WATCOM/lib286/${target_os}`** sub-directory.
-Some OSes might need extra library paths, which can be added by the **`LIBPATH`** environment variable.
-
 - **`wcc :`** the 16-bit "compile only" C compiler
 - **`wpp :`** the 16-bit "compile only" C++ compiler
 - **`wfc :`** the 16-bit "compile only" Fortran compiler
@@ -22,10 +19,10 @@ Some OSes might need extra library paths, which can be added by the **`LIBPATH`*
 - **`wfl :`** the 16-bit "compile and link" utility for Fortran
 - **`owcc:`** the POSIX compatible "compile and link" utility. Set **`CC=owcc`** in a project depending on GNU makefiles.
 
-### 32-bit x86 compilers
-
-The 32-bit x86 compilers finds its OS-independent libraries in the **`$WATCOM/lib386`** directory and its OS-dependent libraries in **`$WATCOM/lib386/${target_os}`** sub-directory.
+The 16-bit x86 compilers finds its OS-independent libraries in the **`$WATCOM/lib286`** directory and its OS-dependent libraries in **`$WATCOM/lib286/${target_os}`** sub-directory.
 Some OSes might need extra library paths, which can be added by the **`LIBPATH`** environment variable.
+
+### 32-bit x86 compilers
 
 - **`wcc386:`** the 32-bit "compile only" C compiler
 - **`wpp386:`** the 32-bit "compile only" C++ compiler
@@ -33,6 +30,9 @@ Some OSes might need extra library paths, which can be added by the **`LIBPATH`*
 - **`wcl386:`** the 32-bit "compile and link" utility for C/C++
 - **`wfl386:`** the 32-bit "compile and link" utility for Fortran
 - **`owcc  :`** the POSIX compatible "compile and link" utility. Set **`CC=owcc`** in a project depending on GNU makefiles.
+
+The 32-bit x86 compilers finds its OS-independent libraries in the **`$WATCOM/lib386`** directory and its OS-dependent libraries in **`$WATCOM/lib386/${target_os}`** sub-directory.
+Some OSes might need extra library paths, which can be added by the **`LIBPATH`** environment variable.
 
 ## (Cross-)compilation : Common settings
 
