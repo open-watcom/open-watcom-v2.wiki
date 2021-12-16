@@ -27,7 +27,7 @@ One per month releases (if any change) is stored on Github
 [`OW Monthly Release`](https://github.com/open-watcom/open-watcom-v2/releases)
 
 Older [`Binary installers`](https://sourceforge.net/projects/openwatcom/files/) of this version of Open Watcom
-can be downloaded from SourceForge. The binaries are refreshed on an irregular schedule.
+can be downloaded from SourceForge.
 
 Bug reports, enhancement requests, and related discussion should be done on the GitHub site issues
 list.
