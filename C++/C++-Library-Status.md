@@ -1,87 +1,92 @@
 
 The list below, organized by header file, gives more details about how much of the C++ library
-is currently available and what parts remain to be implemented (relative to the 1998 standard).
-It also contains a few implementation notes that may be of interest to some users. Although
-incomplete, this list is intended to eventually be a reference for OWCPPLIB users as well as a
-TODO list for potential contributors.
+is currently available and what parts remain to be implemented relative to the 1998 standard
+(with additional information about C++ 2011 support where appropriate). It also contains a few
+implementation notes that may be of interest to some users. This list is intended to be a
+reference for OWCPPLIB users and serve as a TODO list for potential contributors.
+
+All of header files of the C++ 2011 standard are listed here, and all of these header files
+exist in the Open Watcom distribution. Many of the C++ 2011 headers are little more than
+placeholders at this time. They do allow programs that include those headers to compile,
+although in many cases none of the C++ 2011 content is actually available. It is our hope that
+will change in time.
 
 ### `<algorithm>`
 
-The following algorithms, shown in the order in which they appear in the standard, are missing
-from `algorithm` and are currently unimplemented. This list is complete in the sense that all
-other algorithms as specified by the 2011 standard should be present.
+The following algorithms, shown in the order in which they appear in the C++ 2011 standard, are
+missing from `algorithm` and are currently unimplemented. This list is complete in the sense
+that all other algorithms as specified by the 2011 standard should be present. Algorithms that
+are specific to C++ 2011 are shown with a `[2011]` prefix.
 
 #### Non-modifying Sequence Operations
 
-    is_permutation( Forward1, Forward1, Forward2 )
-    is_permutation( Forward1, Forward1, Forward2, Predicate )
+    [2011] is_permutation( Forward1, Forward1, Forward2 )
+    [2011] is_permutation( Forward1, Forward1, Forward2, Predicate )
 
-#### Modifying Sequence Operations
+#### Mutating Sequence Operations
 
-    copy_n( Input, Size, Output )
-    copy_if( Input, Input, Output, Predicate )
-    move( Input, Input, Output )
-    move_backward( Bidirectional1, Bidirectional1, Bidirectional2 )
-    rotate( Forward, Forward, Forward )
-    rotate_copy( Forward, Forward, Forward, Output )
-    shuffle( RandomAccess, RandomAccess, UniformRNG)
-
-#### Partitions
-
-    is_partitioned( Input, Input, Predicate )
-    partition( Forward, Forward, Predicate )
-    stable_partition( Bidirectional, Bidirectional, Predicate )
-    partition_copy( Input, Input, Output1, Output2, Predicate )
-    partition_point( Forward, Forward, Predicate )
+    [2011] copy_n( Input, Size, Output )
+    [2011] copy_if( Input, Input, Output, Predicate )
+    [2011] move( Input, Input, Output )
+    [2011] move_backward( Bidirectional1, Bidirectional1, Bidirectional2 )
+           rotate( Forward, Forward, Forward )
+           rotate_copy( Forward, Forward, Forward, Output )
+           random_shuffle( RandomAccess, RandomAccess )
+           random_shuffle( RandomAccess, RandomAccess, RandomNumberGenerator)
+    [2011] is_partitioned( Input, Input, Predicate )
+           partition( Forward, Forward, Predicate )
+           stable_partition( Bidirectional, Bidirectional, Predicate )
+    [2011] partition_copy( Input, Input, Output1, Output2, Predicate )
+    [2011] partition_point( Forward, Forward, Predicate )
 
 #### Sorting and Related Operations
 
-    equal_range( Forward, Forward, const T& )
-    equal_range( Forward, Forward, const T&, Compare )
-    includes( Input1, Input1, Input2, Input )
-    includes( Input1, Input1, Input2, Input2, Compare )
-    inplace_merge( Bidirectional, Bidirectional, Bidirectional )
-    inplace_merge( Bidirectional, Bidirectional, Bidirectional, Compare )
-    is_heap( RandomAccess, RandomAccess )
-    is_heap( RandomAccess, RandomAccess, Compare )
-    is_heap_until( RandomAccess, RandomAccess )
-    is_heap_until( RandomAccess, RandomAccess, Compare )
-    is_sorted( Forward, Forward )
-    is_sorted( Forward, Forward, Compare )
-    is_sorted_until( Forward, Forward )
-    is_sorted_until( Forward, Forward, Compare )
-    lower_bound( Forward, Forward, const T& )
-    lower_bound( Forward, Forward, const T&, Compare )
-    max( initializer_list )
-    max( initializer_list, Compare )
-    merge( Input1, Input1, Input2, Input2, Output result )
-    merge( Input1, Input1, Input2, Input2, Output result, Compare )
-    min( initializer_list )
-    min( initializer_list, Compare )
-    minmax( const T& )
-    minmax( const T&, Compare )
-    minmax( initializer_list )
-    minmax( initializer_list, Compare )
-    minmax_element( Forward, Forward )
-    minmax_element( Forward, Forward, Compare )
-    nth_element( RandomAccess, RandomAccess, RandomAccess )
-    nth_element( RandomAccess, RandomAccess, RandomAccess, Compare )
-    partial_sort( RandomAccess, RandomAccess, RandomAccess )
-    partial_sort( RandomAccess, RandomAccess, RandomAccess, Compare )
-    partial_sort_copy( Input, Input, RandomAccess, RandomAccess )
-    partial_sort_copy( Input, Input, RandomAccess, RandomAccess, Compare )
-    set_difference( Input1, Input1, Input2, Input2, Output )
-    set_difference( Input1, Input1, Input2, Input2, Output, Compare )
-    set_intersection( Input1, Input1, Input2, Input2, Output )
-    set_intersection( Input1, Input1, Input2, Input2, Output, Compare )
-    set_symmetric_difference( Input1, Input1, Input2, Input2, Output )
-    set_symmetric_difference( Input1, Input1, Input2, Input2, Output, Compare )
-    set_union( Input1, Input1, Input2, Input2, Output )
-    set_union( Input1, Input1, Input2, Input2, Output, Compare )
-    stable_sort( RandomAccess, RandomAccess )
-    stable_sort( RandomAccess, RandomAccess, Compare )
-    upper_bound( Forward, Forward, const T& )
-    upper_bound( Forward, Forward, const T& , Compare )
+           stable_sort( RandomAccess, RandomAccess )
+           stable_sort( RandomAccess, RandomAccess, Compare )
+           partial_sort( RandomAccess, RandomAccess, RandomAccess )
+           partial_sort( RandomAccess, RandomAccess, RandomAccess, Compare )
+           partial_sort_copy( Input, Input, RandomAccess, RandomAccess )
+           partial_sort_copy( Input, Input, RandomAccess, RandomAccess, Compare )
+    [2011] is_sorted( Forward, Forward )
+    [2011] is_sorted( Forward, Forward, Compare )
+    [2011] is_sorted_until( Forward, Forward )
+    [2011] is_sorted_until( Forward, Forward, Compare )
+           nth_element( RandomAccess, RandomAccess, RandomAccess )
+           nth_element( RandomAccess, RandomAccess, RandomAccess, Compare )
+           lower_bound( Forward, Forward, const T& )
+           lower_bound( Forward, Forward, const T&, Compare )
+           upper_bound( Forward, Forward, const T& )
+           upper_bound( Forward, Forward, const T& , Compare )
+           equal_range( Forward, Forward, const T& )
+           equal_range( Forward, Forward, const T&, Compare )
+           merge( Input1, Input1, Input2, Input2, Output result )
+           merge( Input1, Input1, Input2, Input2, Output result, Compare )
+    [2011] inplace_merge( Bidirectional, Bidirectional, Bidirectional )
+    [2011] inplace_merge( Bidirectional, Bidirectional, Bidirectional, Compare )
+           includes( Input1, Input1, Input2, Input )
+           includes( Input1, Input1, Input2, Input2, Compare )
+           set_union( Input1, Input1, Input2, Input2, Output )
+           set_union( Input1, Input1, Input2, Input2, Output, Compare )
+           set_intersection( Input1, Input1, Input2, Input2, Output )
+           set_intersection( Input1, Input1, Input2, Input2, Output, Compare )
+           set_difference( Input1, Input1, Input2, Input2, Output )
+           set_difference( Input1, Input1, Input2, Input2, Output, Compare )
+           set_symmetric_difference( Input1, Input1, Input2, Input2, Output )
+           set_symmetric_difference( Input1, Input1, Input2, Input2, Output, Compare )
+    [2011] is_heap( RandomAccess, RandomAccess )
+    [2011] is_heap( RandomAccess, RandomAccess, Compare )
+    [2011] is_heap_until( RandomAccess, RandomAccess )
+    [2011] is_heap_until( RandomAccess, RandomAccess, Compare )
+    [2011] min( initializer_list )
+    [2011] min( initializer_list, Compare )
+    [2011] max( initializer_list )
+    [2011] max( initializer_list, Compare )
+    [2011] minmax( const T& )
+    [2011] minmax( const T&, Compare )
+    [2011] minmax( initializer_list )
+    [2011] minmax( initializer_list, Compare )
+    [2011] minmax_element( Forward, Forward )
+    [2011] minmax_element( Forward, Forward, Compare )
 
 The OWCPPLIB implementation of `unique` does not follow the precise letter of the 1998 standard.
 This is common since the standard is defective in this regard. See ["Unique effects unclear when

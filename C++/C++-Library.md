@@ -1,26 +1,26 @@
 
-The earlier Watcom C++ compiler came with an old-style C++ library that predated even the 1998
+The original Watcom C++ compiler came with an old-style C++ library that predated even the 1998
 standard. We have been modernizing this library by adding the missing components and updating
 the existing components. Our implementation is entirely fresh. We do not use any third party
 library components. This allows us to take advantage of Open Watcom's unique features while
-working around, if necessary, Open Watcom's limitations and bugs. See the
-[Design Philosophy](#DesignPhilosophy) section below for more details about the design criteria
-and goals for the Open Watcom C++ library (OWCPPLIB).
+working around, if necessary, Open Watcom's limitations and bugs. See the [Design
+Philosophy](#DesignPhilosophy) section below for more details about the design criteria and
+goals for the Open Watcom C++ library (OWCPPLIB).
 
-Currently OWCPPLIB is in an unfinished, immature state. Relative to the C++ 2011 standard maybe
-only 1/3 of the required library components are available. Also, due to limitations in the Open
-Watcom C++ compiler, many library components can only be partial implemented or, in some cases,
-not implemented at all. For example, the lack of rvalue reference support in the compiler means
-all move constructors and move assignment operators are not yet implemented. Producing a fully
-standard comformant library will thus require enhancements to the compiler.
+Currently OWCPPLIB is in an unfinished state. Relative to the C++ 1998 standard about 3/4 of the
+required library components are available. Some library components from the C++ 2011 standard
+have also been implemented, but C++ 2011 support is minimal. Also, due to limitations in the
+Open Watcom C++ compiler, many library components can only be partial implemented or, in some
+cases, not implemented at all. See the [C++ Library Status](C++-Library-Status) section for more
+information.
 
 <a name="DesignPhilosophy"></a>
 Design Philosophy
 -----------------
 
-One might ask, "How is the OWCPPLIB different from other C++ library implementations?" In this
-section we attempt to answer that question by making explicit the design criteria and goals for
-the OWCPPLIB project. The order of the items below is not significant.
+In this section we attempt to answer the question of how the Open Watcom C++ library (OWCPPLIB)
+is different from other C++ libraries by making explicit the design criteria and goals for the
+OWCPPLIB project. The order of the items below is not significant.
 
 + *Clarity of Presentation*. Writing clear code is, of course, always good. In the case of an
   open source C++ library where essentially all of the code is in header files, clarity seems
@@ -51,11 +51,11 @@ the OWCPPLIB project. The order of the items below is not significant.
 Modernizing IOStreams
 ---------------------
 
-Open Watcom C++ is currently using a "classic" (old style) IOStreams library that is located in
-namespace `std`. This is somewhat odd. One would normally expect a classic library to be in the
-global name space and to only find a standard version of IOStreams in namespace `std`. However,
-the current situation does allow Open Watcom to compile many simple I/O examples according to
-the standard.
+Open Watcom C++ is currently using a "classic" (old style) IOStreams library in namespace `std`.
+This is somewhat odd. One would normally expect the classic library to be in the global name
+space and to only find a standard version of IOStreams in namespace `std`. However, the current
+situation does allow Open Watcom to compile many simple I/O examples according to the standard
+(e.g., programs that talk about `std::cout`).
 
 Standard IOStreams differs from the classic library in many respects and advanced users of the
 library will quickly encounter the differences. Here are two of those differences:
@@ -68,20 +68,15 @@ library will quickly encounter the differences. Here are two of those difference
 
 Although this is a work in progress, we intend to upgrade Open Watcom's IOStreams library so
 that it will conform to the standard. The approach we are taking is to, in effect, rewrite the
-entire library from scratch. In particular, we will build the new library in a temporary name
+entire library from scratch. One approach might be to build the new library in a temporary name
 space so that it does not interfer with the existing library while it is under construction.
 Although the new library will be written "from scratch" we expect to be able to borrow
 significant sections of logic, if not actual code, from the existing IOStreams library.
 
-When the new library is ready the name spaces will be renamed to swap the new library into
-namespace `std` and the old library into the temporary name space. If the result is a major
-disaster, the libraries can be swapped back if necessary. Otherwise, once the new library has
-stablized the old library can, perhaps, be eliminated entirely.
-
 The new library will be built from the bottom up. Since standard IOStreams is heavily dependent
-on locales, the first step will be to provide standard locales for Open Watcom (this can be done
-directly in namespace `std` since there is no existing locale code to conflict). Once this is
-done the IOStream class hierarchy can be built, starting with `ios_base` and working down the
+on locales, the first step might be to provide standard locales for Open Watcom (this can be
+done directly in namespace `std` since there is no existing locale code to conflict). Once this
+is done the IOStream class hierarchy can be built, starting with `ios_base` and working down the
 inheritance graph toward `iostream`.
 
 Special Features
