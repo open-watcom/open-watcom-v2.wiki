@@ -4,7 +4,7 @@
 - [Debugging](Debugging)
 - [OW tools usage](OW-tools-usage)
 - [OW tools usage with CMake](OW-tools-usage-with-CMake)
-- [OW tools Usage with Visual Studio Code](OW-tools-usage-with-VSCode)
+- [OW tools usage with Visual Studio Code](OW-tools-usage-with-VSCode)
 - [Compiler Architecture](Compiler-Architecture)
 - [Compiler and Code Generator Debugging](Compiler-and-Code-Generator-Debugging)
 - [Open Watcom Documentation](Open-Watcom-Documentation)
