@@ -4,7 +4,7 @@
 Install Open Watcom V2 with DOS target operating system and environment variables. Install Visual Studio Code with C/C++, CMake, and CMake Tools extensions.
 
 ## Configuration:
-`Ctrl+Shift+P> CMake: Edit User-Local CMake Kits` Add Open Watcom kits to *cmake-tools-kits.json* as follows:
+`Ctrl+Shift+P> CMake: Edit User-Local CMake Kits` Add Open Watcom kits to *cmake-tools-kits.json*
 ```json
 { 
     "name": "OpenWatcom v2 Beta (32-bit DOS)",
@@ -46,7 +46,7 @@ Install Open Watcom V2 with DOS target operating system and environment variable
     "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
 } 
 ```
-`Ctrl+Shift+P> C/C++ Edit Configurations (JSON)` Add open watcom configuration overrides to workspace *.vscode/c_cpp_properties.json* as follows:
+`Ctrl+Shift+P> C/C++ Edit Configurations (JSON)` Add open watcom configuration overrides to workspace *.vscode/c_cpp_properties.json*
 ```json
 {
     "configurations": [
