@@ -88,3 +88,25 @@ C/C++: Edit Configurations (JSON)
 CMake: Reset CMake Tools Extension State
 CMake: Delete Cache and Reconfigure 
 </pre>
+
+## Example CMakeLists.txt ##
+
+```cmake
+cmake_minimum_required(VERSION 3.18)
+project(ex22 VERSION 0.1.0)
+
+if(CMAKE_C_COMPILER_ID STREQUAL "OpenWatcom") 
+    add_compile_options(-wcd=202 -wcd=201 -bt=dos4g -5s -s -d2 -zq -fr=nul)
+    set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -za99")
+    set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -ze")
+endif()
+
+include(CTest)
+enable_testing()
+
+add_executable(ex22 dbg.h ex22.h ex22.c ex22_main.c)
+
+set(CPACK_PROJECT_NAME ${PROJECT_NAME})
+set(CPACK_PROJECT_VERSION ${PROJECT_VERSION})
+include(CPack)
+```
