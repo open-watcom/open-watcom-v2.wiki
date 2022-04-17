@@ -126,12 +126,12 @@ For cross compilation following environment variables must be changed per `<targ
 
 |compiler|target option|
 |---|:--|
-|wcc386|-bt=nt|
-|wpp386|-bt=nt|
+|wcc386|-bt=nt -bc|
+|wpp386|-bt=nt -bc|
 |wfc386||
-|wcl386|-bcl=nt|
+|wcl386|-bcl=nt -bc|
 |wfl386|-l=nt|
-|owcc|-bnt|
+|owcc|-bnt -bc|
 
 |Variable|host|Value|
 |---|---|:--|
@@ -142,12 +142,12 @@ For cross compilation following environment variables must be changed per `<targ
 
 |compiler|target option|
 |---|:--|
-|wcc386|-bt=nt|
-|wpp386|-bt=nt|
+|wcc386|-bt=nt -bg|
+|wpp386|-bt=nt -bg|
 |wfc386||
-|wcl386|-bt=nt -l=nt_win|
+|wcl386|-bt=nt -l=nt_win -bg|
 |wfl386|-l=nt|
-|owcc|-bnt_win|
+|owcc|-bnt_win -bg|
 
 |Variable|host|Value|
 |---|---|:--|
