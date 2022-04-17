@@ -122,7 +122,7 @@ For cross compilation following environment variables must be changed per `<targ
 |INCLUDE|Linux|`$WATCOM/h:$WATCOM/h/win`|
 |INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\h\win`|
 
-### Windows WIN32 target (32-bit)
+### Windows WIN32 target (32-bit) Console Application
 
 |compiler|target option|
 |---|:--|
@@ -132,6 +132,22 @@ For cross compilation following environment variables must be changed per `<targ
 |wcl386|-bcl=nt|
 |wfl386|-l=nt|
 |owcc|-bnt|
+
+|Variable|host|Value|
+|---|---|:--|
+|INCLUDE|Linux|`$WATCOM/h:$WATCOM/h/nt`|
+|INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\h\nt`|
+
+### Windows WIN32 target (32-bit) Windowed Application
+
+|compiler|target option|
+|---|:--|
+|wcc386|-bt=nt|
+|wpp386|-bt=nt|
+|wfc386||
+|wcl386|-bt=nt -l=nt_win|
+|wfl386|-l=nt|
+|owcc|-bnt_win|
 
 |Variable|host|Value|
 |---|---|:--|
