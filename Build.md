@@ -12,20 +12,20 @@ Quick Start
 If you haven't done so already you should read the file `README.md`. That document gives an
 overview of the project and a quick description of the layout of the Open Watcom source tree.
 
-You will first need to install a few tools to build OW (without Documentation).
+You will first need to install a few tools to build Open Watcom (without Documentation).
 - build compiler (toolchain)
 - DOS emulator (to run wgml utility)
 
-If you want build full Documentation then other additional tools must be installed.
+If you want to build the full documentation, then other additional tools must be installed.
 - Microsoft Help Compiler
 - Microsoft Html Help Compiler
 - Ghost script
 
-Because Microsoft Help Compiler is now not available from Microsoft site, copy of installation
-package is included into OW git repository in build/external sub directory.
+Because the Microsoft Help Compiler is no longer available from Microsoft, a copy of its
+installation package is included in the Open Watcom git repository in build/external subdirectory.
 
 Nominally we use Open Watcom as our build compiler, but other compilers are possible and even
-necessary when targeting 64 bit code (Open Watcom currently can't generate 64 bit executable).
+necessary when targeting 64-bit code (Open Watcom currently can't generate 64-bit executables).
 
 Below is list of supported compilers.
 ```
@@ -44,18 +44,18 @@ Linux x64 64-bit        OW*                        gcc, clang
 Building the documentation requires additional tools some of which may not be readily available
 for all platforms. See [`docs/howto.txt`](https://raw.githubusercontent.com/open-watcom/open-watcom-v2/master/docs/howto.txt) for more information.
 
-Start by modifying `your copy` of `setvars.bat` (DOS/Windows), `setvars.cmd` (OS/2), or `setvars.sh` 
-(Linux) to reflect your system. Copy appropriate `setvars` script outside OW directory tree and 
-rename it to something useful (you can have multiple files with different configuration). See 
+Start by modifying your copy of `setvars.bat` (DOS/Windows), `setvars.cmd` (OS/2), or `setvars.sh` 
+(Linux) to reflect your system. Copy the appropriate `setvars` script outside OW directory tree and 
+rename it to something useful (you can have multiple files with different configurations). See 
 the comments in the file for additional information. Of particular interest is the `OWROOT` variable 
-that specifies the location of the OW source tree and the `OWTOOLS` variable that specifies which 
+that specifies the location of the OW source tree, and the `OWTOOLS` variable that specifies which 
 build compiler you intend to use.
 
-In addition you need to configure your compiler's environment. This can typically be accomplished 
+In addition, you need to configure your compiler's environment. This can typically be accomplished 
 by calling an appropriate batch file or shell script. For example, Open Watcom comes with a script 
 `owsetenv` that specifies how the path and other environment variables should be set. 
-Visual C++ comes with similar batch files. You can add such calling on the beginning of
-`your copy of setvars`.
+Visual C++ comes with similar batch files. You can add a call to such a script at the beginning of
+your copy of `setvars`.
 
 *WARNING*: Some platforms (notably Windows 9x) require DOS style line endings in batch files.
 
@@ -74,8 +74,8 @@ The build and clean-up processes are handled by following scripts.
     You may want to run `builder cprel` from inside the `bld` directory after successfully
     building everything to copy the complete system to the release tree `rel`.
     
-    If you want build and copy binaries to the release tree `rel` together then you can run `build rel` 
-    command instead of `build` command.
+    If you want to build and then copy binaries to the release tree `rel` in a single step,
+    you can run `build rel` command instead of `build` command.
 
 2. `clean.bat` (DOS/Windows), `clean.cmd` (OS/2), or `clean.sh` (Linux). This script erases all
     the object files, executable files, etc. created by any part of build process so you can
@@ -101,12 +101,13 @@ the new system, typically `rel` in your source tree. Configure a console or shel
 
 in the `bld` directory.
 
-For testing during development it is possible to run tests without need to do any installation.
-To run test do
+For testing during development, it is possible to run tests without needing to do any installation.
+To run a test do
 
     builder buildtest
 
-in the `bld` or in individual project test directory (by example `bld/ctest` for C compiler).
+in the `bld` directory or in individual project test directory (by example `bld/ctest` for C compiler).
+Running the command in the `bld` directory will test the entire system.
 
 Note that during testing you may see some error messages. That is not necessarily a problem
 since some of the tests exercise the tools' ability to detect errors. Failed tests are reported
