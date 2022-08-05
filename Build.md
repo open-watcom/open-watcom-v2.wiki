@@ -248,9 +248,6 @@ OWNOBUILD
 ```
 Bellow is list of internal environment variables used for OW build configuration by scripts.
 ```
-OWBINDIR
-  - path where OW build tools are placed (build by bootstrap phase)
-
 OWBLDVER
   - build OW version as number
 
@@ -260,17 +257,11 @@ OWBLDVERSTR
 OWDLLOBJDIR
   - project subdirectory where created DLL specific objects are placed
 
-OWDOCSDIR
-  - path to documentation tree
-
 OWOBJDIR
   - project subdirectory where objects created by bootstrap phase are placed
 
 OWROOT
   - path to root of OW tree
-
-OWSRCDIR
-  - path to OW source tree
 
 OWTOOLSVER
   - Version of used toolchain compiler. With OWTOOLS variable it
