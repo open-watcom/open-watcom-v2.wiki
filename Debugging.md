@@ -57,11 +57,11 @@ The description above is used for application using DOS4G or DOS4GW DOS extender
 If you use different DOS extender then all is same only files and parameters is different.
 See bellow table with appropriate info for various DOS Extenders supported by Open Watcom.
 
-| Used DOS Extender | remote trap file | remote server command | Notes | 
-| --- | --- | --- | --- |
-| DOS4G or DOS4GW | RSI.TRP | SERSERV /trap=rsi
-| Causeway | CW.TRP | SERSERV /trap=cw
-| Pharlap | PLS.TRP | SERSERV /trap=pls
+| Used DOS Extender | Remote trap file | Remote help file | Remote server command | Notes | 
+| --- | --- | --- | --- | --- |
+| DOS4G or DOS4GW | RSI.TRP | RSIHELP.EXP | SERSERV /trap=rsi
+| Causeway | CW.TRP | CWHELP.EXE | SERSERV /trap=cw
+| Pharlap | PLS.TRP | PLSHELP.EXP | SERSERV /trap=pls
 
 
 ## DOS 16-bit Application debugging
