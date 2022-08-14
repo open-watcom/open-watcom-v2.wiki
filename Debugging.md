@@ -53,6 +53,17 @@ It ensures automatic download of application executable from host to remote syst
 If you don't want this automatic download then remove option **`/download`** from this command and you
 must copy application executable to remote debugging directory manually.
 
+The description above is used for application using DOS4G or DOS4GW DOS extender.
+If you use different DOS extender then all is same only files and parameters is different.
+See bellow table with appropriate info for various DOS Extenders supported by Open Watcom.
+
+| Used DOS Extender | remote trap file | remote server command | Notes | 
+| --- | --- | --- | --- |
+| DOS4G or DOS4GW | RSI.TRP | SERSERV /trap=rsi
+| Causeway | CW.TRP | SERSERV /trap=cw
+| Pharlap | PLS.TRP | SERSERV /trap=pls
+
+
 ## DOS 16-bit Application debugging
 
 Wire schema for 16-bit DOS application.
