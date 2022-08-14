@@ -33,12 +33,13 @@ Wire schema for 32-bit DOS application.
                        |                         |
                        +------- com0com ---------+
 ```
-Before start debugging for DOS 32-bit application you need copy some files to target DOSBOX.
+Before start debugging for DOS 32-bit application you need copy following files to target DOSBOX to 
+existing directory or create new one. This directory will be used for debugging that any other files
+required by application must be copied there.
 - DOS4GW.EXE (from OW BINW subdirectory)
 - SERSERV.EXE (from OW BINW subdirectory)
 - RSI.TRP (from OW BINW subdirectory)
 - RSIHELP.EXP (from OW BINW subdirectory)
-- application executable
 
 On DOSBOX you need to run following command to start remote debug server.
 ```
@@ -46,7 +47,7 @@ SERSERV /trap=rsi
 ```
 On host Windows system you must start OW Debugger by command
 ```
-wdw -trap=ser;4 "application executable name"
+wdw -trap=ser;4 /download "application executable name"
 ```
 
 ## DOS 16-bit Application debugging
@@ -62,16 +63,18 @@ Wire schema for 16-bit DOS application.
                        |                         |
                        +------- com0com ---------+
 ```
-Before start debugging for DOS 16-bit application you need copy some files to target DOSBOX.
+Before start debugging for DOS 16-bit application you need to copy following files to target DOSBOX to 
+existing directory or create new one. This directory will be used for debugging that any other files
+required by application must be copied there.
 - SERSERV.EXE (from OW BINW subdirectory)
 - STD.TRP (from OW BINW subdirectory)
-- application executable
 
-On DOSBOX you need to run following command to start remote debug server.
+On DOSBOX in your debug directory (where you placed the files mentioned above) you need to run 
+the following command to start the remote debug server.
 ```
 SERSERV
 ```
 On host Windows system you must start OW Debugger by command
 ```
-wdw -trap=ser;4 "application executable name"
+wdw -trap=ser;4 /download "application executable name"
 ```
