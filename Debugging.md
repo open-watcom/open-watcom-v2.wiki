@@ -49,7 +49,7 @@ On host Windows system you must start OW Debugger by command
 ```
 wdw -trap=ser;4 /download "application executable name"
 ```
-It ensure automatic download of application executable from host to remote system to debugging directory.
+It ensures automatic download of application executable from host to remote system to debugging directory.
 If you don't want this automatic download then remove option **`/download`** from this command and you
 must copy application executable to remote debugging directory manually.
 
@@ -81,6 +81,6 @@ On host Windows system you must start OW Debugger by command
 ```
 wdw -trap=ser;4 /download "application executable name"
 ```
-It ensure automatic download of application executable from host to remote system to debugging directory.
+It ensures automatic download of application executable from host to remote system to debugging directory.
 If you don't want this automatic download then remove option **`/download`** from this command and you
 must copy application executable to remote debugging directory manually.
