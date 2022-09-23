@@ -215,6 +215,10 @@ OWDEFAULT_WINDOWING
     for 32-bit OS/2 and NT. It has sense only for old application using this
     feature on 32-bit OS/2 and NT OS. This stuff is completely untested.
 
+OWNOWGML
+  - during OW build it suppress to use of wgml utility (wgml utility requires DOS emulator)
+    it also suppress OW documentation build
+
 OWDOCBUILD
   - during OW build OW documentation is created
 
