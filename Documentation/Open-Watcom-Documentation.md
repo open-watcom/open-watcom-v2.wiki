@@ -25,7 +25,7 @@
     + Open Watcom Debugger User's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/wd.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/wd.pdf) )
     + Open Watcom CauseWay User's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/cw.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/cw.pdf) )
 
-* Developper's Internal Documentation
+* Developer's Internal Documentation
     + Open Watcom Developer's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/devguide.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/devguide.pdf) )
     + Watcom Script/GML Tutorial and Reference Manual ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/wgmlref.pdf) )
     + Code Generator ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/cgdoc.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/cgdoc.pdf) )
