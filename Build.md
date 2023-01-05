@@ -287,8 +287,7 @@ print or view.
 Troubleshooting
 -----------------
 
-On Ubuntu, `dosemu` may not work properly and generate `*** stack smashing detected ***` errors.
-If that's the case, you can use `dosbox` by uncommenting the `#export OWDOSBOX=dosbox` line in `setvars.sh`.
+Use of `dosemu` is no more supported. Only `DOSBOX` is supported by OW build system.
 
 Bellow are some empiricaly investigated solutions for some problems by changing default values in DOSBOX configuration file `~/.dosbox/dosbox-0.74.conf`
 - If DOSBOX produces an `DRC64:Unhandled memory reference` error, try to change line from
