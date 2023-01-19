@@ -9,8 +9,8 @@ Below is command line setup for native and cross-compilation build with OW.
 |native Windows|-G "Watcom WMake"|
 |native Linux|-G "Watcom WMake"|
 |DOS 16-bit|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=DOS -D CMAKE_SYSTEM_PROCESSOR=I86|
-|DOS 32-bit|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=DOS|
+|DOS 32-bit|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=DOS -D CMAKE_SYSTEM_PROCESSOR=386|
 |OS/2 16-bit|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=OS2 -D CMAKE_SYSTEM_PROCESSOR=I86|
-|OS/2 32-bit|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=OS2|
-|Windows 32-bit|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Windows|
-|Linux 32-bit|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Linux|
+|OS/2 32-bit|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=OS2 -D CMAKE_SYSTEM_PROCESSOR=386|
+|Windows 32-bit|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Windows -D CMAKE_SYSTEM_PROCESSOR=386|
+|Linux 32-bit|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Linux -D CMAKE_SYSTEM_PROCESSOR=386|
