@@ -18,5 +18,5 @@ Below is command line setup for native and cross-compilation build with OW.
 |Linux 32-bit|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Linux -D CMAKE_SYSTEM_PROCESSOR=x86|
 
 Usefel CMake options:
-- -S <source path> (where your project is located)
-- -B <build path> (where your project create build)
+- **-S** <source path> (where your project is located)
+- **-B** <build path> (where your project create build)
