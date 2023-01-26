@@ -2,6 +2,7 @@ From **`CMake version 3.18`** native build for Windows and Linux host system and
 
 |CMake version|Description|
 |---|---|
+|2.3|native support for Windows (WIN32)|
 |3.18|add native support for Linux, add cross-compile support for DOS, OS/2, Linux and Windows (WIN32)|
 |3.26|add cross-compile support for 16-bit Windows 3.x (16 and 32-bit applications)|
 
