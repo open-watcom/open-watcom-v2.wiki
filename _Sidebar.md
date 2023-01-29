@@ -3,7 +3,7 @@
 - [Open Watcom Documentation](Open-Watcom-Documentation)
 - [Notes](Notes)
 - [Debugging](Debugging)
-- [OW tools usage Overview](OW-tools-usage)
+- [OW tools usage Overview](OW-tools-usage-Overview)
 - [OW tools usage with CMake](OW-tools-usage-with-CMake)
 - [OW tools usage with Visual Studio Code](OW-tools-usage-with-VSCode)
 - [Compiler Architecture](Compiler-Architecture)
