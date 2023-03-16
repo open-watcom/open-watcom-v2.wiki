@@ -118,7 +118,7 @@ More Details
 
 bootstrap:<br>
 To bootstrap the OpenWatcom build, the `build.sh|build.bat|build.cmd` script in the top directory
-starts building with the `wmake` tool (with the host compiler and the host make tool), followed by
+starts building the `wmake` tool (with the host compiler and the host make tool), followed by
 building the `builder` tool (with the host compiler and the fresh created `wmake` tool).
 (A logfile for the bootstrap part is created at `<OWROOT>/<OWOBJDIR>/bootx.log`)
 Then the `builder` tool is called for building all other parts of OpenWatcom.
