@@ -116,6 +116,15 @@ at the end of testing or if the testing process aborts prematurely.
 More Details
 ------------
 
+bootstrap:
+To bootstrap the OpenWatcom build, the `build.sh|build.bat|build.cmd` script in the top directory
+starts building with the `wmake` tool (with the host compiler and the host make tool), followed by
+building the `builder` tool (with the host compiler and the fresh created `wmake` tool).
+(Default location for the logfile is `<OWROOT>/<OWOBJDIR>/bootx.log`)
+Then the `builder` tool is called for building all other parts of OpenWatcom.
+
+
+builder:
 At the top level there is a tool that oversees traversing the build tree (`bld`), deciding which
 projects to build for what platforms, logging the results to a file, and copying the finished
 software into the release tree (`rel`), making fully automated builds a possibility. This tool
@@ -262,7 +271,7 @@ OWDLLOBJDIR
   - project subdirectory where created DLL specific objects are placed
 
 OWOBJDIR
-  - project subdirectory where objects created by bootstrap phase are placed
+  - project subdirectory where objects created by bootstrap phase are placed. No Space, no extension allowed.
 
 OWROOT
   - path to root of OW tree
