@@ -30,7 +30,7 @@ For DOS4GW 2.0x
 `set DOS4G=STARTUPBANNER:1`
 
 
-### Add support for a new Processor Architecture
+## Add support for a new Processor Architecture
 
 OpenWatcom has still no support for current very wide used Processors:
  * amd64/x86_64 (internal Name: x64)
@@ -38,8 +38,8 @@ OpenWatcom has still no support for current very wide used Processors:
  * arm
 
 Things to consider, when adding a new architecture.
-This list is not sorted (The list is long, but incomplete):
- * 64 bit CPUs: Alignment of functions / stack / args / ... must increase to 16 Byte
+(This list is long, not sorted and incomplete)
+ * 64 bit CPUs: Alignment of functions / stack / args ... must increase to 16 Byte
  * 32+64bit: Most Currently unsupported CPU commands need higher alignments
  * orl & owl: (Object Reader Library & Object Writer Library)
    (ELF and COFF Output for RISC architecture: arm and aarch64/a64)
@@ -64,6 +64,17 @@ This list is not sorted (The list is long, but incomplete):
  * wclarm / wcla64 / wclx64: Compile and Link utility (OW style command line args) 
  * There are a lot more modules in the bld directory
 
+### Probably resuable work (for backports / tests / comparsion):
+ * Forks of wasm & wlink, extended for x86_64 and new CPU instructions 'Sybase Open Watcom Public License':
+   * [jwasm Homepage](https://www.japheth.de/JWasm.html)
+   * [jwasm on github](https://github.com/JWasm/JWasm) There might be other / more actual source trees 
+   * [jwlink Homepage](https://www.japheth.de/JWlink.html)
+   * [jwlink on github](https://github.com/JWasm/JWlink) There might be other / more actual source trees
+ * FASM / FASMARM: A free Assembler
+   * [fasm Homepage](http://flatassembler.net/)
+   * [fasm Source on github](https://github.com/tgrysztar/fasm)
+
+
 ## Links to online infos:
  * [Anger Fog: Optimize Manuals and Instruction tables](https://www.agner.org/optimize/)
  * [Anger Fog: calling conventions](https://www.agner.org/optimize/calling_conventions.pdf)
@@ -75,4 +86,3 @@ This list is not sorted (The list is long, but incomplete):
  * [Linus kernel Interface](https://en.wikipedia.org/wiki/Linux_kernel_interfaces)
  * [Microsoft: Windows arm 32bit ABI](https://learn.microsoft.com/en-us/cpp/build/overview-of-arm-abi-conventions?view=msvc-170)
  * [Microsoft: Windows aarch64 ABI](https://learn.microsoft.com/en-us/cpp/build/arm64-windows-abi-conventions?view=msvc-170)
-
