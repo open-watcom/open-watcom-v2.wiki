@@ -65,7 +65,7 @@ This list is not sorted (The list is long, but incomplete):
  * There are a lot more modules in the bld directory
 
 ## Links to online infos:
- * [Anger Fox: Optimize Manuals and Instruction tables](https://www.agner.org/optimize/)
+ * [Anger Fog: Optimize Manuals and Instruction tables](https://www.agner.org/optimize/)
  * [Anger Fog: calling conventions](https://www.agner.org/optimize/calling_conventions.pdf)
  * [Wikibooks: calling conventions](https://en.wikibooks.org/wiki/X86_Disassembly/Calling_Conventions)
  * [Wikipedia: calling conventions](https://en.wikipedia.org/wiki/Calling_convention)
