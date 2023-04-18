@@ -154,7 +154,7 @@ For cross compilation following environment variables must be changed per `<targ
 |INCLUDE|Linux|`$WATCOM/h:$WATCOM/h/nt`|
 |INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\h\nt`|
 
-## Linux target (32-bit only)
+### Linux target (32-bit only)
 
 |compiler|target option|
 |---|:--|
