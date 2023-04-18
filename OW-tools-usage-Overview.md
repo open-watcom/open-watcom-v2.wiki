@@ -219,3 +219,19 @@ For cross compilation following environment variables must be changed per `<targ
 |INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\novh`|
 
 Some packages may need a [proprietary set of libraries and headers from Novell](https://archive.today/2014.10.17-203728/http://www.novell.com/coolsolutions/trench/411.html).
+
+### RDOS target (32-bit)
+
+|compiler|target option|
+|---|:--|
+|wcc386|-bt=rdos|
+|wpp386|-bt=rdos|
+|wfc386||
+|wcl386|-bcl=rdos|
+|wfl386|-l=rdos|
+|owcc|-brdos|
+
+|Variable|host|Value|
+|---|---|:--|
+|INCLUDE|Linux|`$WATCOM/rh`|
+|INCLUDE|non-Linux|`%WATCOM%\rh`|
