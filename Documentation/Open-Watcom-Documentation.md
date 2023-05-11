@@ -19,7 +19,7 @@
     + Open Watcom FORTRAN 77 Diagnostic Messages ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/wfcerrs.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/wfcerrs.pdf) )
 
 * Tools Documentation
-    + Open Watcom Graphical Tools User's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/guitool.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/guitool.pdf) )
+    + Open Watcom Graphical Tools User's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/guitools.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/guitools.pdf) )
     + Open Watcom Linker User's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/lguide.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/lguide.pdf) )
     + Open Watcom Vi Editor Reference and User's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/vi.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/vi.pdf) )
     + Open Watcom Debugger User's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/wd.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/wd.pdf) )
