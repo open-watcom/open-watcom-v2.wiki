@@ -4,7 +4,7 @@
 
 Watcom was open sourced by Sybase, with the help of SciTech Software, [back in 2002](https://web.archive.org/web/20020701033816/http://www.openwatcom.org/news/status_content.html). Open Watcom is released under the [Sybase Open Watcom Public License version 1.0](https://web.archive.org/web/20030204132104/http://www.openwatcom.org/license_info/open_watcom_lic.html).
 
-## The Problem
+## The problem
 
 Unfortunately this license is problematic. The good news is it is considered to be [Open Source](https://opensource.org/license/sybase-php/). The bad news is it is not considered to be Free Software by either the [Free Software Foundation](https://www.gnu.org/licenses/license-list.html#Watcom), [Debian](https://lists.debian.org/debian-legal/2006/07/msg00007.html), or [Fedora](https://fedoraproject.org/wiki/Licensing:Main#Bad_Licenses). This is very unusual: usually Open Source code is Free Software, and vice versa, with the difference between Open Source and Free Software being philosophical.
 
@@ -23,3 +23,31 @@ Relicensing projects can take years. The basic procedure is that all historical 
 If the contributor approves, great.
 
 If not, there are a few options, which aren’t always ideal. The default option is to remove the code. The code can be rewritten, in an original way; the downside being this takes time, especially if somebody contributed a large, or many, changes. Sometimes you might get lucky, in that their contribution has already been removed, or rewritten, with the passage of time. Finally, trivial, few line, bug fixes or typo fixes probably do not meet the [threshold of originality](https://guides.lib.umich.edu/copyrightbasics/copyrightability) for copyright, and so permission may not be required. For example, contributing to GNU Emacs requires assigning your copyright to the Free Software Foundation, but this is generally not required for [contributing fewer than fifteen lines](https://www.gnu.org/software/emacs/manual/html_node/emacs/Copyright-Assignment.html) of code.
+
+# Relicensing
+
+## Non-approaches
+
+SAP bought Sybase in 2010. As such, SAP, and only SAP, can create new versions of the Sybose Open Watcom Public License.
+
+It had initially been hoped that SAP could simply put out a formal statement to “clarify” the license. However, the licence has sufficiently many issues that a [clarification would not be sufficient](https://lists.debian.org/debian-legal/2016/08/msg00001.html).
+
+It had then be hoped that SAP could release a new version of the license. This license would have the issues fixed, perhaps by relabelling an existing common free and open source license. Then, under clause 7 of the license, you could choose to use Open Watcom under the new license. The good news is SAP are willing to help. The bad news is SAP (very reasonably) think that they [can only relicense their own code](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-919153), and specifically not code that others have since contributed to Open Watcom. This is disappointing, but we stress that SAP are being reasonable and moreover helpful, so the situation is annoying but it’s nobody’s fault.
+
+## Required approach
+
+SAP are willing to [relicense their own contributions under the Apache License, v2.0](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-919153). This is still huge, because Sybase/SAP’s code is the original basis for Open Watcom. There is talk of SAP granting addition permissions, possibly the GCC Runtime Library Exception, or maybe more likely the LLVM Exceptions, which reduce the burdens on compiler users when linking against standard library code.
+
+Similarly to the [aforementioned](#prior-art) Mozilla or OpenSSL relicensing, we then need to contact existing contributors, to ask for their permission to relicense their code. As before, the ideal scenario is we can get in touch, and they agree to relicensing.
+
+There is a slight complication, which affects people driving this relicensing project, as opposed to the existing contributors. Namely, SAP (from a legal perspective) would prefer to work from the original Open Watcom v1.0 code, and then re-evolve it, as opposed to starting from the current Open Watcom v1.9/v2.0 code. This makes it all the more helpful to get permission for relicensing. Else, yes, we can remove code (by never adding it in the first place!), or rewrite code; unfortunately, either option makes applying *other* historical changes more complicated, from the perspective of version control conflicts.
+
+## v1.9 versus v2.0
+
+Hopefully relicensing would be embraced by, and beneficial to, both communities. The arguments in favour, such as shipping in mainstream Linux distributions apply equally, both for v1.9 and v2.0.
+
+Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or failing that, having to rewrite lots and lots of code, etc...) is required of v1.x contributors, to be able to relicense v2.0. As said, relicensing v1.9 should also be beneficial on its own merits, for v1.9.
+
+## Contributors
+
+TODO: table of contributors, and status of locating & asking for permission etc.
