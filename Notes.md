@@ -12,6 +12,10 @@ database. For example:
 
     export TERMINFO=/lib/terminfo
 
+[Other solution](https://github.com/open-watcom/open-watcom-v2/discussions/830) by setup 
+terminal type before run installer.
+
+    export TERM=vt100
 
 ### DOS4GW Versions Compatibility
 
