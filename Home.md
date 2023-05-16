@@ -15,9 +15,10 @@ We owe a debt of thanks for all the work done on Open Watcom over the years by c
 numerous to name here. Without their efforts Open Watcom would not be where it is today. We hope
 to continue developing and improving Open Watcom in the same tradition.
 
-This project uses automated build infrastructure of GitHub and Azure Pipelines.
-New build is started after each change in OW Git repository. It is build on
-[`Azure Pipelines`](https://dev.azure.com/open-watcom/open-watcom-v2/_build) site.
+This project uses automated build infrastructure of GitHub and use GitHub Workflow to control
+build process.
+New build is started after each change in OW Git repository. It is build by
+[`Github Actions`](https://github.com/open-watcom/open-watcom-v2/releases/tag/Last-CI-build).
 
 One per day if any change
 [`OW Current Build Release`](https://github.com/open-watcom/open-watcom-v2/releases)
