@@ -28,7 +28,7 @@ If not, there are a few options, which aren’t always ideal. The default option
 
 ## Non-approaches
 
-SAP bought Sybase in 2010. As such, SAP, and only SAP, can create new versions of the Sybose Open Watcom Public License.
+SAP bought Sybase in 2010. As such, SAP, and only SAP, can create new versions of the Sybase Open Watcom Public License.
 
 It had initially been hoped that SAP could simply put out a formal statement to “clarify” the license. However, the licence has sufficiently many issues that a [clarification would not be sufficient](https://lists.debian.org/debian-legal/2016/08/msg00001.html).
 
