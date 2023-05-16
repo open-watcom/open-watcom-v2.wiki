@@ -21,7 +21,7 @@ New build is started after each change in OW Git repository. It is build by
 [`Github Actions`](https://github.com/open-watcom/open-watcom-v2/releases/tag/Last-CI-build).
 
 One per day if any change
-[`OW Current Build Release`](https://github.com/open-watcom/open-watcom-v2/releases)
+[`OW Current Build Release`](https://github.com/open-watcom/open-watcom-v2/releases/tag/Current-build)
 is created. It contains appropriate sources, all installers and full OW build snapshot for download.
 
 One per month releases (if any change) is stored on Github
