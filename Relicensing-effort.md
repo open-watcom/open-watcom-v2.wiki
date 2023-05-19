@@ -52,7 +52,7 @@ Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or
 
 TODO: status of locating contributors & asking for permission etc.
 
-Commiter                    | e-mail                                                | contributions
+Full Name, Abbrev.          | original e-mail                                       | contributions
 --------------------------- | ----------------------------------------------------- | --------------
 Alexander Kobets            | akobets_at_mail_point_ru                              | 15
 AxelH                       |                                                       | 2
@@ -76,7 +76,7 @@ Hartmuth Gutsche            | hgutsche_at_xplornet_point_com                    
 CharlesL                    |                                                       | 30
 Christof Meerwald           | cmeerw_at_web_point_de                                | 93
 Jack Schueler               |                                                       | 8
-JackT                       |                                                       | 40
+Jack Troughton, JackT       |                                                       | 40
 Jan van Wijk                |                                                       | 5
 JavierG                     |                                                       | 3
 Jim Buckeyne                | jbuckeyne_at_greater_point_net                        | 25
@@ -87,7 +87,7 @@ Ken Blackburn               | KenBlackburn_at_us_point_nc_point_rr_point_com    
 Kendall Bennett             |                                                       | 157
 Leif Ekblad                 | leif_at_rdos_point_net                                | 167
 Lynn McGuire                |                                                       | 3
-MarkO                       | watcom_at_markoverholser_point_com                    | 2
+Mark Overholser, MarkO      | watcom_at_markoverholser_point_com                    | 2
 Mat Nieuwenhoven            |                                                       | 121
 Michal Necasek              |                                                       | 3742
 Norbert Matzke              |                                                       | 3
@@ -103,5 +103,5 @@ StephenH                    |                                                  
 SteveA                      |                                                       | 5
 Steven Levine               |                                                       | 26
 Vesa Jaaskelainen           |                                                       | 63
-WalterB                     |                                                       | 135
+Walter Guy-Briscoe? WalterB |                                                       | 135
 Wilton Helm                 |                                                       | 16
