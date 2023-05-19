@@ -103,5 +103,5 @@ StephenH                    |                |                                 
 SteveA                      |                |                                                   | 5             |
 Steven Levine               |                |                                                   | 26            |
 Vesa Jaaskelainen           |                |                                                   | 63            |
-Walter Guy-Briscoe? WalterB |                |                                                   | 135           |
+Walter Guy-Briscoe? WalterB |                | wbriscoe_at_demon_point_co_point_uk (FQDN's dead) | 135           |
 Wilton Helm                 |                |                                                   | 16            |
