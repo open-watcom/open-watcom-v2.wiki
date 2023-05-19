@@ -102,6 +102,6 @@ StephanL                    |                |                                 
 StephenH                    |                |                                                   | 4             |
 SteveA                      |                |                                                   | 5             |
 Steven Levine               |                |                                                   | 26            |
-Vesa Jaaskelainen           |                | vesa.jaaskelainen@vaisala.com                     | 63            | <ul><li>[ ] `2023-05-19` e-mail address discovered.  Also should be his SF profile: https://sourceforge.net/u/chaac/profile/
+Vesa Jaaskelainen           |                | vesa_point_jaaskelainen_at_vaisala_point_com      | 63            | <ul><li>[ ] `2023-05-19` e-mail address discovered.  Also should be his SF profile: https://sourceforge.net/u/chaac/profile/
 Walter Guy-Briscoe? WalterB |                | wbriscoe_at_demon_point_co_point_uk (FQDN's dead) | 135           | <ul><li>[ ] `2023-05-15` @sskras contacted potential account on Twitter and FB on -- unsure if these are correct guesses.  No response as of `2023-05-19`.
 Wilton Helm                 |                |                                                   | 16            |
