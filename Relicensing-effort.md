@@ -51,3 +51,57 @@ Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or
 ## Contributors
 
 TODO: table of contributors, and status of locating & asking for permission etc.
+
+Commiter | e-mail | contributions
+-- | -- | --
+Alexander Kobets | akobets_at_mail_point_ru | 15
+AxelH |   | 2
+Bart Oldeman |   | 776
+Bartosz Polednia | bartosz_at_chill_point_com_point_pl | 72
+Bob Piskac | bob_at_pbsoftware_point_com | 1
+Bryce Simonds | kfiresun_at_gmail_point_com | 5
+Carl Young | carly_at_openwatcom_point_org | 228
+Daniel Cletheroe |   | 28
+David Azarewicz | david_at_88watts_point_net | 1
+David Golub | golubdr_at_gmail_point_com | 1355
+DavidM |   | 1
+Dmitry V. Uvarov | dmitri_point_uvarov_at_gmail_point_com | 10
+DmitryM |   | 2
+Dr. Lawrence W. Haynes |   | 145
+ErnestK |   | 59
+Frank Beythien |   | 310
+Gregg Young | ygk_at_qwest_point_net | 4
+Hans-Bernhard Broeker |   | 63
+Hartmuth Gutsche | hgutsche_at_xplornet_point_com | 16
+CharlesL |   | 30
+Christof Meerwald | cmeerw_at_web_point_de | 93
+Jack Schueler |   | 8
+JackT |   | 40
+Jan van Wijk |   | 5
+JavierG |   | 3
+Jim Buckeyne | jbuckeyne_at_greater_point_net | 25
+Jim Shaw | jimshaw_at_iinet_point_net_point_au | 30
+Jiri Malak | malak_point_jiri_at_gmail_point_com | 3401
+Johannes Diedrich | JDiedrich_at_t-online_point_de | 5
+Ken Blackburn | KenBlackburn_at_us_point_nc_point_rr_point_com | 3
+Kendall Bennett |   | 157
+Leif Ekblad | leif_at_rdos_point_net | 167
+Lynn McGuire |   | 3
+MarkO | watcom_at_markoverholser_point_com | 2
+Mat Nieuwenhoven |   | 121
+Michal Necasek |   | 3742
+Norbert Matzke |   | 3
+Paul S. Person |   | 769
+Peter C. Chapin | PChapin_at_vtc_point_vsc_point_edu | 242
+PeterS |   | 43
+Philipp Diethelm | dip_at_646_point_ch | 11
+Roald Ribe |   | 46
+Roman Trunov |   | 64
+script_daemon |   | 3
+StephanL |   | 5
+StephenH |   | 4
+SteveA |   | 5
+Steven Levine |   | 26
+Vesa Jaaskelainen |   | 63
+WalterB |   | 135
+Wilton Helm |   | 16
