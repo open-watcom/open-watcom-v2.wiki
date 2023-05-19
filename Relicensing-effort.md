@@ -52,7 +52,7 @@ Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or
 
 TODO: status of locating contributors & asking for permission etc.
 
-Full Name, Abbrev.          | nick           | original e-mail                                   | contributions | personal approval
+Full Name, Abbrev.          | nick           | last known e-mail, other contact                  | contributions | personal approval
 --------------------------- | -------------- | ------------------------------------------------- | ------------- | ------------------------------------- 
 Alexander Kobets            |                | akobets_at_mail_point_ru                          | 15            |
 AxelH                       |                |                                                   | 2             |
@@ -89,7 +89,7 @@ Leif Ekblad                 | @rdos314       | leif_at_rdos_point_net           
 Lynn McGuire                |                |                                                   | 3             |
 Mark Overholser, MarkO      |                | watcom_at_markoverholser_point_com                | 2             |
 Mat Nieuwenhoven            |                |                                                   | 121           |
-Michal Necasek              | MichalN        |                                                   | 3742          |
+Michal Necasek              | MichalN        | mnecasek_at_yahoo_point_com, also #watcom on OFTC | 3742          |
 Norbert Matzke              |                |                                                   | 3             |
 Paul S. Person              |                |                                                   | 769           |
 Peter C. Chapin             | @pchapin       | PChapin_at_vtc_point_vsc_point_edu                | 242           | <ul><li>[x] https://t.co/7DyWcXTAqo
