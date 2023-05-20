@@ -52,57 +52,57 @@ Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or
 
 Full Name, Abbrev.          | nick           | last known e-mail, other contact                  | contributions | contacted + personal approval or notes
 --------------------------- | -------------- | ------------------------------------------------- | ------------- | ------------------------------------- 
-Alexander Kobets            |                | akobets_at_mail_point_ru                          | 15            |
-AxelH                       |                |                                                   | 2             |
-Bart Oldeman                | @bartoldeman   |                                                   | 776           | <ul><li>[x] https://t.co/lHa5hQ6Wk3
-Bartosz Polednia            |                | bartosz_at_chill_point_com_point_pl               | 72            | <ul><li>[x] `2022-01` was contacted by `MichalN`; Bartosz confirms he approved relicensing then
-Bob Piskac                  |                | bob_at_pbsoftware_point_com                       | 1             |
-Bryce Simonds               |                | kfiresun_at_gmail_point_com                       | 5             |
-Carl Young                  |                | carlyoung_at_keycomm_point_co_point_uk            | 228           | <ul><li>[ ] `2023-05-20` @sskras sent Carl an e-mail to confirm the address
-Daniel Cletheroe            |                | Daniel_point_Cletheroe_at_gmail_point_com         | 28            | <ul><li>[x] `2022` was contacted by `MichalN`; Daniel approves the change: "Yes sounds good"
-David Azarewicz             |                | david_at_88watts_point_net                        | 1             |
-David Golub                 |                | golubdr_at_gmail_point_com                        | 1355          |
-David McCauley? DavidM      |                | https://au.linkedin.com/in/david-mccauley-0883b08 | 1             | <ul><li>[ ] `2023-05-20` @sskras sent David an invitation. <br/><br/> Matched him via FQDN revealed in the [quote of his newsgroups message from Feb 2008](https://groups.google.com/g/openwatcom.users.c_cpp/c/mif0kryy3Zw/m/omdzmqbBO4oJ) and title of the [page hosted under the same domain name](http://dge.com.au/): *DGE Sales*.
-Dmitry V. Uvarov            |                | dmitri_point_uvarov_at_gmail_point_com            | 10            |
-DmitryM                     |                |                                                   | 2             |
-Dr. Lawrence W. Haynes      |                |                                                   | 145           |
-ErnestK                     |                |                                                   | 59            |
-Frank Beythien              |                |                                                   | 310           |
-Gregg Young                 |                | ygk_at_qwest_point_net                            | 4             |
-Hans-Bernhard Broeker       |                |                                                   | 63            |
-Hartmuth Gutsche            |                | hgutsche_at_xplornet_point_com                    | 16            |
-CharlesL                    |                |                                                   | 30            |
-Christof Meerwald           |                | cmeerw_at_web_point_de                            | 93            |
-Jack Schueler               |                |                                                   | 8             |
-Jack Troughton, JackT       | @stratvox      |                                                   | 40            | <ul><li>[x] https://t.co/aWOf8mlF1U
-Jan van Wijk                |                |                                                   | 5             |
-JavierG                     |                |                                                   | 3             |
-Jim Buckeyne                |                | jbuckeyne_at_greater_point_net                    | 25            |
-Jim Shaw                    |                | jimshaw_at_iinet_point_net_point_au               | 30            |
-Jiri Malak                  | @jmalak        | malak_point_jiri_at_gmail_point_com               | 3401          | <ul><li>[x] https://t.co/z5wa1q6t8p
-Johannes Diedrich           |                | JDiedrich_at_t-online_point_de                    | 5             |
-Ken Blackburn               |                | KenBlackburn_at_us_point_nc_point_rr_point_com    | 3             |
-Kendall Bennett             |                |                                                   | 157           |
-Leif Ekblad                 | @rdos314       | leif_at_rdos_point_net                            | 167           | <ul><li>[x] https://t.co/1e6D4HH1cG
-Lynn McGuire                |                |                                                   | 3             |
-Mark Overholser, MarkO      |                | watcom_at_markoverholser_point_com                | 2             |
-Mat Nieuwenhoven            |                |                                                   | 121           |
 Michal Necasek              | MichalN        | mnecasek_at_yahoo_point_com, also #watcom on OFTC | 3742          | <ul><li>[x] `TODO`<br />@sskras waiting for the explicit answer on IRC (to screenshot the IRC log)
-Norbert Matzke              |                |                                                   | 3             |
+Jiri Malak                  | @jmalak        | malak_point_jiri_at_gmail_point_com               | 3401          | <ul><li>[x] https://t.co/z5wa1q6t8p
+David Golub                 |                | golubdr_at_gmail_point_com                        | 1355          |
+Bart Oldeman                | @bartoldeman   |                                                   | 776           | <ul><li>[x] https://t.co/lHa5hQ6Wk3
 Paul S. Person              |                |                                                   | 769           |
+Frank Beythien              |                |                                                   | 310           |
 Peter C. Chapin             | @pchapin       | PChapin_at_vtc_point_vsc_point_edu                | 242           | <ul><li>[x] https://t.co/7DyWcXTAqo
-PeterS                      |                |                                                   | 43            |
-Philipp Diethelm            |                | dip_at_646_point_ch                               | 11            |
-Roald Ribe                  |                |                                                   | 46            |
-Roman Trunov                |                |                                                   | 64            |
-script_daemon               |                |                                                   | 3             |
-StephanL                    |                |                                                   | 5             |
-StephenH                    |                |                                                   | 4             |
-SteveA                      |                |                                                   | 5             |
-Steven Levine               |                |                                                   | 26            |
-Vesa Jaaskelainen           |                | vesa_point_jaaskelainen_at_vaisala_point_com      | 63            | <ul><li>[ ] `2023-05-19` e-mail address discovered.  Also should be his SF profile: https://sourceforge.net/u/chaac/profile/
+Carl Young                  |                | carlyoung_at_keycomm_point_co_point_uk            | 228           | <ul><li>[ ] `2023-05-20` @sskras sent Carl an e-mail to confirm the address
+Leif Ekblad                 | @rdos314       | leif_at_rdos_point_net                            | 167           | <ul><li>[x] https://t.co/1e6D4HH1cG
+Kendall Bennett             |                |                                                   | 157           |
+Dr. Lawrence W. Haynes      |                |                                                   | 145           |
 Walter Guy-Briscoe? WalterB |                | wbriscoe_at_demon_point_co_point_uk (FQDN's dead) | 135           | <ul><li>[ ] `2023-05-15` @sskras contacted potential account on Twitter and FB on -- unsure if these are correct guesses.  No response as of `2023-05-19`.
+Mat Nieuwenhoven            |                |                                                   | 121           |
+Christof Meerwald           |                | cmeerw_at_web_point_de                            | 93            |
+Bartosz Polednia            |                | bartosz_at_chill_point_com_point_pl               | 72            | <ul><li>[x] `2022-01` was contacted by `MichalN`; Bartosz confirms he approved relicensing then
+Roman Trunov                |                |                                                   | 64            |
+Hans-Bernhard Broeker       |                |                                                   | 63            |
+Vesa Jaaskelainen           |                | vesa_point_jaaskelainen_at_vaisala_point_com      | 63            | <ul><li>[ ] `2023-05-19` e-mail address discovered.  Also should be his SF profile: https://sourceforge.net/u/chaac/profile/
+ErnestK                     |                |                                                   | 59            |
+Roald Ribe                  |                |                                                   | 46            |
+PeterS                      |                |                                                   | 43            |
+Jack Troughton, JackT       | @stratvox      |                                                   | 40            | <ul><li>[x] https://t.co/aWOf8mlF1U
+CharlesL                    |                |                                                   | 30            |
+Jim Shaw                    |                | jimshaw_at_iinet_point_net_point_au               | 30            |
+Daniel Cletheroe            |                | Daniel_point_Cletheroe_at_gmail_point_com         | 28            | <ul><li>[x] `2022` was contacted by `MichalN`; Daniel approves the change: "Yes sounds good"
+Steven Levine               |                |                                                   | 26            |
+Jim Buckeyne                |                | jbuckeyne_at_greater_point_net                    | 25            |
+Hartmuth Gutsche            |                | hgutsche_at_xplornet_point_com                    | 16            |
 Wilton Helm                 |                |                                                   | 16            |
+Alexander Kobets            |                | akobets_at_mail_point_ru                          | 15            |
+Philipp Diethelm            |                | dip_at_646_point_ch                               | 11            |
+Dmitry V. Uvarov            |                | dmitri_point_uvarov_at_gmail_point_com            | 10            |
+Jack Schueler               |                |                                                   | 8             |
+Bryce Simonds               |                | kfiresun_at_gmail_point_com                       | 5             |
+Jan van Wijk                |                |                                                   | 5             |
+Johannes Diedrich           |                | JDiedrich_at_t-online_point_de                    | 5             |
+StephanL                    |                |                                                   | 5             |
+SteveA                      |                |                                                   | 5             |
+Gregg Young                 |                | ygk_at_qwest_point_net                            | 4             |
+StephenH                    |                |                                                   | 4             |
+JavierG                     |                |                                                   | 3             |
+Ken Blackburn               |                | KenBlackburn_at_us_point_nc_point_rr_point_com    | 3             |
+Lynn McGuire                |                |                                                   | 3             |
+Norbert Matzke              |                |                                                   | 3             |
+script_daemon               |                |                                                   | 3             |
+AxelH                       |                |                                                   | 2             |
+DmitryM                     |                |                                                   | 2             |
+Mark Overholser, MarkO      |                | watcom_at_markoverholser_point_com                | 2             |
+Bob Piskac                  |                | bob_at_pbsoftware_point_com                       | 1             |
+David Azarewicz             |                | david_at_88watts_point_net                        | 1             |
+David McCauley? DavidM      |                | https://au.linkedin.com/in/david-mccauley-0883b08 | 1             | <ul><li>[ ] `2023-05-20` @sskras sent David an invitation. <br/><br/> Matched him via FQDN revealed in the [quote of his newsgroups message from Feb 2008](https://groups.google.com/g/openwatcom.users.c_cpp/c/mif0kryy3Zw/m/omdzmqbBO4oJ) and title of the [page hosted under the same domain name](http://dge.com.au/): *DGE Sales*.
 
 ## v2.0-specific contributors
 
