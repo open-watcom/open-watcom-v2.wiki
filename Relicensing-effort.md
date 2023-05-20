@@ -62,4 +62,56 @@ Victor Tikhonov—code is in a branch of Open Watcom 1.9 (but not Open Watcom v1
 
 ## v2.0-specific contributors
 
-TODO, similar to above
+       No. commits | Name                      | Contact/approval status                                                                                                                  
+      -------------|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------
+       14089       | Jiri Malak                | See Jiří Malák, on next line                                                                                                             
+       356         | Jiří Malák                | [x] v1 contributor (and v2 maintainer)                                                                                                   
+       137         | Jeffrey Armstrong         |                                                                                                                                          
+       62          | rdos314                   | See Leif Ekblad, on next line                                                                                                            
+       62          | Leif Ekblad               | [x] v1 contributor                                                                                                                       
+       38          | Michal Necasek            | [x] v1 contributor                                                                                                                       
+       22          | bmanga                    | See Bruno Manganelli                                                                                                                     
+       21          | unknown                   | [x] 20 of these have email addresses jmala@; see Jiří Malák. One is an RDOS related commit confirmed to be by Leif Ekblad; see said row. 
+       14          | Peter C. Chapin           | [x] v1 contributor (and v2 maintainer)                                                                                                   
+       14          | Bruno Manganelli          |                                                                                                                                          
+       10          | Peter Chapin              | See Peter C. Chapin                                                                                                                      
+       7           | Sam Izzo                  |                                                                                                                                          
+       7           | beketata                  |                                                                                                                                          
+       6           | sezero                    |                                                                                                                                          
+       6           | seyko                     |                                                                                                                                          
+       6           | AlexanderMisel            |                                                                                                                                          
+       5           | Tim Hentenaar             |                                                                                                                                          
+       5           | Jeff Armstrong            |                                                                                                                                          
+       4           | Wohlstand                 |                                                                                                                                          
+       4           | Stas Sergeev              |                                                                                                                                          
+       4           | Jonathan Campbell         |                                                                                                                                          
+       4           | Jens Staal                |                                                                                                                                          
+       3           | Wayne LaBelle             |                                                                                                                                          
+       3           | Cameron Cawley            |                                                                                                                                          
+       3           | Andrei Warkentin          |                                                                                                                                          
+       2           | Javier Gutiérrez Chamorro | [x] [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271?sort=new#discussioncomment-5956876)                         
+       2           | Charlie Root              |                                                                                                                                          
+       1           | Yvan Janssens             |                                                                                                                                          
+       1           | yamori813                 |                                                                                                                                          
+       1           | Tomasz Konojacki          |                                                                                                                                          
+       1           | Steven Levine             | [x] v1 contributor                                                                                                                       
+       1           | Stefan                    |                                                                                                                                          
+       1           | Shiz                      |                                                                                                                                          
+       1           | Paweł Stankowski          |                                                                                                                                          
+       1           | Ozkan Sezer               |                                                                                                                                          
+       1           | OW Contributors           | Almost there. This is a (large) subset of Open Watcom v1.9 commits, squashed together, so essentially requires v1.9 relicensing signoff  
+       1           | Javier                    |                                                                                                                                          
+       1           | James Kruth               |                                                                                                                                          
+       1           | Jake S. Del Mastro        |                                                                                                                                          
+       1           | Detlef Riekenberg         |                                                                                                                                          
+       1           | Detlef                    |                                                                                                                                          
+       1           | Delilah Hoare             |                                                                                                                                          
+       1           | David Griffith            |                                                                                                                                          
+       1           | Davide Pisanò             |                                                                                                                                          
+       1           | Count_MHM                 |                                                                                                                                          
+       1           | Christoph Neidahl         |                                                                                                                                          
+       1           | Christian Groessler       |                                                                                                                                          
+       1           | Bad Sector                |                                                                                                                                          
+       1           | Azarien                   |                                                                                                                                          
+       1           | Anders Carlsson           |                                                                                                                                          
+       1           | Alexander Udovichenko     |                                                                                                                                          
