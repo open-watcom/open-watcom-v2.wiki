@@ -64,7 +64,7 @@ Carl Young                  |                | carlyoung_at_keycomm_point_co_poi
 Daniel Cletheroe            |                | Daniel_point_Cletheroe_at_gmail_point_com         | 28            | <ul><li>[x] `2022` was contacted by `MichalN`; Daniel approves the change: "Yes sounds good"
 David Azarewicz             |                | david_at_88watts_point_net                        | 1             |
 David Golub                 |                | golubdr_at_gmail_point_com                        | 1355          |
-David McCauley? DavidM      |                | https://au.linkedin.com/in/david-mccauley-0883b08 | 1             | <ul><li>[ ] `2023-05-20` @sskras sent David an invitation. <br/><br/> Matched him via FQDN revealed in the [quote of his old newsgroups message](https://groups.google.com/g/openwatcom.users.c_cpp/c/ll-7Q9TOjiQ/m/HVGCQrbyuB4J) and title of the [page hosted under the same domain name](http://dge.com.au/): *DGE Sales*.
+David McCauley? DavidM      |                | https://au.linkedin.com/in/david-mccauley-0883b08 | 1             | <ul><li>[ ] `2023-05-20` @sskras sent David an invitation. <br/><br/> Matched him via FQDN revealed in the [quote of his newsgroups message from Feb 2008](https://groups.google.com/g/openwatcom.users.c_cpp/c/mif0kryy3Zw/m/omdzmqbBO4oJ) and title of the [page hosted under the same domain name](http://dge.com.au/): *DGE Sales*.
 Dmitry V. Uvarov            |                | dmitri_point_uvarov_at_gmail_point_com            | 10            |
 DmitryM                     |                |                                                   | 2             |
 Dr. Lawrence W. Haynes      |                |                                                   | 145           |
