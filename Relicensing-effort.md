@@ -50,59 +50,15 @@ Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or
 
 ## v1.9 contributors
 
-Full Name, Abbrev.          | nick           | last known e-mail, other contact                  | contributions | contacted + personal approval or notes
---------------------------- | -------------- | ------------------------------------------------- | ------------- | ------------------------------------- 
-Michal Necasek              | MichalN        | mnecasek_at_yahoo_point_com, also #watcom on OFTC | 3742          | <ul><li>[x] `TODO`<br />@sskras waiting for the explicit answer on IRC (to screenshot the IRC log)
-Jiri Malak                  | @jmalak        | malak_point_jiri_at_gmail_point_com               | 3401          | <ul><li>[x] [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-711156)
-David Golub                 |                | golubdr_at_gmail_point_com                        | 1355          |
-Bart Oldeman                | @bartoldeman   |                                                   | 776           | <ul><li>[x] [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-2036638)
-Paul S. Person              |                |                                                   | 769           |
-Frank Beythien              |                |                                                   | 310           |
-Peter C. Chapin             | @pchapin       | PChapin_at_vtc_point_vsc_point_edu                | 242           | <ul><li>[x] [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-4832531)
-Carl Young                  |                | carlyoung_at_keycomm_point_co_point_uk            | 228           | <ul><li>[ ] `2023-05-20` @sskras sent Carl an e-mail to confirm the address
-Leif Ekblad                 | @rdos314       | leif_at_rdos_point_net                            | 167           | <ul><li>[x] [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-1039622)
-Kendall Bennett             |                |                                                   | 157           |
-Dr. Lawrence W. Haynes      |                | (email found via Open Watcom usenet archives)     | 145           | <ul><li>[x] `2023-05-15` emailed by `iainnicol`: responded "I'm all in favor of making the license conditions more free than they are. You certainly have my permission."
-Walter Guy-Briscoe? WalterB |                | wbriscoe_at_demon_point_co_point_uk (FQDN's dead) | 135           | <ul><li>[ ] `2023-05-15` @sskras contacted potential account on Twitter and FB on -- unsure if these are correct guesses.  No response as of `2023-05-19`.
-Mat Nieuwenhoven            |                |                                                   | 121           |
-Christof Meerwald           |                | cmeerw_at_web_point_de                            | 93            |
-Bartosz Polednia            |                | bartosz_at_chill_point_com_point_pl               | 72            | <ul><li>[x] `2022-01` was contacted by `MichalN`; Bartosz confirms he approved relicensing then
-Roman Trunov                |                |                                                   | 64            |
-Hans-Bernhard Broeker       |                |                                                   | 63            |
-Vesa Jaaskelainen           |                | vesa_point_jaaskelainen_at_vaisala_point_com      | 63            | <ul><li>[ ] `2023-05-19` e-mail address discovered.  Also should be his SF profile: https://sourceforge.net/u/chaac/profile/
-ErnestK                     |                |                                                   | 59            |
-Roald Ribe                  |                |                                                   | 46            |
-PeterS                      |                |                                                   | 43            |
-Jack Troughton, JackT       | @stratvox      |                                                   | 40            | <ul><li>[x] [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-2091617)
-CharlesL                    |                |                                                   | 30            |
-Jim Shaw                    |                | jimshaw_at_iinet_point_net_point_au               | 30            |
-Daniel Cletheroe            |                | Daniel_point_Cletheroe_at_gmail_point_com         | 28            | <ul><li>[x] `2022` was contacted by `MichalN`; Daniel approves the change: "Yes sounds good"
-Steven Levine               |                |                                                   | 26            |
-Jim Buckeyne                |                | jbuckeyne_at_greater_point_net                    | 25            |
-Hartmuth Gutsche            |                | hgutsche_at_xplornet_point_com                    | 16            |
-Wilton Helm                 |                |                                                   | 16            |
-Alexander Kobets            |                | akobets_at_mail_point_ru                          | 15            |
-Philipp Diethelm            |                | dip_at_646_point_ch                               | 11            |
-Dmitry V. Uvarov            |                | dmitri_point_uvarov_at_gmail_point_com            | 10            |
-Jack Schueler               |                |                                                   | 8             |
-Bryce Simonds               |                | kfiresun_at_gmail_point_com                       | 5             |
-Jan van Wijk                |                |                                                   | 5             |
-Johannes Diedrich           |                | JDiedrich_at_t-online_point_de                    | 5             |
-StephanL                    |                |                                                   | 5             |
-SteveA                      |                |                                                   | 5             |
-Gregg Young                 |                | ygk_at_qwest_point_net                            | 4             |
-StephenH                    |                |                                                   | 4             |
-JavierG                     |                |                                                   | 3             |
-Ken Blackburn               |                | KenBlackburn_at_us_point_nc_point_rr_point_com    | 3             |
-Lynn McGuire                |                |                                                   | 3             |
-Norbert Matzke              |                |                                                   | 3             |
-script_daemon               |                |                                                   | 3             |
-AxelH                       |                |                                                   | 2             |
-DmitryM                     |                |                                                   | 2             |
-Mark Overholser, MarkO      |                | watcom_at_markoverholser_point_com                | 2             |
-Bob Piskac                  |                | bob_at_pbsoftware_point_com                       | 1             |
-David Azarewicz             |                | david_at_88watts_point_net                        | 1             |
-Dave Milici, DavidM         |                | davemilici_at_sbcglobal_point_net                 | 1             | <ul><li>[x] tracked by `MichalN`; Dave is positive to relicense
+Michal Necasek (the maintainer of v1.9) has with the help of other people, contacted most contributors to Open Watcom v1.9.
+
+**Everybody** who has committed code has given permission, **except** for the following people:
+
+* Bob Piskac - commented out some code. We could revert that commit, and then ifdef 0 or delete the following methods: WWindow::updateAutosize and WWindow::moved and WWindow::resized. Nonetheless, Bob explicitly relicensing wouldn't hurt, if we can contact him.
+* Gregg Young - 29 commits, permission would be useful. Was previously contacted but permission was unclear. @iainnicol is following up (May 2023) to seek permission.
+* Javier Gutierrez - we simply need to confirm JavierG is Javier Gutiérrez Chamorro, the latter who has given permission
+* Ken Blackburn - made two trivial commits (too small to be copyrightable), and one big accidental commit which isn't required. Nonetheless, explicit permission wouldn't hurt, if we can contact him.
+Victor Tikhonov - in a branch of Open Watcom 1.9 (but not Open Watcom v1.9 or 2.0). So not essential, but for completeness it wouldn't hurt. Has been previously contacted by MichalN. @iainnicol is following up (May 2023) to seek permission.
 
 ## v2.0-specific contributors
 
