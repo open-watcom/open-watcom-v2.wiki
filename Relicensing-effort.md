@@ -57,7 +57,7 @@ Full Name, Abbrev.          | nick           | last known e-mail, other contact 
 Alexander Kobets            |                | akobets_at_mail_point_ru                          | 15            |
 AxelH                       |                |                                                   | 2             |
 Bart Oldeman                | @bartoldeman   |                                                   | 776           | <ul><li>[x] https://t.co/lHa5hQ6Wk3
-Bartosz Polednia            |                | bartosz_at_chill_point_com_point_pl               | 72            |
+Bartosz Polednia            |                | bartosz_at_chill_point_com_point_pl               | 72            | <ul><li>[x] `2022-01` was contacted by MichalN; Bartosz confirms he approved relicensing then
 Bob Piskac                  |                | bob_at_pbsoftware_point_com                       | 1             |
 Bryce Simonds               |                | kfiresun_at_gmail_point_com                       | 5             |
 Carl Young                  |                | carlyoung_at_keycomm_point_co_point_uk            | 228           | <ul><li>[ ] `2023-05-19` e-mail addr. discovered
