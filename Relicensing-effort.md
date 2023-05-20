@@ -48,9 +48,7 @@ Hopefully relicensing would be embraced by, and beneficial to, both communities.
 
 Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or failing that, having to rewrite lots and lots of code, etc...) is required of v1.x contributors, to be able to relicense v2.0. As said, relicensing v1.9 should also be beneficial on its own merits, for v1.9.
 
-## Contributors
-
-TODO: status of locating contributors & asking for permission etc.
+## v1.9 contributors
 
 Full Name, Abbrev.          | nick           | last known e-mail, other contact                  | contributions | contacted + personal approval or notes
 --------------------------- | -------------- | ------------------------------------------------- | ------------- | ------------------------------------- 
@@ -105,3 +103,7 @@ Steven Levine               |                |                                 
 Vesa Jaaskelainen           |                | vesa_point_jaaskelainen_at_vaisala_point_com      | 63            | <ul><li>[ ] `2023-05-19` e-mail address discovered.  Also should be his SF profile: https://sourceforge.net/u/chaac/profile/
 Walter Guy-Briscoe? WalterB |                | wbriscoe_at_demon_point_co_point_uk (FQDN's dead) | 135           | <ul><li>[ ] `2023-05-15` @sskras contacted potential account on Twitter and FB on -- unsure if these are correct guesses.  No response as of `2023-05-19`.
 Wilton Helm                 |                |                                                   | 16            |
+
+## v2.0-specific contributors
+
+TODO, similar to above
