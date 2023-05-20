@@ -57,11 +57,11 @@ Full Name, Abbrev.          | nick           | last known e-mail, other contact 
 Alexander Kobets            |                | akobets_at_mail_point_ru                          | 15            |
 AxelH                       |                |                                                   | 2             |
 Bart Oldeman                | @bartoldeman   |                                                   | 776           | <ul><li>[x] https://t.co/lHa5hQ6Wk3
-Bartosz Polednia            |                | bartosz_at_chill_point_com_point_pl               | 72            | <ul><li>[x] `2022-01` was contacted by MichalN; Bartosz confirms he approved relicensing then
+Bartosz Polednia            |                | bartosz_at_chill_point_com_point_pl               | 72            | <ul><li>[x] `2022-01` was contacted by `MichalN`; Bartosz confirms he approved relicensing then
 Bob Piskac                  |                | bob_at_pbsoftware_point_com                       | 1             |
 Bryce Simonds               |                | kfiresun_at_gmail_point_com                       | 5             |
 Carl Young                  |                | carlyoung_at_keycomm_point_co_point_uk            | 228           | <ul><li>[ ] `2023-05-19` e-mail addr. discovered
-Daniel Cletheroe            |                | daclethe_at_microsoft_point_com                   | 28            | <ul><li>[ ] `2023-05-20` work e-mail addr. discovered, not tried; @sskras messaged him via [LinkedIn profile](https://www.linkedin.com/in/danielcletheroe/)
+Daniel Cletheroe            |                | Daniel_point_Cletheroe_at_gmail_point_com         | 28            | <ul><li>[x] `2022` was contacted by `MichalN`; Daniel approves the change: "Yes sounds good"
 David Azarewicz             |                | david_at_88watts_point_net                        | 1             |
 David Golub                 |                | golubdr_at_gmail_point_com                        | 1355          |
 David McCauley? DavidM      |                | https://au.linkedin.com/in/david-mccauley-0883b08 | 1             | <ul><li>[ ] `2023-05-20` @sskras sent David an invitation. <br/><br/> Matched him via FQDN revealed in the [quote of his old newsgroups message](https://groups.google.com/g/openwatcom.users.c_cpp/c/ll-7Q9TOjiQ/m/HVGCQrbyuB4J) and title of the [page hosted under the same domain name](http://dge.com.au/): *DGE Sales*.
