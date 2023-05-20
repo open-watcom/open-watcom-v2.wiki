@@ -94,6 +94,7 @@ Victor Tikhonov—code is in a branch of Open Watcom 1.9 (but not Open Watcom v1
  1           | Yvan Janssens             |                                                                                                                                          
  1           | yamori813                 |                                                                                                                                          
  1           | Tomasz Konojacki          |                                                                                                                                          
+ 1           | Th3T3chn0G1t              |
  1           | Steven Levine             | [x] v1 contributor                                                                                                                       
  1           | Stefan                    |                                                                                                                                          
  1           | Shiz                      |                                                                                                                                          
