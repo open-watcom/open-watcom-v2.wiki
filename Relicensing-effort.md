@@ -60,19 +60,19 @@ Michal Necasek (the maintainer of v1.9) has with the help of other people, conta
 * Ken Blackburn—made two trivial commits (too small to be copyrightable), and one big accidental commit which isn't required. Nonetheless, explicit permission wouldn't hurt, if we can contact him.
 Victor Tikhonov—code is in a branch of Open Watcom 1.9 (but not Open Watcom v1.9 itself, nor 2.0). So not essential, but for completeness and future proofing, permission wouldn't hurt. Has previously been contacted by MichalN. @iainnicol is following up (May 2023) to seek permission.
 
-## v2.0-specific contributors
+## v2.0 contributors
 
  No. commits | Name                      | Contact/approval status                                                                                                                  
 -------------|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------
  14089       | Jiri Malak                | See Jiří Malák, on next line                                                                                                             
- 356         | Jiří Malák                | [x] v1 contributor (and v2 maintainer)                                                                                                   
+ 356         | Jiří Malák                | <ul><li>[x] v1.9 contributor (and v2 maintainer)                                                                                                   
  137         | Jeffrey Armstrong         |                                                                                                                                          
  62          | rdos314                   | See Leif Ekblad, on next line                                                                                                            
- 62          | Leif Ekblad               | [x] v1 contributor                                                                                                                       
- 38          | Michal Necasek            | [x] v1 contributor                                                                                                                       
+ 62          | Leif Ekblad               | <ul><li>[x] v1.9 contributor, and [restated approval](https://github.com/open-watcom/open-watcom-v2/discussions/271?sort=new#discussioncomment-1039622)                                                                                                                      
+ 38          | Michal Necasek            | <ul><li>[x] v1.9 contributor                                                                                                                       
  22          | bmanga                    | See Bruno Manganelli                                                                                                                     
- 21          | unknown                   | [x] 20 of these have email addresses jmala@; see Jiří Malák. One is an RDOS related commit confirmed to be by Leif Ekblad; see said row. 
- 14          | Peter C. Chapin           | [x] v1 contributor (and v2 maintainer)                                                                                                   
+ 21          | unknown                   | <ul><li>[x] 20 of these have email addresses jmala@; see Jiří Malák. One is an RDOS related commit confirmed to be by Leif Ekblad; see said row. 
+ 14          | Peter C. Chapin           | <ul><li>[x] v1.9 contributor (and v2 maintainer)                                                                                                   
  14          | Bruno Manganelli          |                                                                                                                                          
  10          | Peter Chapin              | See Peter C. Chapin                                                                                                                      
  7           | Sam Izzo                  |                                                                                                                                          
@@ -89,18 +89,18 @@ Victor Tikhonov—code is in a branch of Open Watcom 1.9 (but not Open Watcom v1
  3           | Wayne LaBelle             |                                                                                                                                          
  3           | Cameron Cawley            |                                                                                                                                          
  3           | Andrei Warkentin          |                                                                                                                                          
- 2           | Javier Gutiérrez Chamorro | [x] [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271?sort=new#discussioncomment-5956876)                         
+ 2           | Javier Gutiérrez Chamorro | <ul><li>[x] likely a v1.9 contributor, and regardless [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271?sort=new#discussioncomment-5956876)                         
  2           | Charlie Root              |                                                                                                                                          
  1           | Yvan Janssens             |                                                                                                                                          
  1           | yamori813                 |                                                                                                                                          
  1           | Tomasz Konojacki          |                                                                                                                                          
  1           | Th3T3chn0G1t              |
- 1           | Steven Levine             | [x] v1 contributor                                                                                                                       
+ 1           | Steven Levine             | <ul><li>[x] v1.9 contributor                                                                                                                       
  1           | Stefan                    |                                                                                                                                          
  1           | Shiz                      |                                                                                                                                          
  1           | Paweł Stankowski          |                                                                                                                                          
  1           | Ozkan Sezer               |                                                                                                                                          
- 1           | OW Contributors           | Almost there. This is a (large) subset of Open Watcom v1.9 commits, squashed together, so essentially requires v1.9 relicensing signoff  
+ 1           | OW Contributors           | Almost there. This is a (very large!) subset of Open Watcom v1.9 commits, squashed together, so essentially requires permission from all v1.9 contributors
  1           | Javier                    |                                                                                                                                          
  1           | James Kruth               |                                                                                                                                          
  1           | Jake S. Del Mastro        |                                                                                                                                          
