@@ -53,14 +53,14 @@ Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or
 Full Name, Abbrev.          | nick           | last known e-mail, other contact                  | contributions | contacted + personal approval or notes
 --------------------------- | -------------- | ------------------------------------------------- | ------------- | ------------------------------------- 
 Michal Necasek              | MichalN        | mnecasek_at_yahoo_point_com, also #watcom on OFTC | 3742          | <ul><li>[x] `TODO`<br />@sskras waiting for the explicit answer on IRC (to screenshot the IRC log)
-Jiri Malak                  | @jmalak        | malak_point_jiri_at_gmail_point_com               | 3401          | <ul><li>[x] https://t.co/z5wa1q6t8p
+Jiri Malak                  | @jmalak        | malak_point_jiri_at_gmail_point_com               | 3401          | <ul><li>[x] [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-711156)
 David Golub                 |                | golubdr_at_gmail_point_com                        | 1355          |
-Bart Oldeman                | @bartoldeman   |                                                   | 776           | <ul><li>[x] https://t.co/lHa5hQ6Wk3
+Bart Oldeman                | @bartoldeman   |                                                   | 776           | <ul><li>[x] [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-2036638)
 Paul S. Person              |                |                                                   | 769           |
 Frank Beythien              |                |                                                   | 310           |
-Peter C. Chapin             | @pchapin       | PChapin_at_vtc_point_vsc_point_edu                | 242           | <ul><li>[x] https://t.co/7DyWcXTAqo
+Peter C. Chapin             | @pchapin       | PChapin_at_vtc_point_vsc_point_edu                | 242           | <ul><li>[x] [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-4832531)
 Carl Young                  |                | carlyoung_at_keycomm_point_co_point_uk            | 228           | <ul><li>[ ] `2023-05-20` @sskras sent Carl an e-mail to confirm the address
-Leif Ekblad                 | @rdos314       | leif_at_rdos_point_net                            | 167           | <ul><li>[x] https://t.co/1e6D4HH1cG
+Leif Ekblad                 | @rdos314       | leif_at_rdos_point_net                            | 167           | <ul><li>[x] [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-1039622)
 Kendall Bennett             |                |                                                   | 157           |
 Dr. Lawrence W. Haynes      |                |                                                   | 145           |
 Walter Guy-Briscoe? WalterB |                | wbriscoe_at_demon_point_co_point_uk (FQDN's dead) | 135           | <ul><li>[ ] `2023-05-15` @sskras contacted potential account on Twitter and FB on -- unsure if these are correct guesses.  No response as of `2023-05-19`.
@@ -73,7 +73,7 @@ Vesa Jaaskelainen           |                | vesa_point_jaaskelainen_at_vaisal
 ErnestK                     |                |                                                   | 59            |
 Roald Ribe                  |                |                                                   | 46            |
 PeterS                      |                |                                                   | 43            |
-Jack Troughton, JackT       | @stratvox      |                                                   | 40            | <ul><li>[x] https://t.co/aWOf8mlF1U
+Jack Troughton, JackT       | @stratvox      |                                                   | 40            | <ul><li>[x] [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-2091617)
 CharlesL                    |                |                                                   | 30            |
 Jim Shaw                    |                | jimshaw_at_iinet_point_net_point_au               | 30            |
 Daniel Cletheroe            |                | Daniel_point_Cletheroe_at_gmail_point_com         | 28            | <ul><li>[x] `2022` was contacted by `MichalN`; Daniel approves the change: "Yes sounds good"
