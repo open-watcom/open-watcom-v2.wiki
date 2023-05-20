@@ -62,7 +62,7 @@ Peter C. Chapin             | @pchapin       | PChapin_at_vtc_point_vsc_point_ed
 Carl Young                  |                | carlyoung_at_keycomm_point_co_point_uk            | 228           | <ul><li>[ ] `2023-05-20` @sskras sent Carl an e-mail to confirm the address
 Leif Ekblad                 | @rdos314       | leif_at_rdos_point_net                            | 167           | <ul><li>[x] [approval](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-1039622)
 Kendall Bennett             |                |                                                   | 157           |
-Dr. Lawrence W. Haynes      |                |                                                   | 145           |
+Dr. Lawrence W. Haynes      |                | (email found via Open Watcom usenet archives)     | 145           | <ul><li>[x] `2023-05-15` emailed by `iainnicol`: responded "I'm all in favor of making the license conditions more free than they are. You certainly have my permission."
 Walter Guy-Briscoe? WalterB |                | wbriscoe_at_demon_point_co_point_uk (FQDN's dead) | 135           | <ul><li>[ ] `2023-05-15` @sskras contacted potential account on Twitter and FB on -- unsure if these are correct guesses.  No response as of `2023-05-19`.
 Mat Nieuwenhoven            |                |                                                   | 121           |
 Christof Meerwald           |                | cmeerw_at_web_point_de                            | 93            |
