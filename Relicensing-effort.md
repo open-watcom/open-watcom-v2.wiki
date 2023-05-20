@@ -102,7 +102,7 @@ DmitryM                     |                |                                 
 Mark Overholser, MarkO      |                | watcom_at_markoverholser_point_com                | 2             |
 Bob Piskac                  |                | bob_at_pbsoftware_point_com                       | 1             |
 David Azarewicz             |                | david_at_88watts_point_net                        | 1             |
-David McCauley? DavidM      |                | https://au.linkedin.com/in/david-mccauley-0883b08 | 1             | <ul><li>[ ] `2023-05-20` @sskras sent David an invitation. <br/><br/> Matched him via FQDN revealed in the [quote of his newsgroups message from Feb 2008](https://groups.google.com/g/openwatcom.users.c_cpp/c/mif0kryy3Zw/m/omdzmqbBO4oJ) and title of the [page hosted under the same domain name](http://dge.com.au/): *DGE Sales*.
+Dave Milici, DavidM         |                | davemilici_at_sbcglobal_point_net                 | 1             | <ul><li>[x] tracked by `MichalN`; Dave is positive to relicense
 
 ## v2.0-specific contributors
 
