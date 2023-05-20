@@ -50,7 +50,7 @@ Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or
 
 ## v1.9 contributors
 
-Full Name, Abbrev.          | GitHub nick    | last known e-mail, other contact                  | contributions | contacted + personal approval or notes
+Full Name, Abbrev.          | nick           | last known e-mail, other contact                  | contributions | contacted + personal approval or notes
 --------------------------- | -------------- | ------------------------------------------------- | ------------- | ------------------------------------- 
 Alexander Kobets            |                | akobets_at_mail_point_ru                          | 15            |
 AxelH                       |                |                                                   | 2             |
