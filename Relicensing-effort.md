@@ -64,7 +64,7 @@ Carl Young                  |                | carlyoung_at_keycomm_point_co_poi
 Daniel Cletheroe            |                | daclethe_at_microsoft_point_com                   | 28            | <ul><li>[ ] `2023-05-20` work e-mail addr. discovered, not tried; @sskras messaged him via [LinkedIn profile](https://www.linkedin.com/in/danielcletheroe/)
 David Azarewicz             |                | david_at_88watts_point_net                        | 1             |
 David Golub                 |                | golubdr_at_gmail_point_com                        | 1355          |
-DavidM                      |                |                                                   | 1             |
+David McCauley? DavidM      |                | https://au.linkedin.com/in/david-mccauley-0883b08 | 1             | <ul><li>[ ] `2023-05-20` matched him via FQDN from the [quote of his old email message](https://groups.google.com/g/openwatcom.users.c_cpp/c/st05gRWzWfU/m/XmNxBSv2IaAJ) and title of the [page hosted under the same FQDN: DGE Sales](http://dge.com.au/).
 Dmitry V. Uvarov            |                | dmitri_point_uvarov_at_gmail_point_com            | 10            |
 DmitryM                     |                |                                                   | 2             |
 Dr. Lawrence W. Haynes      |                |                                                   | 145           |
