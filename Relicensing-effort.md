@@ -61,7 +61,7 @@ Bartosz Polednia            |                | bartosz_at_chill_point_com_point_
 Bob Piskac                  |                | bob_at_pbsoftware_point_com                       | 1             |
 Bryce Simonds               |                | kfiresun_at_gmail_point_com                       | 5             |
 Carl Young                  |                | carlyoung_at_keycomm_point_co_point_uk            | 228           | <ul><li>[ ] `2023-05-19` e-mail addr. discovered
-Daniel Cletheroe            |                |                                                   | 28            |
+Daniel Cletheroe            |                | daclethe_at_microsoft_point_com                   | 28            | <ul><li>[ ] `2023-05-20` work e-mail addr. discovered, not tried; @sskras messaged him via [LinkedIn profile](https://www.linkedin.com/in/danielcletheroe/)
 David Azarewicz             |                | david_at_88watts_point_net                        | 1             |
 David Golub                 |                | golubdr_at_gmail_point_com                        | 1355          |
 DavidM                      |                |                                                   | 1             |
