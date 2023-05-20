@@ -2,6 +2,7 @@
 - [Building](Build)
 - [Open Watcom Documentation](Open-Watcom-Documentation)
 - [Notes](Notes)
+- [Relicensing effort](Relicensing-effort)
 - [Debugging](Debugging)
 - [OW tools usage Overview](OW-tools-usage-Overview)
 - [OW tools usage with CMake](OW-tools-usage-with-CMake)
