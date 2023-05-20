@@ -54,11 +54,11 @@ Michal Necasek (the maintainer of v1.9) has with the help of other people, conta
 
 **Everybody** who has committed code has given permission, **except** for the following people:
 
-* Bob Piskac - commented out some code. We could revert that commit, and then ifdef 0 or delete the following methods: WWindow::updateAutosize and WWindow::moved and WWindow::resized. Nonetheless, Bob explicitly relicensing wouldn't hurt, if we can contact him.
-* Gregg Young - 29 commits, permission would be useful. Was previously contacted but permission was unclear. @iainnicol is following up (May 2023) to seek permission.
-* Javier Gutierrez - we simply need to confirm JavierG is Javier Gutiérrez Chamorro, the latter who has given permission
-* Ken Blackburn - made two trivial commits (too small to be copyrightable), and one big accidental commit which isn't required. Nonetheless, explicit permission wouldn't hurt, if we can contact him.
-Victor Tikhonov - in a branch of Open Watcom 1.9 (but not Open Watcom v1.9 or 2.0). So not essential, but for completeness it wouldn't hurt. Has been previously contacted by MichalN. @iainnicol is following up (May 2023) to seek permission.
+* Bob Piskac—commented out some code. We could revert that commit, and then ifdef 0 or delete the following methods: WWindow::updateAutosize and WWindow::moved and WWindow::resized. Nonetheless, Bob explicitly relicensing wouldn't hurt, if we can contact him.
+* Gregg Young—29 commits to Perforce (v1.9 and branches of), so permission would be useful. (Four of those commits are included in v2.0, so I don't know whether those 25 other commits made it into the main v1.9 branch. Was previously contacted but permission was unclear. @iainnicol is following up (May 2023) to seek permission.
+* Javier Gutierrez—we simply need to confirm JavierG is Javier Gutiérrez Chamorro, the latter who has given permission
+* Ken Blackburn—made two trivial commits (too small to be copyrightable), and one big accidental commit which isn't required. Nonetheless, explicit permission wouldn't hurt, if we can contact him.
+Victor Tikhonov—code is in a branch of Open Watcom 1.9 (but not Open Watcom v1.9 itself, nor 2.0). So not essential, but for completeness and future proofing, permission wouldn't hurt. Has previously been contacted by MichalN. @iainnicol is following up (May 2023) to seek permission.
 
 ## v2.0-specific contributors
 
