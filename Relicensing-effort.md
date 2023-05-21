@@ -77,11 +77,11 @@ Michal Necasek (the maintainer of v1.9) has with the help of other people, conta
  10          | Peter Chapin              | See Peter C. Chapin                                                                                                                      
  7           | Sam Izzo                  |                                                                                                                                          
  7           | beketata                  |                                                                                                                                          
- 6           | sezero                    |                                                                                                                                          
+ 6           | sezero                    | See Ozkan Sezer                                                                                                                                         
  6           | seyko                     |                                                                                                                                          
  6           | AlexanderMisel            |                                                                                                                                          
  5           | Tim Hentenaar             |                                                                                                                                          
- 5           | Jeff Armstrong            |                                                                                                                                          
+ 5           | Jeff Armstrong            | See Jeffrey Armstrong                                                                                                                                         
  4           | Wohlstand                 |                                                                                                                                          
  4           | Stas Sergeev              |                                                                                                                                          
  4           | Jonathan Campbell         |                                                                                                                                          
@@ -105,7 +105,7 @@ Michal Necasek (the maintainer of v1.9) has with the help of other people, conta
  1           | James Kruth               |                                                                                                                                          
  1           | Jake S. Del Mastro        |                                                                                                                                          
  1           | Detlef Riekenberg         |                                                                                                                                          
- 1           | Detlef                    |                                                                                                                                          
+ 1           | Detlef                    | See Detlef Riekenberg (same email address so isn't a coincidence)                                                                                                                                         
  1           | Delilah Hoare             |                                                                                                                                          
  1           | David Griffith            |                                                                                                                                          
  1           | Davide Pisanò             |                                                                                                                                          
