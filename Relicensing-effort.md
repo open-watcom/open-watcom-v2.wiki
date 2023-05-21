@@ -16,7 +16,7 @@ Finally, it has long been recognised that open source [license proliferation](ht
 
 ## Prior art
 
-There is prior art for relicensing large open source projects. Both [Mozilla](https://www-archive.mozilla.org/mpl/relicensing-faq.html) (Firefox etc.) and [OpenSSL](https://www.openssl.org/blog/blog/2017/03/22/license/) were relicensed.
+There is prior art for relicensing large open source projects. Both [Mozilla](https://www-archive.mozilla.org/mpl/relicensing-faq.html) (Firefox etc.) and [OpenSSL](https://www.openssl.org/blog/blog/2017/03/22/license/) were relicensed. [MAME](https://github.com/mamedev/mame/issues/562) as well.
 
 Relicensing projects can take years. The basic procedure is that all historical contributors (copyright holders) are tracked down, and contacted. This can be difficult if email addresses were never given, or no longer work. Each contributor is politely asked to relicense their contributions.
 
