@@ -6,7 +6,7 @@ Watcom was open sourced by Sybase, with the help of SciTech Software, [back in 2
 
 ## The problem
 
-Unfortunately this license is problematic. The good news is it is considered to be [Open Source](https://opensource.org/license/sybase-php/). The bad news is it is not considered to be Free Software by either the [Free Software Foundation](https://www.gnu.org/licenses/license-list.html#Watcom), [Debian](https://lists.debian.org/debian-legal/2006/07/msg00007.html), or [Fedora](https://fedoraproject.org/wiki/Licensing:Main#Bad_Licenses). This is very unusual: usually Open Source code is Free Software, and vice versa, with the difference between Open Source and Free Software being philosophical.
+Unfortunately this license is problematic. The good news is it is considered to be [Open Source](https://opensource.org/license/sybase-php/). The bad news is it is not considered to be Free Software by either the [Free Software Foundation](https://www.gnu.org/licenses/license-list.html#Watcom), [Debian](https://lists.debian.org/debian-legal/2006/07/msg00007.html), or [Fedora](https://docs.fedoraproject.org/en-US/legal/not-allowed-licenses/). This is very unusual: usually Open Source code is Free Software, and vice versa, with the difference between Open Source and Free Software being philosophical.
 
 This can be viewed as a legal or philosophical problem. It is also, immediately, a ‘practical’ problem. To flip it round to a positive: if Linux distributions like Debian and Fedora were to ship Open Watcom, it would increase the number of potential users and contributors.
 
