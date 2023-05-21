@@ -52,7 +52,7 @@ Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or
 
 Michal Necasek (the maintainer of v1.9) has with the help of other people, contacted most contributors to Open Watcom v1.9.
 
-**Everybody** who has committed code has given permission, **except** for the following people:
+The great news is almost all contributors have been tracked down, and are open to relicensing. There are just a few exceptions. We would love to track these people down, and convince them:
 
 * Bob Piskac—commented out some code. We could revert that commit, and then ifdef 0 or delete the following methods: WWindow::updateAutosize and WWindow::moved and WWindow::resized. Nonetheless, Bob explicitly relicensing wouldn't hurt, if we can contact him.
 * Gregg Young—29 commits to Perforce (v1.9 and branches of), so permission would be useful. (Four of those commits are included in v2.0, so I don't know whether those 25 other commits made it into the main v1.9 branch. Was previously contacted but permission was unclear. @iainnicol is following up (May 2023) to seek permission.
@@ -60,6 +60,8 @@ Michal Necasek (the maintainer of v1.9) has with the help of other people, conta
 * Victor Tikhonov—code is in a branch of Open Watcom 1.9 (but not Open Watcom v1.9 itself, nor 2.0). So not essential, but for completeness and future proofing, permission wouldn't hurt. Has previously been contacted by MichalN. @iainnicol is following up (May 2023) to seek permission.
 
 ## v2.0 contributors
+
+In the table below, we note where people are v1.9 contributors. This isn't to make drama regarding the fork. It is simply because their permission was already required for relicensing v1.9 (and relicensing v1.9 is conversely is required for relicensing v2.0).
 
  No. commits | Name                      | Contact/approval status                                                                                                                  
 -------------|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------
