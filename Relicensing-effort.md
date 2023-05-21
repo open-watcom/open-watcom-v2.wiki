@@ -76,7 +76,7 @@ In the table below, we note where people are v1.9 contributors. This isn't to ma
  14          | Peter C. Chapin           | <ul><li>[x] v1.9 contributor (and v2 maintainer)                                                                                                   
  14          | Bruno Manganelli          |                                                                                                                                          
  10          | Peter Chapin              | See Peter C. Chapin                                                                                                                      
- 7           | Sam Izzo                  |                                                                                                                                          
+ 7           | Sam Izzo                  | <ul><li>[x] @iainnicol emailed the address in the git log. Response on 2023-05-21: "No problem, I'm fine with that. Thanks for your efforts!"                                                                                                                                        
  7           | beketata                  |                                                                                                                                          
  6           | sezero                    | See Ozkan Sezer                                                                                                                                         
  6           | seyko                     |                                                                                                                                          
