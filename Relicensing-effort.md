@@ -54,9 +54,9 @@ Michal Necasek (the maintainer of v1.9) has with the help of other people, conta
 
 The great news is almost all contributors have been tracked down, and are open to relicensing. There are just a few exceptions. We would love to track these people down, and convince them:
 
-* Bob Piskac—commented out some code. We could revert that commit, and then ifdef 0 or delete the following methods: WWindow::updateAutosize and WWindow::moved and WWindow::resized. Nonetheless, Bob explicitly relicensing wouldn't hurt, if we can contact him.
+* Bob Piskac—commented out some code. We could revert that commit, and then ifdef 0 or delete the following methods: WWindow::updateAutosize and WWindow::moved and WWindow::resized. Nonetheless, Bob explicitly relicensing wouldn't hurt, if we can contact him. @sskras has emailed a potential email address (May 2023).
 * Gregg Young—29 commits to Perforce (v1.9 and branches of), so permission would be useful. (Four of those commits are included in v2.0, so I don't know whether those 25 other commits made it into the main v1.9 branch. Was previously contacted but permission was unclear. @iainnicol is following up (May 2023) to seek permission.
-* Ken Blackburn—made two trivial commits (too small to be copyrightable), and one big accidental commit which isn't required. Nonetheless, explicit permission wouldn't hurt, if we can contact him.
+* Ken Blackburn—made two trivial commits (too small to be copyrightable), and one big accidental commit which isn't required. Nonetheless, explicit permission wouldn't hurt, if we can contact him. @sskras has emailed a potential email address (May 2023).
 * Victor Tikhonov—code is in a branch of Open Watcom 1.9 (but not Open Watcom v1.9 itself, nor 2.0). So not essential, but for completeness and future proofing, permission wouldn't hurt. Has previously been contacted by MichalN. @iainnicol is following up (May 2023) to seek permission.
 
 ## v2.0 contributors
