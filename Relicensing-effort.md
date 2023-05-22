@@ -12,7 +12,7 @@ This can be viewed as a legal or philosophical problem. It is also, immediately,
 
 The major specific problem with the license is the definition of Deploy in clause 1.4. The definition is overly broad and prohibits some private use (without publishing your changes). Moreover, clause 2.2(c) is at the very least annoying, by requiring you to distribute source code for up to twelve months after you stop distributing binaries. This is even if you offered the source code side-by-side with the binaries, back when you distributed the binaries. This is, again, a practical annoyance.
 
-Finally, it has long been recognised that open source [license proliferation](https://opensource.org/proliferation-report/) is bad, due to redundant choice, and unnecessary incompatibilities.
+Finally, it has long been recognised that open source [license proliferation](https://opensource.org/proliferation-report/) is bad, due to redundant choice, and unnecessary incompatibilities. (To be fair to the history of the project: the license which we are relicensing to *didn’t exist* back when Open Watcom was open sourced. And it is only relatively recently that the free and open source communities have coalesced around a limited number of licenses.) 
 
 ## Prior art
 
