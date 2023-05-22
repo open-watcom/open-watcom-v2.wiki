@@ -36,7 +36,7 @@ It had then be hoped that SAP could release a new version of the license. This l
 
 ## Required approach
 
-SAP are willing to [relicense their own contributions under the Apache License, v2.0](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-919153). This is still huge, because Sybase/SAP’s code is the original basis for Open Watcom. There is talk of SAP granting addition permissions, possibly the GCC Runtime Library Exception, or maybe more likely the LLVM Exceptions, which reduce the burdens on compiler users when linking against standard library code.
+SAP are willing to [relicense their own contributions under the Apache License, v2.0](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-919153). This is still huge, because Sybase/SAP’s code is the original basis for Open Watcom. SAP will likely grant addition permissions, ~~possibly the GCC Runtime Library Exception, or maybe more likely~~ probably the LLVM Exceptions. These additional permissions will reduce the burdens on compiler users when linking against standard library code.
 
 Similarly to the [aforementioned](#prior-art) Mozilla or OpenSSL relicensing, we then need to contact existing contributors, to ask for their permission to relicense their code. As before, the ideal scenario is we can get in touch, and they agree to relicensing.
 
@@ -102,7 +102,7 @@ In the table below, we note where people are v1.9 contributors. This isn't to ma
  1           | Paweł Stankowski          | <ul><li>[x] @iainnicol emailed the address in the git log. Response on 2023-05-21: “Sure, I'd be happy to relicense my contribution to Open Watcom.”                                                                                                                                         
  1           | Ozkan Sezer               | <ul><li>[ ] @iainnicol emailed the address in the git log.                                                                                                                                          
  1           | OW Contributors           | Almost there. This is a (very large!) subset of Open Watcom v1.9 commits, squashed together, so essentially requires permission from all v1.9 contributors
- 1           | Javier                    | <ul><li>[ ] @iainnicol emailed the address in the git log.                                                                                                                                          
+ 1           | Javier                    | <ul><li>[x] @iainnicol emailed the address in the git log.                                                                                                                                         
  1           | James Kruth               | <ul><li>[ ] @iainnicol emailed the address in the git log.                                                                                                                                          
  1           | Jake S. Del Mastro        | <ul><li>[ ] @iainnicol emailed the address in the git log.                                                                                                                                          
  1           | Detlef Riekenberg         | <ul><li>[ ] @iainnicol emailed the address in the git log.                                                                                                                                          
