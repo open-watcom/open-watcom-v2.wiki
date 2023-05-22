@@ -54,9 +54,9 @@ Michal Necasek (the maintainer of v1.9) has with the help of other people, conta
 
 The great news is almost all contributors have been tracked down, and are open to relicensing. There are just a few exceptions. We would love to track these people down, and convince them:
 
-* Gregg Young—29 commits to Perforce (v1.9 and branches of), so permission would be useful. (Four of those commits are included in v2.0, so I don't know whether those 25 other commits made it into the main v1.9 branch. Was previously contacted but permission was unclear. @iainnicol is following up (May 2023) to seek permission.
+* Gregg Young—4 commits to Open Watcom. Non-trivial: around 140 lines of code. He was previously contacted, but was unsure whether to relicense. Now that most contributors are on board, it is worth following up. @iainnicol is following up (May 2023) to seek permission.
 * Ken Blackburn—made two trivial commits (too small to be copyrightable), and one big accidental commit which isn't required. Nonetheless, explicit permission wouldn't hurt, if we can contact him. @sskras has emailed a potential email address (May 2023).
-* Victor Tikhonov—code is in a branch of Open Watcom 1.9 (but not Open Watcom v1.9 itself, nor 2.0). So not essential, but for completeness and future proofing, permission wouldn't hurt. Has previously been contacted by MichalN. @iainnicol is following up (May 2023) to seek permission.
+* Victor Tikhonov—code is in a branch of Open Watcom 1.9 (but not Open Watcom v1.9 itself, nor 2.0). So not essential, but for completeness and future proofing, permission wouldn't hurt. Has previously been contacted by MichalN. @sskras is following up (May 2023) to seek permission.
 
 ## v2.0 contributors
 
