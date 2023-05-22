@@ -30,7 +30,7 @@ If not, there are a few options, which aren’t always ideal. The default option
 
 SAP bought Sybase in 2010. As such, SAP, and only SAP, can create new versions of the Sybase Open Watcom Public License.
 
-It had initially been hoped that SAP could simply put out a formal statement to “clarify” the license. However, the licence has sufficiently many issues that a [clarification would not be sufficient](https://lists.debian.org/debian-legal/2016/08/msg00001.html).
+It had initially been hoped that SAP could simply put out a formal statement to “clarify” the license. However, the license has sufficiently many issues that a [clarification would not be sufficient](https://lists.debian.org/debian-legal/2016/08/msg00001.html).
 
 It had then be hoped that SAP could release a new version of the license. This license would have the issues fixed, perhaps by relabelling an existing common free and open source license. Then, under clause 7 of the license, you could choose to use Open Watcom under the new license. The good news is SAP are willing to help. The bad news is SAP (very reasonably) think that they [can only relicense their own code](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-919153), and specifically not code that others have since contributed to Open Watcom. This is disappointing, but we stress that SAP are being reasonable and moreover helpful, so the situation is annoying but it’s nobody’s fault.
 
@@ -63,7 +63,7 @@ The great news is almost all contributors have been tracked down, and are open t
 
 In the table below, we note where people are v1.9 contributors. This isn't to make drama regarding the fork. It is simply because their permission was already required for relicensing v1.9 (and relicensing v1.9 is conversely is required for relicensing v2.0).
 
-People who contributed to v2.0 only were specifically asked about their willingness to relicense under Apache 2.0 *plus the LLVM Exceptions*. Earlier on in the process, there was some uncertainty as to what additional permissions to the Apache license would be granted. But by the time v2.0-specific contributors were approached, there was reasonable certainty that the extra permissions would be the LLVM Exceptions. Regardless, several contributors are pretty relaxed about which specific new (free and open source) licence is chosen.
+People who contributed to v2.0 only were specifically asked about their willingness to relicense under Apache 2.0 *plus the LLVM Exceptions*. Earlier on in the process, there was some uncertainty as to what additional permissions to the Apache license would be granted. But by the time v2.0-specific contributors were approached, there was reasonable certainty that the extra permissions would be the LLVM Exceptions. Regardless, several contributors are pretty relaxed about which specific new (free and open source) license is chosen.
 
  No. commits | Name                      | Contact/approval status                                                                                                                  
 -------------|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------
