@@ -38,7 +38,7 @@ It had then be hoped that SAP could release a new version of the license. This l
 
 SAP are willing to [relicense their own contributions under the Apache License, v2.0](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-919153). This is still huge, because Sybase/SAP’s code is the original basis for Open Watcom. SAP will likely grant addition permissions, ~~possibly the GCC Runtime Library Exception, or maybe more likely~~ probably the LLVM Exceptions. These additional permissions will reduce the burdens on compiler users when linking against standard library code.
 
-Similarly to the [aforementioned](#prior-art) Mozilla or OpenSSL relicensing, we then need to contact existing contributors, to ask for their permission to relicense their code. As before, the ideal scenario is we can get in touch, and they agree to relicensing.
+Similarly to the [aforementioned](#prior-art) Mozilla, OpenSSL, and MAME relicensing, we then need to contact existing contributors, to ask for their permission to relicense their code. As before, the ideal scenario is we can get in touch, and they agree to relicensing.
 
 There is a slight complication, which affects people driving this relicensing project, as opposed to the existing contributors. Namely, SAP (from a legal perspective) would prefer to work from the original Open Watcom v1.0 code, and then re-evolve it, as opposed to starting from the current Open Watcom v1.9/v2.0 code. This makes it all the more helpful to get permission for relicensing. Else, yes, we can remove code (by never adding it in the first place!), or rewrite code; unfortunately, either option makes applying *other* historical changes more complicated, from the perspective of version control conflicts.
 
@@ -50,12 +50,12 @@ Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or
 
 ## v1.9 contributors
 
-Michal Necasek (the maintainer of v1.9) has with the help of other people, contacted most contributors to Open Watcom v1.9.
+Michal Necasek (the maintainer of v1.9), David Ryskalczyk (who helped a similar effort with MAME), and almost certainly others who I don't know (sorry), made a very strong initial pass at contacting contributors. Later, Saulius Krasuckas and Iain Nicol joined to help finish the effort.
 
-The great news is almost all contributors have been tracked down, and are open to relicensing. There are just a few exceptions. We would love to track these people down, and convince them:
+The great news is almost all contributors have been tracked down, and are open to relicensing. There are just a couple exceptions. We would love to track these people down, and convince them:
 
 * Gregg Young—4 commits to Open Watcom. Non-trivial: around 140 lines of code. He was previously contacted, but was unsure whether to relicense. Now that most contributors are on board, it is worth following up. @iainnicol is following up (May 2023) to seek permission.
-* Ken Blackburn—made two trivial commits (too small to be copyrightable), and one big accidental commit which isn't required. Nonetheless, explicit permission wouldn't hurt, if we can contact him. @sskras has emailed a potential email address (May 2023).
+* Ken Blackburn—made two trivial commits (too small to be copyrightable), and one big accidental commit which isn't required. Nonetheless, explicit permission would be appreciated, if we can contact him. @sskras has emailed a potential email address (May 2023).
 
 ## v2.0 contributors
 
