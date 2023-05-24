@@ -55,7 +55,6 @@ Michal Necasek (the maintainer of v1.9), David Ryskalczyk (who helped a similar 
 The great news is almost all contributors have been tracked down, and are open to relicensing. There are just a couple exceptions. We would love to track these people down, and convince them:
 
 * Gregg Young—4 commits to Open Watcom. Non-trivial: around 140 lines of code. He was previously contacted, but was unsure whether to relicense. Now that most contributors are on board, it is worth following up. @iainnicol is following up (May 2023) to seek permission.
-* Ken Blackburn—made two trivial commits (too small to be copyrightable), and one big accidental commit which isn't required. Nonetheless, explicit permission would be appreciated, if we can contact him. @sskras has emailed a potential email address (May 2023).
 
 ## v2.0 contributors
 
