@@ -36,7 +36,7 @@ It had then be hoped that SAP could release a new version of the license. This l
 
 ## Required approach
 
-SAP are willing to [relicense their own contributions under the Apache License, v2.0](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-919153). This is still huge, because Sybase/SAP’s code is the original basis for Open Watcom. SAP will likely grant addition permissions, ~~possibly the GCC Runtime Library Exception, or maybe more likely~~ probably the LLVM Exceptions. These additional permissions will reduce the burdens on compiler users when linking against standard library code. SAP are now making a final decision on licensing.
+SAP are willing to [relicense their own contributions under the Apache License, v2.0](https://github.com/open-watcom/open-watcom-v2/discussions/271#discussioncomment-919153). Sebastian Wolf from SAP reached out to the community, to say such. This is important, because Sybase/SAP’s code is the original basis for Open Watcom. SAP will likely grant addition permissions, ~~possibly the GCC Runtime Library Exception, or maybe more likely~~ probably the LLVM Exceptions. These additional permissions will reduce the burdens on compiler users when linking against standard library code. SAP are now making a final decision on licensing.
 
 Similarly to the [aforementioned](#prior-art) Mozilla, OpenSSL, and MAME relicensing, we then need to contact existing contributors, to ask for their permission to relicense their code. As before, the ideal scenario is we can get in touch, and they agree to relicensing.
 
