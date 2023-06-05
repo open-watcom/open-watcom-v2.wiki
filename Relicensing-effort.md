@@ -64,6 +64,8 @@ In the table below, we note where people are v1.9 contributors. This isn't to ma
 
 People who contributed to v2.0 only were specifically asked about their willingness to relicense under Apache 2.0 *plus the LLVM Exceptions*. Earlier on in the process, there was some uncertainty as to what additional permissions to the Apache license would be granted. But by the time v2.0-specific contributors were approached, there was reasonable certainty that the extra permissions would be the LLVM Exceptions. Regardless, several contributors are pretty relaxed about which specific new (free and open source) license is chosen.
 
+TODO: this list of contributors is correct as of May 2023. However, we need to check if there were any new contributors since the start of June 2023. In particular, Detlef Riekenberg (winspool) had a PR approved early June 2023, which might push his cumulative contributions into the copyrightable territory.
+
  No. commits | Name                      | Contact/approval status                                                                                                                  
 -------------|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------
  14089       | Jiri Malak                | See Jiří Malák, on next line                                                                                                             
