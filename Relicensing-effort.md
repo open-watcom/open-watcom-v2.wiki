@@ -52,11 +52,9 @@ Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or
 
 Michal Necasek (the maintainer of v1.9), David Ryskalczyk (who helped a similar effort with MAME), and almost certainly others who I don't know (sorry), made a very strong initial pass at contacting contributors. Later, Saulius Krasuckas and Iain Nicol joined to help finish the effort.
 
-The great news is almost all contributors have been tracked down, and are open to relicensing. There are just a couple exceptions. We would love to convince them:
+The great news is all v1.9 contributors have been tracked down, and are open to relicensing.
 
-* Gregg Young—4 commits to Open Watcom. Non-trivial: around 140 lines of code. He was previously contacted, but was unsure whether to relicense. Now that most contributors are on board, it is worth following up. @iainnicol is following up (May 2023) to seek permission.
-
-We also may need to go back to a few v1.9 contributors, and double check they are ok with the exact licence (depending on how general or specific the permission they have already given is). This is the easy part: it was tracking down everybody which was hard.
+However, we may need to go back to a few v1.9 contributors, and double check they are ok with the exact licence (depending on how general or specific the permission they have already given is). This is the easy part: it was tracking down everybody which was hard.
 
 ## v2.0 contributors
 
