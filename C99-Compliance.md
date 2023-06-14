@@ -9,7 +9,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | restricted character set support via digraphs | partialy | :> is used as OW far pointer operator |
 | restricted pointers | yes | with -za99 option |
 | variable length arrays | - ||
-| flexible array members | - ||
+| flexible array members | yes ||
 | static and type qualifiers in parameter array declarators | - ||
 | long long int type support | yes ||
 | complex and imaginary types support | yes ||
