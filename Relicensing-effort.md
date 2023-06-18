@@ -64,14 +64,14 @@ People who contributed to v2.0 only were specifically asked about their willingn
 
 This list of contributors is correct as of 18 June 2023. We need to check if there were any new contributors since this date. (Note that commit counts were calculated in May 2023, so will be ever so slightly lower).
 
- No. commits | Name                      | Contact/approval status                                                                                                                  
+ No. commits | Name in git log           | Contact/approval status                                                                                                                  
 -------------|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------
  14089       | Jiri Malak                | See Jiří Malák, on next line                                                                                                             
  356         | Jiří Malák                | <ul><li>[x] v1.9 contributor (and v2 maintainer)                                                                                                   
  137         | Jeffrey Armstrong         | <ul><li>[ ] @iainnicol messaged on GitHub; question acknowledged and it is under consideration                                                                                                                                          
  62          | rdos314                   | See Leif Ekblad, on next line                                                                                                            
  62          | Leif Ekblad               | <ul><li>[x] v1.9 contributor, and [restated approval](https://github.com/open-watcom/open-watcom-v2/discussions/271?sort=new#discussioncomment-1039622)                                                                                                                      
- 38          | Michal Necasek            | <ul><li>[x] v1.9 contributor                                                                                                                       
+ 38          | Michal Necasek            | <ul><li>[x] v1.9 contributor (and v1.9 maintainer)                                                                                                                      
  22          | bmanga                    | See Bruno Manganelli                                                                                                                     
  21          | unknown                   | <ul><li>[x] 20 of these have email addresses jmala@; see Jiří Malák. One is an RDOS related commit confirmed to be by Leif Ekblad; see said row. 
  14          | Peter C. Chapin           | <ul><li>[x] v1.9 contributor (and v2 maintainer)                                                                                                   
