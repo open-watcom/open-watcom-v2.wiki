@@ -62,7 +62,7 @@ In the table below, we note where people are v1.9 contributors. This isn't to ma
 
 People who contributed to v2.0 only were specifically asked about their willingness to relicense under Apache 2.0 *plus the LLVM Exceptions*. Earlier on in the process, there was some uncertainty as to what additional permissions to the Apache license would be granted. But by the time v2.0-specific contributors were approached, there was reasonable certainty that the extra permissions would be the LLVM Exceptions. Regardless, several contributors are pretty relaxed about which specific new (free and open source) license is chosen.
 
-This list of contributors is correct as of 18 June 2023. We need to check if there were any new contributors since this date. (Note that commit counts were calculated in May 2023, so will be ever so slightly lower).
+This list of contributors is correct as of 18 June 2023. We need to check if there were any new contributors since this date. (Note that commit counts were calculated in May 2023, so will be ever so slightly smaller than at current.)
 
  No. commits | Name in git log           | Contact/approval status                                                                                                                  
 -------------|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------
