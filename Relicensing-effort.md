@@ -1,12 +1,10 @@
-# Discussion: note
-
-For the full historical details of this relicensing project, you may wish to skim the [GitHub discussion](https://github.com/open-watcom/open-watcom-v2/discussions/271). Certainly, the discussion shows how many people have been interested and involved over the years. Relicensing is always a huge project.
-
 # Motivation
 
 ## History
 
 Watcom was open sourced by Sybase, with the help of SciTech Software, [back in 2002](https://web.archive.org/web/20020701033816/http://www.openwatcom.org/news/status_content.html). Open Watcom is released under the [Sybase Open Watcom Public License version 1.0](https://web.archive.org/web/20030204132104/http://www.openwatcom.org/license_info/open_watcom_lic.html).
+
+For the full historical details of this relicensing project, you may wish to skim the [GitHub discussion](https://github.com/open-watcom/open-watcom-v2/discussions/271). Certainly, the discussion shows how many people have been interested and involved over the years. Relicensing is always a huge project.
 
 ## The problem
 
