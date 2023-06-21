@@ -1,3 +1,7 @@
+# Discussion—note
+
+For the full historical details of this relicensing project, you may wish to skim the [GitHub discussion](https://github.com/open-watcom/open-watcom-v2/discussions/271). Certainly, the discussion shows how many people have been interested and involved over the years. Relicensing is always a huge project.
+
 # Motivation
 
 ## History
