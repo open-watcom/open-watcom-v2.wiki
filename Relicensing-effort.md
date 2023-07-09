@@ -4,8 +4,6 @@
 
 Watcom was open sourced by Sybase, with the help of SciTech Software, [back in 2002](https://web.archive.org/web/20020701033816/http://www.openwatcom.org/news/status_content.html). Open Watcom is released under the [Sybase Open Watcom Public License version 1.0](https://web.archive.org/web/20030204132104/http://www.openwatcom.org/license_info/open_watcom_lic.html).
 
-For the full historical details of this relicensing project, you may wish to skim the [GitHub discussion](https://github.com/open-watcom/open-watcom-v2/discussions/271). Certainly, the discussion shows how many people have been interested and involved over the years. Relicensing is always a huge project.
-
 ## The problem
 
 Unfortunately this license is problematic. The good news is it is considered to be [Open Source](https://opensource.org/license/sybase-php/). The bad news is it is not considered to be Free Software by either the [Free Software Foundation](https://www.gnu.org/licenses/license-list.html#Watcom), [Debian](https://lists.debian.org/debian-legal/2006/07/msg00007.html), or [Fedora](https://docs.fedoraproject.org/en-US/legal/not-allowed-licenses/). This is very unusual: usually Open Source code is Free Software, and vice versa, with the difference between Open Source and Free Software being philosophical.
@@ -27,6 +25,12 @@ If the contributor approves, great.
 If not, there are a few options, which aren’t always ideal. The default option is to remove the code. The code can be rewritten, in an original way; the downside being this takes time, especially if somebody contributed a large, or many, changes. Sometimes you might get lucky, in that their contribution has already been removed, or rewritten, with the passage of time. Finally, trivial, few line, bug fixes or typo fixes probably do not meet the [threshold of originality](https://guides.lib.umich.edu/copyrightbasics/copyrightability) for copyright, and so permission may not be required. For example, contributing to GNU Emacs requires assigning your copyright to the Free Software Foundation, but this is generally not required for [contributing fewer than fifteen lines](https://www.gnu.org/software/emacs/manual/html_node/emacs/Copyright-Assignment.html) of code.
 
 # Relicensing
+
+## Project formation
+
+Because of these issues, there has been a desire, for a number of years, to relicense Open Watcom. This has gone (IMHO) from wishful thinking, to an ambitious project, to an almost-inevitability. For the full historical details of this relicensing project, you may wish to skim the [GitHub discussion](https://github.com/open-watcom/open-watcom-v2/discussions/271). Certainly, the discussion shows how many people have been interested and involved over the years, because relicensing is a huge project.
+
+With the desire of several people to relicense, the next question is: how? 
 
 ## Non-approaches
 
