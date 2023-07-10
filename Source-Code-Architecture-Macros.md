@@ -1,5 +1,5 @@
-Source Code Architecture Macros
-===============================
+OW Architecture Macros
+======================
 
 To guard OW architecture specific source code use following preferred architecture macros.
 
