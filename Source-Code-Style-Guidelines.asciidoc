@@ -1195,18 +1195,3 @@ On the other hand, when using POSIX style I/O, do not assume that the system
 does not care about access flags. While Win32 may not have user/group/other
 access flags, many other platforms do. When creating files, make sure
 appropriate access rights are used.
-
-=== Architecture guard macros
-
-Below is preffered architecture macros which should be used by OW source code.
-
-|Target architecture|OW source code used macro|Other OW architecture macros|
-|---|---|---|
-| 8086 | `_M_I86` | `__I86__`, `__86__`, `__X86__`, `_X86_` |
-| 80x86 | `_M_X86` | `_M_I386`, `__386__`, `__X86__`, `_X86_` |
-| x64 | `_M_X64` ||
-| Alpha | `__AXP__` | `_M_ALPHA`, `__ALPHA__`, `_ALPHA_` |
-| Mips | `__MIPS__` | `_M_MRX000` |
-| PPC | `__PPC__` | `_M_PPC`, `__POWERPC__`, `_PPC_` |
-| ARM-32 | `_M_ARM` ||
-| ARM-64 | `_M_ARM64` ||
