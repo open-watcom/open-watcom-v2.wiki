@@ -1,8 +1,10 @@
 # Collection of Notes, while porting the OpenWatcom codebase
 
+---
 ## Cross compile for Windows NT on MIPS
+Some pathes where recently added to the source tree
 
-
+---
 ## Run and compile on Linux PPC
 I have remote access to a ppc64 machine running a Redhat Linux variant with a gcc 11 toolchain.<br>
 Since OpenWatcom can compile for PowerPC, i just fetched the source and started:
