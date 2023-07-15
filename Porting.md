@@ -17,11 +17,18 @@ In addition, the supported language standards are old.
   * OS/2 (32 bit x86)
   * RDOS (32 bit x86)
 
-* OpenWatcom can compile various Languages:
-  * Assembler 
-  * C (C99 incomplete)
-  * C++ (C++98 incomplete)
+* OpenWatcom supports various Languages:
+  * Assembler (Support for newer Processor instruction set extensions unknown)
+  * C ([`C99 support`](https://github.com/open-watcom/open-watcom-v2/wiki/C99-Compliance) incomplete)
+  * [`C++`](https://github.com/open-watcom/open-watcom-v2/wiki/C++-Project) (C++98: Language and Library incomplete)
   * Fortran (F77 status unknown)
+
+* OpenWatcom can build Programs/libraries for various Processor Architectures:
+  * 16 bit x86 (8088, 80286)
+  * 32 bit x86 (i386, i486, i586, i686)
+  * 32 bit Alpha/AXP
+  * 32 bit Mips (R3000)
+  * 32 bit PowerPC
 
 * OpenWatcom can compile / cross compile for various Architecture / OS combinations:
   * 16 bit DOS
@@ -35,14 +42,18 @@ In addition, the supported language standards are old.
   * 32 bit Netware (x86) (Needs Netware SDK)
 
 * OpenWatcom should be able to cross compile for more Architecture / OS combinations,<br>
-  but the needed libraries are not build by default, Support might be incomplete
-  * 32 bit Windows (Alpha)
-  * 32 bit Windows (Mips)
-  * 32 bit Windows (PowerPC)
+  but the needed libraries are not build by default. Support be incomplete
+  * 32 bit Windows NT (Alpha)
+  * 32 bit Windows NT (Mips)
+  * 32 bit Windows NT (PowerPC)
+  * 32 bit Linux (Alpha)
+  * 32 bit Linux (Mips)
+  * 32 bit Linux (PowerPC)
 
-* OpenWatcom has code to cross compile for more Architecture / OS combinations,<br>
+* OpenWatcom has code for more Architecture / OS combinations,<br>
   but support is incomplete. Needed includes/libraries are incomplete or missing.
-  * Read the source
+  * Read the source in `bld/`<br>
+   (Hints: _HAIKU, _BSD / _NETBSD / _FREEBSD , _OSX / _APPLE, _QNX, _SOLARIS / _SUN)<br>
 
 ---
 
@@ -85,13 +96,22 @@ CCXX=owcc CXXFLAGS="-v" configure
      OpenWatcom defines `_MT`, when multithreading is activated with `-mthreads`
 
 ---
-
-## Porting OpenWatcom to a different Architecture/OS combination
-* There where recent updated to let OpenWatcom cross compile for NT/Mips.
-
+## Porting OpenWatcom to run on a known OS and cross compile for a known Architecture
+* Run on x86_64 Windows (Supported, completation status unknown)
+* Run on x86_64 Linux (Supported, completation status unknown)
+* Cross compile for Windows NT/Mips (Some patches committed recently)
+* Cross compile for Linux/PPC (started)
+* Run on PPC Linux (started)
 
 ---
+## Porting OpenWatcom to cross compile for a different OS with a known Architecture
+* cross compile for BSD running on x86
+* MacOS on PowerPC (no longer used)
+* MacOS on x86 (no longer used)
 
-## Porting OpenWatcom to support a different Architecture
-* This is the hardest port, affecting all projects in `bld/`
-
+---
+## Porting OpenWatcom to [cross] compile for a known OS with a new Architecture
+These are the hardest ports, affecting all projects in `bld/`
+* Compile for x86_64 on Linux, Windows NT, (x86_64 on MacOS was replaced by aarch64)
+* Compile for aarch64 on Linux, Windows NT
+* Compile for arm / thumb on Linux, Windows NT
