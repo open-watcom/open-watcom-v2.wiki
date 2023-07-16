@@ -69,8 +69,66 @@ Error(E02): Make execution terminated
 <pmake -d build          -h> => non-zero return: 512
 Build failed
 ```
-* bug: The build system tries to use the release version of the "Watcom Compile and Link" frontend
-  This can not work, as no release programs are build yet.
+* bug: The build system tries to use the release version of the "Watcom Compile and Link" frontend<br>
+  This can not work, as no release programs are build yet.<br>
   (On my x86_64 Linux system, gcc is used to build mkcode.exe after entering `causeway/cwc/dosi86`)<br>
 
+* To be continiued ...
+
+---
+
+### Using the bootstrap tools start to work:
+
+* I tried a well known "helloworld.c" ...
+`
+#include <stdio.h>
+int main(void)
+{
+  puts("Hello World\n");
+  return 0;
+}`
+* .. with the bootstrap version of the posix style compiler driver:<br>
+* `bowcc`calls the correct compiler (`bwccppc`), but compilation failed:
+```
+bwccppc -v -I$WATCOM/lh ./helloworld.c
+Open Watcom C PowerPC Optimizing Compiler
+Version 2.0 beta Jul 15 2023 22:57:58
+Copyright (c) 2002-2023 The Open Watcom Contributors. All Rights Reserved.
+Portions Copyright (c) 1984-2002 Sybase, Inc. All Rights Reserved.
+Source code is available under the Sybase Open Watcom Public License.
+See http://www.openwatcom.org/ for details.
+$WATCOM/lh/sys/types.h(189): Error! E1091: unknown platform
+$WATCOM/lh/sys/types.h(195): Error! E1055: Unable to open 'arch//sys/types.h'
+$WATCOM/lh/sys/types.h(196): Error! E1055: Unable to open 'arch//sys/sysmacros.h'
+./helloworld.c: 11 lines, included 1113, 0 warnings, 3 errors
+---
+
+### ToDO: Add `ppc` to  `sys/stdio.h`
+
+* Next try is a super simple "empty.c":
+`int main(void)
+{
+  return 0;
+}`
+* Yeah: The object file `empty.o` is created, ...
+* ...but linking fails:
+```
+Warning! W1107: file __owcc00.lnk: line(2): undefined system name: linuxppc
+loading object files
+searching libraries
+Warning! W1008: cannot open math.lib : No such file or directory
+Warning! W1008: cannot open clib.lib : No such file or directory
+Error! E2028: _cstart_ is an undefined reference
+Error! E2028: .toc is an undefined reference
+Warning! W1023: no starting address found, using 00000000
+Error! E2044: exported symbol _cstart_ not found
+Error! E2044: exported symbol .toc not found
+Error: Linker returned a bad status
+```
+
+### ToDo: Add missing system name `linuxppc`
+### ToDo: Enable building the `math.lib` runtime library for `linuxppc`
+### ToDo: Enable building the `clib.lib` runtime library for `linuxppc`
+
+* To be continiued ...
 
