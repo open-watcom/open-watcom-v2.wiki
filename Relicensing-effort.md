@@ -30,7 +30,9 @@ If not, there are a few options, which aren’t always ideal. The default option
 
 Because of these issues, there has been a desire, for a number of years, to relicense Open Watcom. This has gone (IMHO) from wishful thinking, to an ambitious project, to an almost-inevitability. For the full historical details of this relicensing project, you may wish to skim the [GitHub discussion](https://github.com/open-watcom/open-watcom-v2/discussions/271). Certainly, the discussion shows how many people have been interested and involved over the years, because relicensing is a huge project.
 
-With the desire of several people to relicense, the next question is: how? 
+With the desire of several people to relicense, the next question is: how?
+
+After discussion, Saulius Krasuckas started off by trying to contact several people at SAP. He didn't immediately have any success, but (either due to this, or others getting in touch) SAP eventually took notice.
 
 ## Non-approaches
 
@@ -56,7 +58,7 @@ Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or
 
 ## v1.9 contributors
 
-Michal Necasek (the maintainer of v1.9), David Ryskalczyk (who helped a similar effort with MAME), and almost certainly others who I don't know (sorry), made a very strong initial pass at contacting contributors. Later, Saulius Krasuckas and Iain Nicol joined to help finish the effort.
+Michal Necasek (the maintainer of v1.9), David Ryskalczyk (who helped a similar effort with MAME) made a very strong initial pass at contacting contributors. There were almost certainly others involved who I don't know (sorry). Later, Saulius Krasuckas and Iain Nicol helped track down the remaining contributors.
 
 The great news is all v1.9 contributors have been tracked down, and are open to relicensing.
 
