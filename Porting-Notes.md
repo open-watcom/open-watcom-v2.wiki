@@ -90,7 +90,8 @@ int main(void)
 ```
 
 * .. with the bootstrap version of the posix style compiler driver:<br>
-* `bowcc`calls the correct compiler (`bwccppc`), but compilation failed:
+* `bowcc`calls the correct compiler (`bwccppc`), but compilation failed
+
 ```
 bwccppc -v -I$WATCOM/lh ./helloworld.c
 Open Watcom C PowerPC Optimizing Compiler
@@ -103,11 +104,12 @@ $WATCOM/lh/sys/types.h(189): Error! E1091: unknown platform
 $WATCOM/lh/sys/types.h(195): Error! E1055: Unable to open 'arch//sys/types.h'
 $WATCOM/lh/sys/types.h(196): Error! E1055: Unable to open 'arch//sys/sysmacros.h'
 ./helloworld.c: 11 lines, included 1113, 0 warnings, 3 errors
----
+```
 
-### ToDO: Add support for `ppc` to  `sys/stdio.h`
+### ToDO: Add support for `ppc` to `sys/stdio.h`
 
 * Next try is a super simple "empty.c":
+
 ```
 int main(void)
 {
@@ -117,6 +119,7 @@ int main(void)
 
 * Yeah: The object file `empty.o` is created, ...
 * ...but linking fails:
+
 ```
 Warning! W1107: file __owcc00.lnk: line(2): undefined system name: linuxppc
 loading object files
