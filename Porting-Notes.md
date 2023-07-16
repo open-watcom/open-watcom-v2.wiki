@@ -80,13 +80,15 @@ Build failed
 ### Using the bootstrap tools start to work:
 
 * I tried a well known "helloworld.c" ...
-`
+```
 #include <stdio.h>
 int main(void)
 {
   puts("Hello World\n");
   return 0;
-}`
+}
+```
+
 * .. with the bootstrap version of the posix style compiler driver:<br>
 * `bowcc`calls the correct compiler (`bwccppc`), but compilation failed:
 ```
@@ -103,13 +105,16 @@ $WATCOM/lh/sys/types.h(196): Error! E1055: Unable to open 'arch//sys/sysmacros.h
 ./helloworld.c: 11 lines, included 1113, 0 warnings, 3 errors
 ---
 
-### ToDO: Add `ppc` to  `sys/stdio.h`
+### ToDO: Add support for `ppc` to  `sys/stdio.h`
 
 * Next try is a super simple "empty.c":
-`int main(void)
+```
+int main(void)
 {
   return 0;
-}`
+}
+```
+
 * Yeah: The object file `empty.o` is created, ...
 * ...but linking fails:
 ```
