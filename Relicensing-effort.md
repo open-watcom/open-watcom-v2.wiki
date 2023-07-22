@@ -50,11 +50,11 @@ Similarly to the [aforementioned](#prior-art) Mozilla, OpenSSL, and MAME relicen
 
 SAP had originally proposed that they would host a new repository. First, SAP would re-open source Open Watcom v1.0. Then, the Open Watcom history would be recreated, by re-committing changes only from contributors who were happy with the relicensing. This was a very reasonable offer, which was appreciated. Nonetheless, Iain Nicol felt it would be simpler to simply delete (or rewrite) code which cannot be relicensed, as opposed to re-creating a new history. Under this alternative suggestion, SAP would relicense the historical Open Watcom v1.0 code. Fantastic. Then, creating a suitably relicensed version of Open Watcom v1.9 and v2.0 would be left to the community. SAP are deciding which approach to take.
 
-## v1.9 versus v2.0
+## v1.9 and v2.0
 
-Relicensing is beneficial to both communities. The arguments in favour, such as shipping in mainstream Linux distributions apply equally, both for v1.9 and v2.0. Thankfully it turns out many contributors are in favour of relicensing, in both communities.
+The arguments in favour, such as shipping in mainstream Linux distributions apply equally, both for v1.9 and v2.0. The good news is relicensing has been embraced by both communities. 
 
-Version 2.0 was of course forked from v1.9. Hence permission for relicensing (or failing that, having to rewrite lots and lots of code, etc...) is required of v1.x contributors, to be able to relicense v2.0. As said, relicensing v1.9 should also be beneficial on its own merits, for v1.9.
+Version 2.0 was of course forked from v1.9. Hence permission for relicensing (etc.) from the many v1.9 contributors, up to that date, is also required for v2.0.
 
 ## v1.9 contributors
 
