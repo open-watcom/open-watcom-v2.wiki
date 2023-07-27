@@ -130,12 +130,11 @@ This list of contributors is complete, up to and including 7 July 2023. However,
 
 # Third-party code
 
-Third-party code is distributed with Open Watcom, in source or binary form. This code is under its own licenses.
+Some third-party code is distributed with Open Watcom, in source or binary form. This code is under its own licenses.
 
-The relicensing project motivated us to take a closer look at the licensing of third party code.
+The relicensing project motivated us to take a closer look at the licensing of third-party code. Sometimes we have been able to convince the authors of such freeware projects, to relicense under proper open source licenses.
 
 ## Contrib and redist directories
-
 
  Path                       | Open source? | License                                                                                                                                                                      | Elaboration
 ----------------------------|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------
@@ -163,3 +162,12 @@ The relicensing project motivated us to take a closer look at the licensing of t
  redist/lang.ctl            | —            | —                                                                                                                                                                            | Moved, see `bld/redist/lang.ctl`
  redist/pmodew/             | —            | —                                                                                                                                                                            | Moved, see `bld/redist/pmodew/`
 
+# Other locations
+
+We haven't yet done a thorough audit of the rest of the code base. It is plausible there is some permissively licensed third-party code included, such as in libc math functions. Perhaps this information should be collected into one place.
+
+Moreover, the Open Watcom docs](https://github.com/open-watcom/open-watcom-v2/blob/master/docs/doc/gs/redist.gml) already have some copyright info for third-party components. This is an obvious document to check and extend.
+
+Separately, we can probably upgrade the SGI Free License to a newer (FLOSS) version, in the old w32api directory.
+
+As I said, we haven't done a thorough audit.
