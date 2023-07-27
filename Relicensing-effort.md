@@ -24,8 +24,6 @@ If the contributor approves, great.
 
 If not, there are a few options, which aren’t always ideal. The default option is to remove the code. The code can be rewritten, in an original way; the downside being this takes time, especially if somebody contributed a large, or many, changes. Sometimes you might get lucky, in that their contribution has already been removed, or rewritten, with the passage of time. Finally, trivial, few line, bug fixes or typo fixes probably do not meet the [threshold of originality](https://guides.lib.umich.edu/copyrightbasics/copyrightability) for copyright, and so permission may not be required. For example, contributing to GNU Emacs requires assigning your copyright to the Free Software Foundation, but this is generally not required for [contributing fewer than fifteen lines](https://www.gnu.org/software/emacs/manual/html_node/emacs/Copyright-Assignment.html) of code.
 
-# Relicensing
-
 ## Project formation
 
 Because of these issues, there has been a desire, for a number of years, to relicense Open Watcom. This has gone (IMHO) from wishful thinking, to an ambitious project, to an almost-inevitability. For the full historical details of this relicensing project, you may wish to skim the [GitHub discussion](https://github.com/open-watcom/open-watcom-v2/discussions/271). Certainly, the discussion shows how many people have been interested and involved over the years, because relicensing is a huge project.
@@ -33,6 +31,8 @@ Because of these issues, there has been a desire, for a number of years, to reli
 With the desire of several people to relicense, the next question is: how?
 
 After discussion, Saulius Krasuckas started off by trying to contact several people at SAP. He didn't immediately have any success, but (either due to this, or others getting in touch) SAP eventually took notice.
+
+# Relicensing
 
 ## Non-approaches
 
@@ -162,7 +162,7 @@ The relicensing project motivated us to take a closer look at the licensing of t
  `redist/lang.ctl`            | —            | —                                                                                                                                                                            | Moved, see `bld/redist/lang.ctl`
  `redist/pmodew/`             | —            | —                                                                                                                                                                            | Moved, see `bld/redist/pmodew/`
 
-# Other locations
+## Other locations
 
 We haven't yet done a thorough audit of the rest of the code base. It is plausible there is some permissively licensed third-party code included, such as in libc math functions. Perhaps this information should be collected into one place.
 
