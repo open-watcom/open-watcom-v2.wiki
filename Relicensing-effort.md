@@ -166,8 +166,8 @@ The relicensing project motivated us to take a closer look at the licensing of t
 
 We haven't yet done a thorough audit of the rest of the code base. It is plausible there is some permissively licensed third-party code included, such as in libc math functions. Perhaps this information should be collected into one place.
 
-Moreover, the Open Watcom docs](https://github.com/open-watcom/open-watcom-v2/blob/master/docs/doc/gs/redist.gml) already have some copyright info for third-party components. This is an obvious document to check and extend.
+Moreover, the [Open Watcom docs](https://github.com/open-watcom/open-watcom-v2/blob/master/docs/doc/gs/redist.gml) already have some copyright info for third-party components. This is an obvious document to check and extend.
 
 Separately, we can probably upgrade the SGI Free License to a newer (FLOSS) version, in the old w32api directory.
 
-As I said, we haven't done a thorough audit.
+As I said, we haven't recently done a thorough audit.
