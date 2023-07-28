@@ -1,3 +1,20 @@
+# Table of contents
+
+- [Motivation](#motivation)
+  * [History](#history)
+  * [The problem](#the-problem)
+  * [Prior art](#prior-art)
+  * [Project formation](#project-formation)
+- [Relicensing](#relicensing)
+  * [Non-approaches](#non-approaches)
+  * [Required approach](#required-approach)
+  * [v1.9 and v2.0](#v19-and-v20)
+  * [v1.9 contributors](#v19-contributors)
+  * [v2.0 contributors](#v20-contributors)
+- [Third-party code](#third-party-code)
+  * [Contrib and redist directories](#contrib-and-redist-directories)
+  * [Other locations](#other-locations)
+
 # Motivation
 
 ## History
