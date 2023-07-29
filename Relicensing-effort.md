@@ -1,7 +1,7 @@
 # Table of contents
 
-- [Motivation](#motivation)
-  * [History](#history)
+- [History](#history)
+  * [The beginning](#the-beginning)
   * [The problem](#the-problem)
   * [Prior art](#prior-art)
   * [Project formation](#project-formation)
@@ -15,9 +15,9 @@
   * [Contrib and redist directories](#contrib-and-redist-directories)
   * [Other locations](#other-locations)
 
-# Motivation
+# History
 
-## History
+## The beginning
 
 Watcom was open sourced by Sybase, with the help of SciTech Software, [back in 2002](https://web.archive.org/web/20020701033816/http://www.openwatcom.org/news/status_content.html). Open Watcom is released under the [Sybase Open Watcom Public License version 1.0](https://web.archive.org/web/20030204132104/http://www.openwatcom.org/license_info/open_watcom_lic.html).
 
