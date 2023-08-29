@@ -1,17 +1,17 @@
 # Porting OpenWatcom
 
-OpenWatcom has a long History and the commandline options differ from other compiler toolchains.<br>
+OpenWatcom has a long History. The commandline options differ from other compiler toolchains.<br>
 In addition, the supported language standards are old.
 
 ## That we have
 * Building OpenWatcom is only supported on:
-  * x86: DOS (32 bit DOS Extender)
+  * x86: DOS (with a 32 bit DOS Extender)
   * x86 and x86_64: Windows
   * x86 and x86_64: Linux
 
 * OpenWatcom runs on various Architecture / OS combinations and can<br>
   compile / cross compile for all supported Architecture / OS combinations:
-  * DOS (with a DOS Extender)
+  * DOS (with a 32 bit DOS Extender)
   * Windows (32 bit x86 and 64 bit x86_64)
   * Linux (32 bit x86 and 64 bit x86_64)
   * OS/2 (32 bit x86)
@@ -24,8 +24,8 @@ In addition, the supported language standards are old.
   * Fortran (F77 status unknown)
 
 * OpenWatcom can build Programs/libraries for various Processor Architectures:
-  * 16 bit x86 (8088, 80286)
-  * 32 bit x86 (i386, i486, i586, i686)
+  * 16 bit x86 Family (8088, 80286)
+  * 32 bit x86 Family (i386, i486, i586, i686)
   * 32 bit Alpha/AXP
   * 32 bit Mips (R3000)
   * 32 bit PowerPC
@@ -42,7 +42,7 @@ In addition, the supported language standards are old.
   * 32 bit Netware (x86) (Needs Netware SDK)
 
 * OpenWatcom should be able to cross compile for more Architecture / OS combinations,<br>
-  but the needed libraries are not build by default. Support be incomplete
+  but the needed libraries are not build by default and they are incomplete.
   * 32 bit Windows NT (Alpha)
   * 32 bit Windows NT (Mips)
   * 32 bit Windows NT (PowerPC)
@@ -91,7 +91,7 @@ CCXX=owcc CXXFLAGS="-v" configure
   -  Projects expect `__unix__` or `__linux__` (or the variants with fewer underscore).<br>
      OpenWatcom defines `__UNIX__` and `__LINUX__`
   -  Projects expect `__i386__` or `__i686__`  (or the variants with fewer underscore).<br>
-     OpenWatcom defines `__386__`, `_M_IX86` (and others)
+     OpenWatcom defines `__386__` and `_M_IX86` (and others)
   -  Projects expect `_REENTRANT`, when multithreading is activated with `-pthread`.<br>
      OpenWatcom defines `_MT`, when multithreading is activated with `-mthreads`
 
@@ -115,3 +115,18 @@ These are the hardest ports, affecting all projects in `bld/`
 * Compile for x86_64 on Linux, Windows NT, (x86_64 on MacOS was replaced by aarch64)
 * Compile for aarch64 on Linux, Windows NT
 * Compile for arm / thumb on Linux, Windows NT
+
+---
+## Suggestions to port OpenWatcom to a new Platform
+Collected from the OpenWatcom Mailing list: https://narkive.com/gGQXWm2h.22
+* Write the disassembler
+* Port the debugger
+* Port the assembler
+* Port the C front end
+* Now comes the really hard part, the codegen
+* Port the clib
+* Port the linker
+* Run (and pass) tests
+* Optionally continue with the C++ and perhaps F77 compiler and other tools
+
+---
