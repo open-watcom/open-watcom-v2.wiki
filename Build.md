@@ -213,9 +213,15 @@ to 1 or to specific value (by example path etc.).
 Bellow is list of these environment variables with short description.
 ```
 OWDEBUGBUILD
-  - build system compile/link for debugging, it mean that compiled code is not
+  - build system compile/link for debugging, it means that compiled code is not
     optimized, but contains all debugging info for debugger. It is useful for
     particular project with command "builder build OWDEBUGBUILD=1"
+
+OWDEVBUILD
+  - build system compile/link development version for debugging, it means that
+    compiled code contains sone special code for developpers and it is not optimized,
+    but contains all debugging info for debugger.
+    It is useful for particular project with command "builder build OWDEVBUILD=1"
 
 OWDEFAULT_WINDOWING
   - Default windowing support is included only in C run-time libraries for 16-bit
