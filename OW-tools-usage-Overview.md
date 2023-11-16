@@ -83,12 +83,15 @@ For cross compilation following environment variables must be changed per `<targ
 |wcl386|-bt=dos -l=dos4g|DOS4GW|
 |wcl386|-bt=dos -l=causeway|Causeway|
 |wcl386|-bt=dos -l=dos32a|DOS32A|
+|wcl386|-bt=dos -l=pmodew|PMODEW|
 |wfl386|-l=dos4g|DOS4GW|
 |wfl386|-l=causeway|Causeway|
 |wfl386|-l=dos32a|DOS32A|
+|wfl386|-l=pmodew|PMODEW|
 |owcc|-bdos4g|DOS4GW|
 |owcc|-bcauseway|Causeway|
 |owcc|-bdos32a|DOS32A|
+|owcc|-bpmodew|PMODEW|
 
 |Variable|host|Value|
 |---|---|:--|
