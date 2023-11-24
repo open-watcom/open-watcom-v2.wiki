@@ -29,15 +29,18 @@ necessary when targeting 64-bit code (Open Watcom currently can't generate 64-bi
 
 Below is list of supported compilers.
 ```
-                        building OW for...         building OW for...
-build OS                16/32-bit hosts            64-bit hosts
-----------------------------------------------------------------------
-DOS                     OW                         -
-OS/2                    OW                         -
-Windows 32-bit          OW                         -
-Windows 64-bit          OW*                        VC++, Intel
-Linux x86 32-bit        OW                         -
-Linux x64 64-bit        OW*                        gcc, clang
+                    building OW for...     building OW for...    prerequisite
+build OS            16/32-bit hosts        64-bit hosts          software
+------------------------------------------------------------------------------
+DOS                 OW                     -                     -
+OS/2                OW                     -                     -
+Windows 32-bit      OW                     -                     -
+Windows 64-bit      OW*                    VC++, Intel           DOSBOX
+Linux x86 32-bit    OW                     -                     DOSBOX
+Linux x64 64-bit    OW*                    gcc, clang            DOSBOX
+
+Experimental, not supported
+POSIX(only build)   gcc, clang             gcc, clang            DOSBOX
 
 * Using 32 bit OW on the 64 bit operating system.
 ```
