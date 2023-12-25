@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Open Watcom comes with a very efficient native 16-bit compiler supporting DOS and Win16 targets and a 32-bit x86 compiler targetting many different OSes (NT/Win32, OS/2, NetWare, Linux, ...). A major aim for the v2 development is support for x86_64 and ARM architectures. The two most obvious "competitors" of Open Watcom would be the GCC-based Mingw-w64 [for 32 Bit and 64 Bit Win32-targets](https://www.mingw-w64.org/) and DJGPP [for 32 Bit DOS targets](http://www.delorie.com/djgpp) and [for 16 Bit DOS targets](https://github.com/tkchia/build-ia16).
+Open Watcom comes with a very efficient native 16-bit compiler supporting DOS and Win16 targets and a 32-bit x86 compiler targetting many different OSes (NT/Win32, OS/2, NetWare, Linux, ...). A major aim for the v2 development is support for x86_64 and ARM architectures. The most obvious "competitors" of Open Watcom would be the GCC-based Mingw-w64 [for 32 Bit and 64 Bit Win32-targets](https://www.mingw-w64.org/), DJGPP [for 32 Bit DOS targets](http://www.delorie.com/djgpp) and the [ia16 port for 16 Bit DOS targets](https://github.com/tkchia/build-ia16).
 
 ## Comparisons to other (cross-)compilers
 
