@@ -1,5 +1,5 @@
-OW Architecture Macros
-======================
+Architecture Macros
+===================
 
 To guard OW architecture specific source code use following preferred architecture macros.
 
@@ -14,8 +14,8 @@ To guard OW architecture specific source code use following preferred architectu
 | ARM-32 | `_M_ARM` ||
 | ARM-64 | `_M_ARM64` ||
 
-OW Target OS Macros
-======================
+Target OS Macros
+================
 
 To guard OW Target specific source code use following preferred architecture macros.
 
@@ -32,3 +32,17 @@ To guard OW Target specific source code use following preferred architecture mac
 | RDOS | `__RDOS__` ||
 | RDOS drivers | `__RDOSDEV__` ||
 | OSX | `__OSX__`, `__UNIX__` | `__OSX_386__`, `__OSX_X64__`, `__OSX_ARM__`, `__OSX_ARM64__` |
+
+Memory model Macros
+======================
+
+To guard OW memory model specific source code use following memory model macros.
+
+|Memory model|Code|Data|Macro|Deprecated macros|
+|---|---|---|---|---|
+| Small | near | near | `__SMALL__` | `_M_I86SM`, `M_I86SM` |
+| Compact | near | far | `__COMPACT__` | `_M_I86CM`, `M_I86CM` |
+| Medium | far | near | `__MEDIUM__` | `_M_I86MM`, `M_I86MM` |
+| Large | far | far | `__LARGE__` | `_M_I86LM`, `M_I86LM` |
+| Huge | far | far | `__HUGE__` | `_M_I86HM`, `M_I86HM` |
+| Flat | near | near | `__FLAT__` | `_M_386FM`, `M_386FM` |
