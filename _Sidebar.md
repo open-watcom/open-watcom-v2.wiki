@@ -9,7 +9,7 @@
 - [OW tools usage with Visual Studio Code](OW-tools-usage-with-VSCode)
 - [Compiler Architecture](Compiler-Architecture)
 - [Compiler and Code Generator Debugging](Compiler-and-Code-Generator-Debugging)
-- [Source Code Architecture Macros](Source-Code-Architecture-Macros)
+- [Source Code Macros](Source-Code-Architecture-Macros)
 - [Source Code Style Guidelines](Source-Code-Style-Guidelines)
 - [C99 Compliance](C99-Compliance)
 - [DOS Long File Name CRTL Extension](DOS-Long-File-Name-CRTL-Extension)
