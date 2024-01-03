@@ -21,12 +21,13 @@ To guard OW Target specific source code use following preferred architecture mac
 
 |Target OS|OW Target OS neutral macro|OW Target OS specific macros|
 |---|---|---|
-| DOS | `__DOS__` |  |
-| OS/2 | `__OS2__` | `__OS2_386__` |
+| DOS | `__DOS__` ||
+| OS/2 | `__OS2__` ||
 | Windows | `__WINDOWS__` | `__WINDOWS_386__` |
-| NT (WIN32) | `__NT__` | `__NT_386__`, `__NT_AXP__`, `__NT_PPC__` |
-| NT (WIN64) | `__NT__` | `__NT_X64__` |
-| Linux | `__LINUX__` | `__LINUX_386__`, `__LINUX_X64__`, `__LINUX_MIPS__`, `__LINUX_PPC__` |
+| NT (WIN32) | `__NT__` ||
+| NT (WIN64) | `__NT__` ||
+| Linux | `__LINUX__`, `__UNIX__` ||
 | Netware | `__NETWARE__` | `__NETWARE_386__` `__NETWARE5__` |
+| QNX | `__QNX__`, `__UNIX__` ||
 | RDOS | `__RDOS__` ||
 | RDOS drivers | `__RDOSDEV__` ||
