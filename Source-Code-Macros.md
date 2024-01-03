@@ -10,7 +10,7 @@ To guard OW architecture specific source code use following preferred architectu
 | x64 | `_M_X64` ||
 | Alpha | `__AXP__` | `_M_ALPHA`, `__ALPHA__`, `_ALPHA_` |
 | Mips | `__MIPS__` | `_M_MRX000` |
-| PPC | `__PPC__` | `_M_PPC`, `__POWERPC__`, `_PPC_` |
+| PowerPC | `__PPC__` | `_M_PPC`, `__POWERPC__`, `_PPC_` |
 | ARM-32 | `_M_ARM` ||
 | ARM-64 | `_M_ARM64` ||
 
