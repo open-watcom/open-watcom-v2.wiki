@@ -2,7 +2,7 @@ From **`CMake version 3.18`** native build for Windows and Linux host system and
 
 |CMake version|Description|
 |---|---|
-|2.3|native support for Windows (WIN32)|
+|2.3|native support for Windows (WIN32) only|
 |3.18|add native support for Linux, add cross-compile support for DOS, OS/2, Linux and Windows (WIN32)|
 |3.26|add cross-compile support for 16-bit Windows 3.x (16 and 32-bit applications)|
 
@@ -26,6 +26,6 @@ You need installed all target support for which you will cross-compile.
 |Windows<br>(WIN32)|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Windows -D CMAKE_SYSTEM_PROCESSOR=x86|
 |Linux 32-bit|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Linux -D CMAKE_SYSTEM_PROCESSOR=x86|
 
-Usefel CMake options:
+Useful CMake options:
 - **-S** \<source path\> (where your project is located)
 - **-B** \<build path\> (where your project create build)
