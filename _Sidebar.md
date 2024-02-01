@@ -7,12 +7,6 @@
 - [OW tools usage Overview](OW-tools-usage-Overview)
 - [OW tools usage with CMake](OW-tools-usage-with-CMake)
 - [OW tools usage with Visual Studio Code](OW-tools-usage-with-VSCode)
-- [Compiler Architecture](Compiler-Architecture)
-- [Compiler and Code Generator Debugging](Compiler-and-Code-Generator-Debugging)
-- [Source Code Macros](Source-Code-Macros)
-- [Source Code Style Guidelines](Source-Code-Style-Guidelines)
-- [C99 Compliance](C99-Compliance)
-- [DOS Long File Name CRTL Extension](DOS-Long-File-Name-CRTL-Extension)
 - [Open Watcom 1.9 Wiki](https://github.com/open-watcom/open-watcom-1.9/wiki)
 <details><summary>C++</summary>
 
@@ -20,6 +14,16 @@
 - [Language](C++-Language)
 - [Library](C++-Library)
 - [Library Status](C++-Library-Status)
+</details>
+<details><summary>OW Development</summary>
+- [Compiler Architecture](Compiler-Architecture)
+- [Compiler and Code Generator Debugging](Compiler-and-Code-Generator-Debugging)
+- [Source Code Macros](Source-Code-Macros)
+- [Source Code Style Guidelines](Source-Code-Style-Guidelines)
+- [C99 Compliance](C99-Compliance)
+- [DOS Long File Name CRTL Extension](DOS-Long-File-Name-CRTL-Extension)
+- [Notes](Development-Notes)
+
 </details>
 <details><summary>WGML Development</summary>
 
