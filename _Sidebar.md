@@ -16,6 +16,7 @@
 - [Library Status](C++-Library-Status)
 </details>
 <details><summary>OW Development</summary>
+
 - [Compiler Architecture](Compiler-Architecture)
 - [Compiler and Code Generator Debugging](Compiler-and-Code-Generator-Debugging)
 - [Source Code Macros](Source-Code-Macros)
@@ -23,7 +24,6 @@
 - [C99 Compliance](C99-Compliance)
 - [DOS Long File Name CRTL Extension](DOS-Long-File-Name-CRTL-Extension)
 - [Notes](Development-Notes)
-
 </details>
 <details><summary>WGML Development</summary>
 
