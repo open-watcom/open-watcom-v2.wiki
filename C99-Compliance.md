@@ -63,7 +63,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | header file <tgmath.h> | - ||
 | long long int type functions support in library and header files | yes ||
 | additional floating-point characteristics in <float.h> | yes ||
-| %a and %A printf/scanf conversion specifiers | not yet ||
+| %a and %A printf/scanf conversion specifiers | partial | implemented for printf, missing for scanf |
 | extended integer types functions support in library and <inttypes.h> and <stdint.h> | yes ||
 | the vscanf family of functions support in library and <stdio.h> and <wchar.h> | yes ||
 | additional math functions support in library and <math.h> | partial | need to add missing float and long double versions for some functions |
