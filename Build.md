@@ -44,6 +44,7 @@ POSIX(only build)   gcc, clang             gcc, clang            DOSBOX
 
 * Using 32 bit OW on the 64 bit operating system.
 ```
+
 If you build OW 64-bit executables with gcc or clang toolchain, you must install static C and
 static C++ libraries.
 
