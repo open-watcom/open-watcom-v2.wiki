@@ -44,8 +44,8 @@ POSIX(only build)   gcc, clang             gcc, clang            DOSBOX
 
 * Using 32 bit OW on the 64 bit operating system.
 ```
-If you build OW 64-bit executables by gcc or clang toolchains you need to install static C 
-and static C++ libraries.
+If you build OW 64-bit executables with gcc or clang toolchain, you must install static C and
+static C++ libraries.
 
 Building the documentation requires additional tools some of which may not be readily available
 for all platforms. See [`docs/howto.txt`](https://raw.githubusercontent.com/open-watcom/open-watcom-v2/master/docs/howto.txt) for more information.
