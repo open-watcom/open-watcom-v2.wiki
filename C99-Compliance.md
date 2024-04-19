@@ -7,7 +7,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | Feature | Status | Notes |
 | ----------------------------------------------- | ----- | ------------------------------------ |
 | restricted character set support via digraphs | partialy | :> is used as OW far pointer operator |
-| restricted pointers | yes | with -za99 option |
+| restricted pointers | yes | with -zastd=c99 option |
 | variable length arrays | - ||
 | flexible array members | yes ||
 | static and type qualifiers in parameter array declarators | - ||
@@ -23,13 +23,13 @@ When and if other C99 features will be added depends purely on how much effort c
 | compound literals | - ||
 | designated initializers | yes ||
 | // comments | yes ||
-| preprocessor arithmetic done in intmax_t/uintmax_t | yes | with -za99 option |
+| preprocessor arithmetic done in intmax_t/uintmax_t | yes | with -zastd=c99 option |
 | preprocessor #line directive line number extended range 1-2147483647 | yes ||
 | mixed declarations and code | yes ||
 | macros with a variable number of arguments | yes ||
 | trailing comma allowed in enum declaration | yes ||
 | inline functions | yes ||
-| boolean type _Bool | yes | with -za99 option |
+| boolean type _Bool | yes | with -zastd=c99 option |
 | empty macro arguments | yes ||
 | \_Pragma preprocessing operator | yes ||
 | \_\_func\_\_ predefined identifier | yes ||
@@ -69,7 +69,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | additional math functions support in library and <math.h> | partial | need to add missing float and long double versions for some functions |
 | floating-point environment access in <fenv.h> | yes ||
 | %lf conversion specifier allowed in printf | yes ||
-| <stdbool.h> header file | yes | uses _Bool with -za99 option, otherwise unsigned char |
+| <stdbool.h> header file | yes | uses _Bool with -zastd=c99 option, otherwise unsigned char |
 | va_copy macro | yes ||
 | additional strftime conversion specifiers | yes ||
 
