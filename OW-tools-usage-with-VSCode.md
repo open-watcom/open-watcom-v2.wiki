@@ -9,7 +9,7 @@ Launch VSCode and add Open Watcom CMake Kits:
   
 `Ctrl+Shift+P> CMake: Edit User-Local CMake Kits` Add Open Watcom kits to *cmake-tools-kits.json*
 ```json
-{ 
+{
     "name": "OpenWatcom v2 Beta (32-bit DOS)",
     "compilers": {
         "C": "C:\\WATCOM\\binnt64\\wcl386.exe",
@@ -21,19 +21,19 @@ Launch VSCode and add Open Watcom CMake Kits:
     "cmakeSettings": {
         "CMAKE_SYSTEM_NAME":"DOS"
     },
-    {
-        "name": "OpenWatcom v2 Beta (16-bit DOS)",
-        "compilers": {
-            "C": "C:\\WATCOM\\binnt64\\wcl.exe",
-            "CXX": "C:\\WATCOM\\binnt64\\wcl.exe"
-        },
-        "preferredGenerator": {
-            "name": "Watcom WMake"
-        },
-        "cmakeSettings": {
-            "CMAKE_SYSTEM_NAME":"DOS",
-            "CMAKE_SYSTEM_PROCESSOR": "I86"
-        }
+},
+{
+    "name": "OpenWatcom v2 Beta (16-bit DOS)",
+    "compilers": {
+        "C": "C:\\WATCOM\\binnt64\\wcl.exe",
+        "CXX": "C:\\WATCOM\\binnt64\\wcl.exe"
+    },
+    "preferredGenerator": {
+        "name": "Watcom WMake"
+    },
+    "cmakeSettings": {
+        "CMAKE_SYSTEM_NAME":"DOS",
+        "CMAKE_SYSTEM_PROCESSOR": "I86"
     }
 } 
 ```
