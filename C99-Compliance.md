@@ -7,7 +7,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | Feature | Status | Notes |
 | ----------------------------------------------- | ----- | ------------------------------------ |
 | restricted character set support via digraphs | partialy | :> is used as OW far pointer operator |
-| restricted pointers | yes | with -zastd=c99 option |
+| restricted pointers | partialy | with -zastd=c99 option, only keyword |
 | variable length arrays | - ||
 | flexible array members | yes ||
 | static and type qualifiers in parameter array declarators | - ||
