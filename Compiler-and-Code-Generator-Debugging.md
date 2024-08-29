@@ -6,6 +6,7 @@
 * [4 Debugging the C Front End](#debugging-the-c-front-end)
 * [5 Debugging the C++ Front End](#debugging-the-c-front-end-1)
 * [6 Debugging the Code Generator](#debugging-the-code-generator)
+* [7 Functions for dumping Code Generator structures](#functions-for-dumping-code-generator-structures)
 </details>
 
 This page contains notes and tips related to debugging the Open Watcom compilers and especially the code generator. It is assumed the reader is familiar with the pertinent [Compiler Architecture](Compiler-Architecture).
@@ -266,3 +267,21 @@ The prolog is now empty because parameters arrived in registers and didn't need 
 
 The if pseudo-instruction got turned into two machine instructions, CMP and SETLE. Conversion from U1 type to I4 is handled by MOVZX, although it could be also implemented using AND. The final ADD looks the same way in IA-32 assembler as it looked in the pseudo-assembler, and of course there is now also a return instruction.
 
+#### Functions for dumping Code Generator structures
+
+###### DumpFPUIns
+###### Dumpan
+###### DumpBlk
+###### DumpConflicts
+###### DumpCurrLoop
+###### DumpIns
+###### DumpOpcodeName
+###### DumpRegTree
+###### DumpSc
+###### DumpGen
+###### DumpTree
+###### DumpCurrLoop
+###### DumpIVList
+###### DumpInvariants
+###### DumpOpt
+###### DumpDataDag
