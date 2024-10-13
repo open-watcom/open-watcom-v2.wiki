@@ -330,7 +330,7 @@ or try to change line from
 to
 `cycles=90`.
 
-Step by step build instructions for Linux
+Step by step setup and build instructions for Linux
 -----------------
 
 install needed packages on **Fedora** (tested with Fedora 40 - should work exactly like this on older versions)
