@@ -359,7 +359,7 @@ install needed packages on **Ubuntu** (tested with Ubuntu 24.10 - should work ex
 1. `cd ~/`
 2. `mkdir my_ow_build`
 3. `cd my_ow_build`
-4. `git https://github.com/open-watcom/open-watcom-v2.git`
+4. `git clone https://github.com/open-watcom/open-watcom-v2.git`
 5. `cp open-watcom-v2/setvars.sh my_setvars.sh`
 open `my_setvars.sh` in editor and change:
 * `OWROOT` to the absolute path of `my_ow_build/open-watcom-v2`
