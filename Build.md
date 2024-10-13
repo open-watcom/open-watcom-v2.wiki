@@ -367,6 +367,9 @@ example: `export OWROOT=/home/test/my_ow_build/open-watcom-v2`
 * `OWTOOLS` (**only** if you want to build with clang - else gcc is used)
 `export OWTOOLS=CLANG`
 * `OWDOSBOX` remove comment
+
+**Fedora only**: change the **two** occurrences of `SDL_VIDEODRIVER=dummy` in `my_ow_build/open-watcom-v2/build/mif/wgmlcmd.mif` to `SDL_VIDEODRIVER=offscreen`
+
 6. `. ./my_setvars.sh` - the point in front is needed to keep the environment
 7. `./build.sh`
 8. run tests etc.
