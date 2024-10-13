@@ -362,9 +362,9 @@ install needed packages on **Ubuntu** (tested with Ubuntu 24.10 - should work ex
 4. `git https://github.com/open-watcom/open-watcom-v2.git`
 5. `cp open-watcom-v2/setvars.sh my_setvars.sh`
 open `my_setvars.sh` in editor and change:
-`OWROOT` to the absolute path of `my_ow_build/open-watcom-v2`
+* `OWROOT` to the absolute path of `my_ow_build/open-watcom-v2`
 example: `export OWROOT=/home/test/my_ow_build/open-watcom-v2`
-`OWTOOLS` (**only** if you want to build with clang - else gcc is used)
+* `OWTOOLS` (**only** if you want to build with clang - else gcc is used)
 `export OWTOOLS=CLANG`
 6. `. ./my_setvars.sh` - the point in front is needed to keep the environment
 7. `./build.sh`
