@@ -330,3 +330,43 @@ or try to change line from
 to
 `cycles=90`.
 
+Step by step build instructions for Linux
+-----------------
+
+install needed packages on **Fedora** (tested with Fedora 40 - should work exactly like this on older versions)
+
+1. download & install Fedora (https://fedoraproject.org)
+2. `sudo dnf update`
+3. `sudo dnf groupinstall "Development Tools"` - for gcc and typical build tools
+4. `sudo dnf install clang` - for clang (if wanted to build with clang instead of gcc)
+5. `sudo dnf install git`
+6. `sudo dnf install dosbox`
+7. `sudo dnf install glibc-static`
+8. `sudo dnf install libstdc++-static`
+
+install needed packages on **Ubuntu** (tested with Ubuntu 24.10 - should work exactly like this on older versions)
+
+1. download & install Ubuntu (https://ubuntu.com)
+2. `sudo apt update`
+3. `sudo apt install build-essential` - for gcc and typical build tools
+4. `sudo apt install g++`
+5. `sudo apt install clang` - for clang (if wanted to build with clang instead of gcc)
+6. `sudo apt install dosbox`
+7. `sudo apt install git`
+
+**building OpenWatcom v2**
+
+1. `cd ~/`
+2. `mkdir my_ow_build`
+3. `cd my_ow_build`
+4. `git https://github.com/open-watcom/open-watcom-v2.git`
+5. `cp open-watcom-v2/setvars.sh my_setvars.sh`
+open `my_setvars.sh` in editor and change:
+`OWROOT` to the absolute path of `my_ow_build/open-watcom-v2`
+example: `export OWROOT=/home/test/my_ow_build/open-watcom-v2`
+`OWTOOLS` (**only** if you want to build with clang - else gcc is used)
+`export OWTOOLS=CLANG`
+6. `. ./my_setvars.sh` - the point in front is needed to keep the environment
+7. `./build.sh`
+8. run tests etc.
+
