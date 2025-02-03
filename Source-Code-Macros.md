@@ -32,6 +32,11 @@ To guard OW Target specific source code use following preferred architecture mac
 | RDOS | `__RDOS__` ||
 | RDOS drivers | `__RDOSDEV__` ||
 | OSX | `__OSX__`, `__UNIX__` | `__OSX_386__`, `__OSX_X64__`, `__OSX_ARM__`, `__OSX_ARM64__` |
+| BSD general | `__BSD__`, `__UNIX__` | `__BSD_386__`, `__BSD_X64__`, `__BSD_ARM__`, `__BSD_ARM64__` |
+| FreeBSD | `__UNIX__`, `__BSD__`, `__FREEBSD__` | `__BSD_386__`, `__BSD_X64__`, `__BSD_ARM__`, `__BSD_ARM64__` |
+| DragonFly | `__UNIX__`, `__BSD__`, `__DRAGONFLY__` | `__BSD_386__`, `__BSD_X64__`, `__BSD_ARM__`, `__BSD_ARM64__` |
+| NetBSD | `__UNIX__`, `__BSD__`, `__NETBSD__` | `__BSD_386__`, `__BSD_X64__`, `__BSD_ARM__`, `__BSD_ARM64__` |
+| OpenBSD | `__UNIX__`, `__BSD__`, `__OPENBSD__` | `__BSD_386__`, `__BSD_X64__`, `__BSD_ARM__`, `__BSD_ARM64__` |
 
 Memory model Macros
 ======================
