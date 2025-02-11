@@ -27,7 +27,7 @@ installation package is included in the Open Watcom git repository in build/exte
 Nominally we use Open Watcom as our build compiler, but other compilers are possible and even
 necessary when targeting 64-bit code (Open Watcom currently can't generate 64-bit executables).
 
-Below is list of supported compilers.
+### Supported compilers.
 ```
                     building OW for...     building OW for...    prerequisite
 build OS            16/32-bit hosts        64-bit hosts          software
