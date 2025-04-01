@@ -5,11 +5,11 @@ is currently available and what parts remain to be implemented relative to the 1
 implementation notes that may be of interest to some users. This list is intended to be a
 reference for OWCPPLIB users and serve as a TODO list for potential contributors.
 
-All of header files of the C++ 2011 standard are listed here, and all of these header files
+All the header files of the C++ 2011 standard are listed here, and all of these header files
 exist in the Open Watcom distribution. Many of the C++ 2011 headers are little more than
 placeholders at this time. They do allow programs that include those headers to compile,
 although in many cases none of the C++ 2011 content is actually available. It is our hope that
-will change in time.
+will change over time.
 
 ### `<algorithm>`
 
@@ -95,7 +95,7 @@ relation"](http://www.open-std.org/jtc1/sc22/wg21/docs/lwg-defects.html#202) in 
 defects list. The Open Watcom library follows the proposed resolution in the defect report. For
 maximum portability avoid using unique with a non-equivalence relation.
 
-The OWCPPLIB's implementation of `sort` uses a QuickSort with a median-of-three pivioting
+The OWCPPLIB's implementation of `sort` uses a QuickSort with a median-of-three pivoting
 scheme. It is recursive and thus uses O(log(N)) stack space (in the average case).
 
 ### `<array>`
@@ -121,7 +121,7 @@ Not implemented.
 ### `<complex>`
 
 Mostly complete. No I/O operators for `std::complex` have been implemented but essentially all
-of the operations exist. This code needs to be reviewed by someone well versed in numerical
+the operations exist. This code needs to be reviewed by someone well versed in numerical
 methods.
 
 ### `<condition_variable>`
@@ -130,8 +130,8 @@ Not implemented.
 
 ### `<deque>`
 
-Partially complete. Enough functionality exists to be useful but many member functions are
-missing. The following methods are missing:
+Partially complete. Enough functionality exists to be useful, but the following methods are
+missing:
 
     assign(size_type, const T& )
     clear()
@@ -243,7 +243,8 @@ Partially complete. Enough functionality exists to be useful. The following meth
 
 Mostly complete. Note that (among other things) `std::auto_ptr` is not 100% compliant with the
 standard, although it should be close enough for some applications. The C++ 2011 smart pointer
-templates are partially complete. In particular, `std::unique_ptr` is not yet implemented.
+templates are partially complete. In particular, `std::unique_ptr` is not yet implemented due to
+missing move semantics in the compiler.
 
 ### `<mutex>`
 
@@ -301,8 +302,8 @@ The old-style IOStreams library is in namespace `std`.
 
 Mostly complete. Although there are no I/O operators, all other member functions and string
 operations are available. OWCPPLIB's `std::string` implementation is not a copy-on-write
-implementation. The OWCPPLIB developer's documentation (part of the source distribution) discuss
-the reasons for this in more detail.
+implementation. The OWSTL Design Documentation (part of the source distribution) discuss the
+reasons for this in more detail.
 
 String objects always have a capacity that is a power of two in size. When the capacity is
 increased (for example after a `push_back` that fills the current buffer) the size of the
