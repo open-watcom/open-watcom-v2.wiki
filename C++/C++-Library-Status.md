@@ -2,27 +2,24 @@
 This document, organized by header file, gives details about how much of the C++ library is
 currently available and what parts remain to be implemented.
 
-By default, assume all C++ 98 library components are implemented unless otherwise stated.
-However, also assume that *no* C++ 11 library components are implemented unless otherwise
-stated. In other words, the lists below contain C++ 98 components that are missing and C++ 11
-components that have been implemented. These defaults reflect the fact that Open Watcom's C++ 11
+By default, assume all C++ 1998 library components are implemented unless otherwise stated.
+However, also assume that *no* C++ 2011 library components are implemented unless otherwise
+stated. In other words, the lists below contain C++ 1998 components that are missing and C++
+2011 components that are available. These defaults reflect the fact that Open Watcom's C++ 2011
 support is still in its early stages.
 
 The Open Watcom documentation set also includes a document entitled *OWSTL Design Documentation*,
 that described the design decisions made in the Open Watcom Standard Template Library (OWSTL).
-It can serve as a complement to this document.
+It is a complement to this document.
 
 All the header files of the C++ 2011 standard are listed here, and all of these header files
-exist in the Open Watcom distribution. Many of the C++ 2011 headers are little more than
-placeholders at this time. They do allow programs that include those headers to compile,
-although in most cases none of the C++ 2011 content is actually available.
+exist in the Open Watcom distribution. Most of the C++ 2011 headers are little more than
+placeholders at this time. They allow programs that include those headers to compile, although
+in most cases none of the C++ 2011 content is actually available.
 
 ### `<algorithm>`
 
-The following algorithms, shown in the order in which they appear in the C++ 2011 standard, are
-missing from `algorithm` and are currently unimplemented. This list is complete in the sense
-that all other algorithms as specified by the 2011 standard should be present. Algorithms that
-are specific to C++ 2011 are shown with a `[2011]` prefix.
+The following algorithms are shown in the order in which they appear in the C++ 1998 standard.
 
 #### Non-modifying Sequence Operations
 
@@ -296,22 +293,22 @@ Mostly complete, although there are no I/O operators.
 member functions are still missing:
 
 ```cpp
-int compare( const string &str ) const;
-int compare( size_t pos, size_t len, const string &str ) const; 
-int compare( size_t pos, size_t len, const string &str, size_t subpos, size_t sublen ) const;
-int compare( const char *s ) const;
-int compare( size_t pos, size_t len, const char *s ) const;
-int compare( size_t pos, size_t len, const char *s, size_t n ) const;
+int compare( const string & ) const;
+int compare( size_t, size_t, const string & ) const; 
+int compare( size_t, size_t, const string &, size_t, size_t ) const;
+int compare( const char * ) const;
+int compare( size_t, size_t, const char * ) const;
+int compare( size_t, size_t, const char *, size_t ) const;
 ```
 
 In addition, the iterator interfaces are not implemented:
 
 ```cpp
 template <class InputIterator>
-string( InputIterator first, InputIterator last );
+string( InputIterator, InputIterator );
 
 template <class InputIterator>
-string &assign( InputIterator first, InputIterator last );
+string &assign( InputIterator, InputIterator );
 ```
 
 OWCPPLIB's `std::string` implementation is not a copy-on-write implementation. The OWSTL Design
@@ -326,7 +323,7 @@ called, a null character is appended to the buffer at that time. At all times th
 space for a null character. Thus, `c_str` never causes a reallocation and never throws an
 exception.
 
-### `<strstram>`
+### `<strstream>`
 
 The old-style IOStreams library is in namespace `std`.
 
