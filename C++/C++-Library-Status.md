@@ -1,15 +1,21 @@
 
-The list below, organized by header file, gives more details about how much of the C++ library
-is currently available and what parts remain to be implemented relative to the 1998 standard
-(with additional information about C++ 2011 support where appropriate). It also contains a few
-implementation notes that may be of interest to some users. This list is intended to be a
-reference for OWCPPLIB users and serve as a TODO list for potential contributors.
+This document, organized by header file, gives details about how much of the C++ library is
+currently available and what parts remain to be implemented.
+
+By default, assume all C++ 98 library components are implemented unless otherwise stated.
+However, also assume that *no* C++ 11 library components are implemented unless otherwise
+stated. In other words, the lists below contain C++ 98 components that are missing and C++ 11
+components that have been implemented. These defaults reflect the fact that Open Watcom's C++ 11
+support is still in its early stages.
+
+The Open Watcom documentation set also includes a document entitled *OWSTL Design Documentation*,
+that described the design decisions made in the Open Watcom Standard Template Library (OWSTL).
+It can serve as a complement to this document.
 
 All the header files of the C++ 2011 standard are listed here, and all of these header files
 exist in the Open Watcom distribution. Many of the C++ 2011 headers are little more than
 placeholders at this time. They do allow programs that include those headers to compile,
-although in many cases none of the C++ 2011 content is actually available. It is our hope that
-will change over time.
+although in most cases none of the C++ 2011 content is actually available.
 
 ### `<algorithm>`
 
@@ -20,73 +26,49 @@ are specific to C++ 2011 are shown with a `[2011]` prefix.
 
 #### Non-modifying Sequence Operations
 
-    [2011] is_permutation( Forward1, Forward1, Forward2 )
-    [2011] is_permutation( Forward1, Forward1, Forward2, Predicate )
+All C++ 98 components are available.
 
 #### Mutating Sequence Operations
 
-    [2011] copy_n( Input, Size, Output )
-    [2011] copy_if( Input, Input, Output, Predicate )
-    [2011] move( Input, Input, Output )
-    [2011] move_backward( Bidirectional1, Bidirectional1, Bidirectional2 )
-           rotate( Forward, Forward, Forward )
-           rotate_copy( Forward, Forward, Forward, Output )
-           random_shuffle( RandomAccess, RandomAccess )
-           random_shuffle( RandomAccess, RandomAccess, RandomNumberGenerator)
-    [2011] is_partitioned( Input, Input, Predicate )
-           partition( Forward, Forward, Predicate )
-           stable_partition( Bidirectional, Bidirectional, Predicate )
-    [2011] partition_copy( Input, Input, Output1, Output2, Predicate )
-    [2011] partition_point( Forward, Forward, Predicate )
+```cpp
+rotate( Forward, Forward, Forward )
+rotate_copy( Forward, Forward, Forward, Output )
+random_shuffle( RandomAccess, RandomAccess )
+random_shuffle( RandomAccess, RandomAccess, RandomNumberGenerator)
+partition( Forward, Forward, Predicate )
+stable_partition( Bidirectional, Bidirectional, Predicate )
+```
 
 #### Sorting and Related Operations
 
-           stable_sort( RandomAccess, RandomAccess )
-           stable_sort( RandomAccess, RandomAccess, Compare )
-           partial_sort( RandomAccess, RandomAccess, RandomAccess )
-           partial_sort( RandomAccess, RandomAccess, RandomAccess, Compare )
-           partial_sort_copy( Input, Input, RandomAccess, RandomAccess )
-           partial_sort_copy( Input, Input, RandomAccess, RandomAccess, Compare )
-    [2011] is_sorted( Forward, Forward )
-    [2011] is_sorted( Forward, Forward, Compare )
-    [2011] is_sorted_until( Forward, Forward )
-    [2011] is_sorted_until( Forward, Forward, Compare )
-           nth_element( RandomAccess, RandomAccess, RandomAccess )
-           nth_element( RandomAccess, RandomAccess, RandomAccess, Compare )
-           lower_bound( Forward, Forward, const T& )
-           lower_bound( Forward, Forward, const T&, Compare )
-           upper_bound( Forward, Forward, const T& )
-           upper_bound( Forward, Forward, const T& , Compare )
-           equal_range( Forward, Forward, const T& )
-           equal_range( Forward, Forward, const T&, Compare )
-           merge( Input1, Input1, Input2, Input2, Output result )
-           merge( Input1, Input1, Input2, Input2, Output result, Compare )
-    [2011] inplace_merge( Bidirectional, Bidirectional, Bidirectional )
-    [2011] inplace_merge( Bidirectional, Bidirectional, Bidirectional, Compare )
-           includes( Input1, Input1, Input2, Input )
-           includes( Input1, Input1, Input2, Input2, Compare )
-           set_union( Input1, Input1, Input2, Input2, Output )
-           set_union( Input1, Input1, Input2, Input2, Output, Compare )
-           set_intersection( Input1, Input1, Input2, Input2, Output )
-           set_intersection( Input1, Input1, Input2, Input2, Output, Compare )
-           set_difference( Input1, Input1, Input2, Input2, Output )
-           set_difference( Input1, Input1, Input2, Input2, Output, Compare )
-           set_symmetric_difference( Input1, Input1, Input2, Input2, Output )
-           set_symmetric_difference( Input1, Input1, Input2, Input2, Output, Compare )
-    [2011] is_heap( RandomAccess, RandomAccess )
-    [2011] is_heap( RandomAccess, RandomAccess, Compare )
-    [2011] is_heap_until( RandomAccess, RandomAccess )
-    [2011] is_heap_until( RandomAccess, RandomAccess, Compare )
-    [2011] min( initializer_list )
-    [2011] min( initializer_list, Compare )
-    [2011] max( initializer_list )
-    [2011] max( initializer_list, Compare )
-    [2011] minmax( const T& )
-    [2011] minmax( const T&, Compare )
-    [2011] minmax( initializer_list )
-    [2011] minmax( initializer_list, Compare )
-    [2011] minmax_element( Forward, Forward )
-    [2011] minmax_element( Forward, Forward, Compare )
+```cpp
+stable_sort( RandomAccess, RandomAccess )
+stable_sort( RandomAccess, RandomAccess, Compare )
+partial_sort( RandomAccess, RandomAccess, RandomAccess )
+partial_sort( RandomAccess, RandomAccess, RandomAccess, Compare )
+partial_sort_copy( Input, Input, RandomAccess, RandomAccess )
+partial_sort_copy( Input, Input, RandomAccess, RandomAccess, Compare )
+nth_element( RandomAccess, RandomAccess, RandomAccess )
+nth_element( RandomAccess, RandomAccess, RandomAccess, Compare )
+lower_bound( Forward, Forward, const T& )
+lower_bound( Forward, Forward, const T&, Compare )
+upper_bound( Forward, Forward, const T& )
+upper_bound( Forward, Forward, const T& , Compare )
+equal_range( Forward, Forward, const T& )
+equal_range( Forward, Forward, const T&, Compare )
+merge( Input1, Input1, Input2, Input2, Output result )
+merge( Input1, Input1, Input2, Input2, Output result, Compare )
+includes( Input1, Input1, Input2, Input )
+includes( Input1, Input1, Input2, Input2, Compare )
+set_union( Input1, Input1, Input2, Input2, Output )
+set_union( Input1, Input1, Input2, Input2, Output, Compare )
+set_intersection( Input1, Input1, Input2, Input2, Output )
+set_intersection( Input1, Input1, Input2, Input2, Output, Compare )
+set_difference( Input1, Input1, Input2, Input2, Output )
+set_difference( Input1, Input1, Input2, Input2, Output, Compare )
+set_symmetric_difference( Input1, Input1, Input2, Input2, Output )
+set_symmetric_difference( Input1, Input1, Input2, Input2, Output, Compare )
+```
 
 The OWCPPLIB implementation of `unique` does not follow the precise letter of the 1998 standard.
 This is common since the standard is defective in this regard. See ["Unique effects unclear when
@@ -130,19 +112,21 @@ Not implemented.
 
 ### `<deque>`
 
-Partially complete. Enough functionality exists to be useful, but the following methods are
-missing:
+Partially complete. Enough functionality exists to be useful, but the following member functions
+are missing:
 
-    assign(size_type, const T& )
-    clear()
-    deque(InputIterator, InputIterator, const Allocator&)
-    erase(iterator, iterator)
-    insert(iterator, const T&)
-    insert(iterator, size_type, const T&)
-    operator=(const deque&)
-    swap(deque&)
-    template assign(InputIterator, InputIterator)
-    template insert (iterator, InputIterator, InputIterator)
+```cpp
+assign( size_type, const T& )
+clear( )
+deque( InputIterator, InputIterator, const Allocator& )
+erase( iterator, iterator )
+insert( iterator, const T& )
+insert( iterator, size_type, const T& )
+operator=( const deque& )
+swap( deque& )
+template assign( InputIterator, InputIterator )
+template insert( iterator, InputIterator, InputIterator )
+```
 
 ### `<exception>`
 
@@ -203,17 +187,20 @@ are automatically applied to limits as well.
 
 ### `<list>`
 
-Partially complete. Enough functionality exists to be useful. The following methods are missing:
+Partially complete. Enough functionality exists to be useful. The following member functions are
+missing:
 
-    back( ) const;
-    front( ) const;
-    max_size( ) const
-    merge( list& , Compare )
-    remove_if( Predicate )
-    resize(size_type, T = T())
-    template <InputIterator> ctor
-    unique( BinaryPredicate )
-    unique( )
+```cpp
+back( ) const;
+front( ) const;
+max_size( ) const
+merge( list &, Compare )
+remove_if( Predicate )
+resize( size_type, T )
+template <InputIterator> ctor
+unique( BinaryPredicate )
+unique( )
+```
 
 ### `<locale>`
 
@@ -221,23 +208,26 @@ Not implemented.
 
 ### `<map>`
 
-Partially complete. Enough functionality exists to be useful. The following methods are missing:
+Partially complete. Enough functionality exists to be useful. The following member functions are
+missing:
 
-    const_reverse_iterator		
-    count( )		
-    equal_range( key_type ) and equal_range( key_type ) const		
-    erase( iterator first, iterator last )		
-    find( key_type ) const		
-    key_comp( )		
-    max_size( )		
-    rbegin( )
-    rbegin( ) const		
-    rend( )
-    rend( ) const		
-    reverse_iterator
-    swap		
-    template<InputIterator> ctor
-    value_comp( )		
+```cpp
+const_reverse_iterator		
+count( )		
+equal_range( key_type ) and equal_range( key_type ) const		
+erase( iterator first, iterator last )		
+find( key_type ) const		
+key_comp( )		
+max_size( )		
+rbegin( )
+rbegin( ) const		
+rend( )
+rend( ) const		
+reverse_iterator
+swap		
+template<InputIterator> ctor
+value_comp( )
+```
 
 ### `<memory>`
 
@@ -300,10 +290,32 @@ The old-style IOStreams library is in namespace `std`.
 
 ### `<string>`
 
-Mostly complete. Although there are no I/O operators, all other member functions and string
-operations are available. OWCPPLIB's `std::string` implementation is not a copy-on-write
-implementation. The OWSTL Design Documentation (part of the source distribution) discuss the
-reasons for this in more detail.
+Mostly complete, although there are no I/O operators.
+
+[Issue 892](https://github.com/open-watcom/open-watcom-v2/issues/892) notes that the following
+member functions are still missing:
+
+```cpp
+int compare( const string &str ) const;
+int compare( size_t pos, size_t len, const string &str ) const; 
+int compare( size_t pos, size_t len, const string &str, size_t subpos, size_t sublen ) const;
+int compare( const char *s ) const;
+int compare( size_t pos, size_t len, const char *s ) const;
+int compare( size_t pos, size_t len, const char *s, size_t n ) const;
+```
+
+In addition, the iterator interfaces are not implemented:
+
+```cpp
+template <class InputIterator>
+string( InputIterator first, InputIterator last );
+
+template <class InputIterator>
+string &assign( InputIterator first, InputIterator last );
+```
+
+OWCPPLIB's `std::string` implementation is not a copy-on-write implementation. The OWSTL Design
+Documentation discuss the reasons for this in more detail.
 
 String objects always have a capacity that is a power of two in size. When the capacity is
 increased (for example after a `push_back` that fills the current buffer) the size of the
