@@ -364,7 +364,7 @@ open `my_setvars.sh` in editor and change:
 example: `export OWROOT=/home/test/my_ow_build/open-watcom-v2`
 * `OWTOOLS` (**only** if you want to build with clang - else gcc is used)
 `export OWTOOLS=CLANG`
-* `OWDOSBOX` remove comment
+* `OWDOSBOX` remove comment (only if you need to build documentation - the documentation is created using a dos executable)
 6. `. ./my_setvars.sh` - the point in front is needed to keep the environment
 7. `./build.sh`
 8. run tests etc.
