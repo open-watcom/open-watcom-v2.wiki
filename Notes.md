@@ -31,6 +31,6 @@ For DOS4GW version 1.97 or lower
 
 For DOS4GW 2.0x
 
-`set DOS4G=STARTUPBANNER:1`
+`set DOS4G=STARTUPBANNER:0`
 
 
