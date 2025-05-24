@@ -24,7 +24,7 @@
 - [C99 Compliance](C99-Compliance)
 - [DOS Long File Name CRTL Extension](DOS-Long-File-Name-CRTL-Extension)
 - [Notes](Development-Notes)
-- [POSIX Compliance](POSIX-Compliance)
+- [POSIX-Compliance](POSIX-Compliance)
 </details>
 <details><summary>WGML Development</summary>
 
