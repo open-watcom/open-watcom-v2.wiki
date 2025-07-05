@@ -52,7 +52,7 @@ regedit window.
 We need to create the configuration
 file `~/.dosemu/dosemurc` and write
 this line into it:
-`$_com1 = "pts /tmp/com1"`
+`$_com1 = "pts /tmp/com1"`.
 This line instructs dosemu2 to
 **create** that file as a pts
 device (pts is "Pseudo Tty Slave"
