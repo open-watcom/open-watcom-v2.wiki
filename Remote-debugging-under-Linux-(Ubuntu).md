@@ -1,5 +1,5 @@
 While OpenWatcom-v2 has a native
-linux port of the TIU watcom debugger
+linux port of the TUI watcom debugger
 WD, it isn't currently working reliably.
 This page will guide you through the
 process of setting up the windows-based
