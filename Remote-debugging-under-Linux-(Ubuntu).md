@@ -3,7 +3,7 @@ linux port of the TUI watcom debugger
 WD, it isn't currently working reliably.
 This page will guide you through the
 process of setting up the windows-based
-GUI debugger WDW and connect it to the
+GUI debugger WDW and connecting it to the
 DOS VM for a remote debugging of a DOS
 app.
 
