@@ -104,7 +104,7 @@ This instructs our DOS VM to
 use current directory `.` as a
 disk drive, and execute the command
 `serserv /tr=cw` from that drive.
-That command start a debugging
+That command starts a debugging
 server that is going to use COM1
 to talk with the debugger, and
 use `cw.trp` to debug the app
