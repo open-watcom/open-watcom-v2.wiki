@@ -90,3 +90,68 @@ The needed files are:
 - `cw.trp`
 - `cwstub.exe`
 - `cwhelp.exe`
+- `serserv.exe`
+
+These file are taken from
+`rel/binw` directory of a
+watcom build.
+
+Now we can create the `debug.sh`
+file (in the same app dir)
+with this line:
+`dosemu -K . -E "serserv /tr=cw"`.
+This instructs our DOS VM to
+use current directory `.` as a
+disk drive, and execute the command
+`serserv /tr=cw` from that drive.
+That command start a debugging
+server that is going to use COM1
+to talk with the debugger, and
+use `cw.trp` to debug the app
+via the Causeway debug API.
+
+### Starting the debug session
+
+As we remember, we need to start
+dosemu2 beforehand to allow it to
+create our virtual COM port. So
+we just run `debug.sh` script
+prepared on the previous step, or
+we run `dosemu -K . -E "serserv /tr=cw"`
+directly. If you see the below:
+```
+Open Watcom Serial Debug Server
+Version 2.0 beta May 21 2025 11:23:20 (16-bit)
+Copyright (c) 2002-2025 The Open Watcom Contributors. All Rights Reserved.
+Portions Copyright (c) 1988-2002 Sybase, Inc. All Rights Reserved.
+Source code is available under the Sybase Open Watcom Public License.
+See https://github.com/open-watcom/open-watcom-v2#readme for details.
+Press 'q' to exit
+```
+then your setup is correct so far.
+
+Now we need to start WDW. Navigate
+to `rel/binnt` of the OW build, and
+run this:
+`wine ./wdw.exe /tr=ser <exe_file_name> /download`.
+Note that the argument order is
+important: `/download` must be
+**after** the file name, or it
+will try to open the file locally,
+instead of downloading it via the
+debug connection.
+
+If everything works as expected,
+WDW will load and display the
+app's source code. In DOS window
+these lines will appear:
+```
+115200 baud
+Session started
+
+CauseWay API version = 4.05
+```
+This means the debugger is
+connected to the debug server,
+and both are ready for your
+debugging session.
