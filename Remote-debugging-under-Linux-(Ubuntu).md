@@ -64,7 +64,7 @@ run it before running wine. So
 that once wine is started, the
 serial port is already there.
 
-### Configuring debugee app
+## Configuring debugee app
 
 First, we need to make sure the
 app is compiled **and linked**
@@ -110,7 +110,7 @@ to talk with the debugger, and
 use `cw.trp` to debug the app
 via the Causeway debug API.
 
-### Starting the debug session
+## Starting the debug session
 
 As we remember, we need to start
 dosemu2 beforehand to allow it to
