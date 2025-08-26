@@ -1,7 +1,4 @@
 
-Debugging DOS Application on Windows
-=====================================
-
 Below is description how you can debug DOS executable (16 and 32-bit) from Windows.
 You need some virtual serial port emulation software.
 Example is for free Open Source software "com0com".
