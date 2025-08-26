@@ -1,10 +1,6 @@
 
-The Open Watcom Remote Debugging
-================================
-
-This document contains notes how to use Open Watcom Debugger for remote debugging for various targets and hosts.
-
-# Debugging for DOS with DOSBOX
+Debugging DOS Application on Windows
+=====================================
 
 Below is description how you can debug DOS executable (16 and 32-bit) from Windows.
 You need some virtual serial port emulation software.
