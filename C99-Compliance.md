@@ -11,7 +11,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | variable length arrays | - ||
 | flexible array members | yes ||
 | static and type qualifiers in parameter array declarators | - ||
-| long long int type support | yes ||
+| long long int type support | partialy | no 64bit values for 'case' |
 | complex and imaginary types support | yes ||
 | increased minimum translation limits | yes | generally no fixed limits in compiler |
 | remove implicit int | yes | diagnosed via W304, W305 |
