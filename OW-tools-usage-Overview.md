@@ -134,7 +134,7 @@ For cross compilation following environment variables must be changed per `<targ
 |wfc386||
 |wcl386|-bcl=nt -bc|
 |wfl386|-l=nt|
-|owcc|-bnt -bc|
+|owcc|-bnt -mconsole|
 
 |Variable|host|Value|
 |---|---|:--|
@@ -150,7 +150,7 @@ For cross compilation following environment variables must be changed per `<targ
 |wfc386||
 |wcl386|-bt=nt -l=nt_win -bg|
 |wfl386|-l=nt|
-|owcc|-bnt_win -bg|
+|owcc|-bnt_win -mwindows|
 
 |Variable|host|Value|
 |---|---|:--|
