@@ -35,19 +35,7 @@ When and if other C99 features will be added depends purely on how much effort c
 | \_\_func\_\_ predefined identifier | yes ||
 | relaxed constraints on aggregate and union initialization | yes | with -aa option |
 | relaxed restrictions on portable header names | yes ||
-| more precise aliasing rules via effective type | ??? ||
-| treatment of error conditions by math library functions (math_errhandling) | ??? ||
-| reliable integer division | ??? ||
-| new block scopes for selection and iteration statements | ??? ||
-| integer constant type rules | ??? ||
-| integer promotion rules | ??? ||
-| new structure type compatibility rules (tag compatibility) | ??? ||
-| additional predefined macro names | ??? ||
-| standard pragmas | ??? ||
-| LIA compatibility annex | ??? ||
-| deprecate ungetc at the beginning of a binary file | ??? ||
-| remove deprecation of aliased array parameters | ??? ||
-| conversion of array to pointer not limited to lvalues | ??? ||
+| standard pragmas | yes ||
 
 `-` means not yet implemented
 
@@ -74,5 +62,22 @@ When and if other C99 features will be added depends purely on how much effort c
 | additional strftime conversion specifiers | yes ||
 
 `-` means not yet implemented
+
+## Compiler internals review
+
+| Feature | Status | Notes |
+| ----------------------------------------------- | ----- | ------------------------------------ |
+| more precise aliasing rules via effective type | ??? ||
+| treatment of error conditions by math library functions (math_errhandling) | ??? ||
+| reliable integer division | ??? ||
+| new block scopes for selection and iteration statements | ??? ||
+| integer constant type rules | yes ||
+| integer promotion rules | ??? ||
+| new structure type compatibility rules (tag compatibility) | ??? ||
+| additional predefined macro names | ??? ||
+| LIA compatibility annex | ??? ||
+| deprecate ungetc at the beginning of a binary file | ??? ||
+| remove deprecation of aliased array parameters | ??? ||
+| conversion of array to pointer not limited to lvalues | ??? ||
 
 `???` means unclear
