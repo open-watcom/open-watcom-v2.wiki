@@ -36,10 +36,9 @@ When and if other C99 features will be added depends purely on how much effort c
 | relaxed constraints on aggregate and union initialization | yes | with -aa option |
 | relaxed restrictions on portable header names | yes ||
 | standard pragmas | yes ||
+| LIA compatibility annex | ??? ||
 
 `-` means not yet implemented
-
-`???` means unclear
 
 ## C Library and Header files Compliance
 
@@ -75,7 +74,6 @@ When and if other C99 features will be added depends purely on how much effort c
 | integer promotion rules | ??? ||
 | new structure type compatibility rules (tag compatibility) | ??? ||
 | additional predefined macro names | ??? ||
-| LIA compatibility annex | ??? ||
 | deprecate ungetc at the beginning of a binary file | ??? ||
 | remove deprecation of aliased array parameters | ??? ||
 | conversion of array to pointer not limited to lvalues | ??? ||
