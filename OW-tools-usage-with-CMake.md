@@ -1,4 +1,5 @@
-From **`CMake version 3.18`** native build for Windows and Linux host system and cross-compilation for other target systems are included.
+Below is history of WATCOM/Open Watcom support in CMake. It is features available with latest Open Watcom version.
+Most of these features is working with older WATCOM/Open Watcom versions, but some of them cannot be used with older versions (by example macOS host).
 
 |CMake version|Description|
 |---|---|
