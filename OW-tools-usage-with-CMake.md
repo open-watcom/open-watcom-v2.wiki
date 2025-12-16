@@ -1,4 +1,4 @@
-Below is history of WATCOM/Open Watcom support in CMake. It is features available with latest Open Watcom version.
+Below is history of WATCOM/Open Watcom support in CMake. All features are available with latest Open Watcom version only.
 Most of these features is working with older WATCOM/Open Watcom versions, but some of them cannot be used with older versions (by example macOS host).
 
 |CMake version|Description|
