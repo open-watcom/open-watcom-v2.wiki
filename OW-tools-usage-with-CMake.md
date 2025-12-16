@@ -4,10 +4,11 @@ From **`CMake version 3.18`** native build for Windows and Linux host system and
 |---|---|
 |2.3|only support Windows host and native support for Windows (WIN32)|
 |3.18|add support for Linux host, native support for Linux, cross-compile support for DOS, OS/2, Linux and Windows (WIN32)|
+|3.22|add support for macOS host|
 |3.26|add cross-compile support for 16-bit Windows 3.x (16 and 32-bit Extender applications)|
 
 For cross-compilation it is not necessary to create special CMake file, because CMake contains cross-compilation support for OW.
-CMake with OW can be used only on Windows and Linux hosts (OW doesn't support OSX).
+CMake with OW can be used on Windows, Linux and macOS hosts.
 Below is command line setup for native and cross-compilation build with OW.
 
 CMake suppose to use standard OW installation for host even if you will cross compile for different target.
