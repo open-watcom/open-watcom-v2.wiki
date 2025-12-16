@@ -68,10 +68,10 @@ For cross compilation following environment variables must be changed per `<targ
 |wfl|-l=dos or -lr|
 |owcc|-bdos|
 
-|Variable|host|Value|
+|Variable|host OS|Value|
 |---|---|:--|
-|INCLUDE|Linux|`$WATCOM/h`|
-|INCLUDE|non-Linux|`%WATCOM%\h`|
+|INCLUDE|Linux, macOS|`$WATCOM/h`|
+|INCLUDE|DOS, Windows, OS/2, ...|`%WATCOM%\h`|
 
 ### DOS 32-bit target (with DOS 32-bit Extender)
 
@@ -93,10 +93,10 @@ For cross compilation following environment variables must be changed per `<targ
 |owcc|-bdos32a|DOS32A|
 |owcc|-bpmodew|PMODE/W|
 
-|Variable|host|Value|
+|Variable|host OS|Value|
 |---|---|:--|
-|INCLUDE|Linux|`$WATCOM/h`|
-|INCLUDE|non-Linux|`%WATCOM%\h`|
+|INCLUDE|Linux, macOS|`$WATCOM/h`|
+|INCLUDE|DOS, Windows, OS/2, ...|`%WATCOM%\h`|
 
 ### Windows WIN16 16-bit or 32-bit targets
 
@@ -120,10 +120,10 @@ For cross compilation following environment variables must be changed per `<targ
 |wfl386|-l=win386|
 |owcc|-bwin386|
 
-|Variable|host|Value|
+|Variable|host OS|Value|
 |---|---|:--|
-|INCLUDE|Linux|`$WATCOM/h:$WATCOM/h/win`|
-|INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\h\win`|
+|INCLUDE|Linux, macOS|`$WATCOM/h:$WATCOM/h/win`|
+|INCLUDE|DOS, Windows, OS/2, ...|`%WATCOM%\h;%WATCOM%\h\win`|
 
 ### Windows WIN32 target (32-bit) Console Application
 
@@ -136,10 +136,10 @@ For cross compilation following environment variables must be changed per `<targ
 |wfl386|-l=nt|
 |owcc|-bnt -mconsole|
 
-|Variable|host|Value|
+|Variable|host OS|Value|
 |---|---|:--|
-|INCLUDE|Linux|`$WATCOM/h:$WATCOM/h/nt`|
-|INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\h\nt`|
+|INCLUDE|Linux, macOS|`$WATCOM/h:$WATCOM/h/nt`|
+|INCLUDE|DOS, Windows, OS/2, ...|`%WATCOM%\h;%WATCOM%\h\nt`|
 
 ### Windows WIN32 target (32-bit) Windowed Application
 
@@ -152,10 +152,10 @@ For cross compilation following environment variables must be changed per `<targ
 |wfl386|-l=nt|
 |owcc|-bnt_win -mwindows|
 
-|Variable|host|Value|
+|Variable|host OS|Value|
 |---|---|:--|
-|INCLUDE|Linux|`$WATCOM/h:$WATCOM/h/nt`|
-|INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\h\nt`|
+|INCLUDE|Linux, macOS|`$WATCOM/h:$WATCOM/h/nt`|
+|INCLUDE|DOS, Windows, OS/2, ...|`%WATCOM%\h;%WATCOM%\h\nt`|
 
 ### Linux target (32-bit only)
 
@@ -168,10 +168,10 @@ For cross compilation following environment variables must be changed per `<targ
 |wfl386|-l=linux|
 |owcc|-blinux|
 
-|Variable|host|Value|
+|Variable|host OS|Value|
 |---|---|:--|
-|INCLUDE|Linux|`$WATCOM/lh`|
-|INCLUDE|non-Linux|`%WATCOM%\lh`|
+|INCLUDE|Linux, macOS|`$WATCOM/lh`|
+|INCLUDE|DOS, Windows, OS/2, ...|`%WATCOM%\lh`|
 
 ### OS/2 16-bit target
 
@@ -184,10 +184,10 @@ For cross compilation following environment variables must be changed per `<targ
 |wfl|-l=os2 or -lp|
 |owcc|-bos2|
 
-|Variable|host|Value|
+|Variable|host OS|Value|
 |---|---|:--|
-|INCLUDE|Linux|`$WATCOM/h:$WATCOM/h/os21x`|
-|INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\h\os21x`|
+|INCLUDE|Linux, macOS|`$WATCOM/h:$WATCOM/h/os21x`|
+|INCLUDE|DOS, Windows, OS/2, ...|`%WATCOM%\h;%WATCOM%\h\os21x`|
 
 ### OS/2 32-bit target
 
@@ -200,10 +200,10 @@ For cross compilation following environment variables must be changed per `<targ
 |wfl386|-l=os2v2|
 |owcc|-bos2v2|
 
-|Variable|host|Value|
+|Variable|host OS|Value|
 |---|---|:--|
-|INCLUDE|Linux|`$WATCOM/h:$WATCOM/h/os2`|
-|INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\h\os2`|
+|INCLUDE|Linux, macOS|`$WATCOM/h:$WATCOM/h/os2`|
+|INCLUDE|DOS, Windows, OS/2, ...|`%WATCOM%\h;%WATCOM%\h\os2`|
 
 ### Netware target (32-bit)
 
@@ -216,10 +216,10 @@ For cross compilation following environment variables must be changed per `<targ
 |wfl386|-l=netware|
 |owcc|-bnetware|
 
-|Variable|host|Value|
+|Variable|host OS|Value|
 |---|---|:--|
-|INCLUDE|Linux|`$WATCOM/h:$WATCOM/novh`|
-|INCLUDE|non-Linux|`%WATCOM%\h;%WATCOM%\novh`|
+|INCLUDE|Linux, macOS|`$WATCOM/h:$WATCOM/novh`|
+|INCLUDE|DOS, Windows, OS/2, ...|`%WATCOM%\h;%WATCOM%\novh`|
 
 Some packages may need a [proprietary set of libraries and headers from Novell](https://archive.today/2014.10.17-203728/http://www.novell.com/coolsolutions/trench/411.html).
 
@@ -234,7 +234,7 @@ Some packages may need a [proprietary set of libraries and headers from Novell](
 |wfl386|-l=rdos|
 |owcc|-brdos|
 
-|Variable|host|Value|
+|Variable|host OS|Value|
 |---|---|:--|
-|INCLUDE|Linux|`$WATCOM/rh`|
-|INCLUDE|non-Linux|`%WATCOM%\rh`|
+|INCLUDE|Linux, macOS|`$WATCOM/rh`|
+|INCLUDE|DOS, Windows, OS/2, ...|`%WATCOM%\rh`|
