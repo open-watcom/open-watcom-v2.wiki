@@ -23,8 +23,8 @@ Wire schema for 32-bit DOS application.
 |        \ \          | | M | |           | | M | |        | |         \ \          |   |         |
 |         | |         | | 4 | |           | | 3 | | COM1   | | COM1     | |         |   |         |
 +---------+ +---------+ +---+ +-----------+ +---+ +--------+ +----------+ +---------+   +---------+
-                       |                         |
-                       +------- com0com ---------+
+|                     | |                       | |                                               |
++---- Windows host ---+ +------ com0com --------+ +--------------- DOSBOX target -----------------+
 ```
 Before start debugging for DOS 32-bit application you need copy following files to target DOSBOX to 
 existing directory or create new one. This directory will be used for debugging that any other files
@@ -67,8 +67,8 @@ Wire schema for 16-bit DOS application.
 |        \ \          | | M | |           | | M | |        | |        \ \          |   |         |
 |         | |         | | 4 | |           | | 3 | | COM1   | | COM1    | |         |   |         |
 +---------+ +---------+ +---+ +-----------+ +---+ +--------+ +---------+ +---------+   +---------+
-                       |                         |
-                       +------- com0com ---------+
+|                     | |                       | |                                              |
++---- Windows host ---+ +------ com0com --------+ +--------------- DOSBOX target ----------------+
 ```
 Before start debugging for DOS 16-bit application you need to copy following files to target DOSBOX to 
 existing directory or create new one. This directory will be used for debugging that any other files
