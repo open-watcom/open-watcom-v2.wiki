@@ -8,6 +8,7 @@
     + Open Watcom C/C++ Tools User's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/ctools.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/ctools.pdf) )
     + Open Watcom C Diagnostic Messages ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/wccerrs.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/wccerrs.pdf) )
     + Open Watcom C++ Diagnostic Messages ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/wpperrs.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/wpperrs.pdf) )
+    + Open Watcom C/C++ Readme [creadme.txt](https://open-watcom.github.io/open-watcom-v2-wikidocs/creadme.txt)
 
 * FORTRAN Documentation
     + Open Watcom FORTRAN 77 Getting Started ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/f_readme.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/f_readme.pdf) )
@@ -17,6 +18,7 @@
     + Open Watcom FORTRAN 77 Programmer's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/fpguide.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/fpguide.pdf) )
     + Open Watcom FORTRAN 77 Tools User's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/ftools.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/ftools.pdf) )
     + Open Watcom FORTRAN 77 Diagnostic Messages ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/wfcerrs.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/wfcerrs.pdf) )
+    + Open Watcom FORTRAN 77 Readme [freadme.txt](https://open-watcom.github.io/open-watcom-v2-wikidocs/freadme.txt)
 
 * Tools Documentation
     + Open Watcom Graphical Tools User's Guide ( [html](https://open-watcom.github.io/open-watcom-v2-wikidocs/guitools.html) or [pdf](https://open-watcom.github.io/open-watcom-v2-wikidocs/guitools.pdf) )
