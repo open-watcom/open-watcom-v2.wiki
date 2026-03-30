@@ -6,7 +6,7 @@
 - [Debugging](Debugging)
 - [OW tools usage Overview](OW-tools-usage-Overview)
 - [OW tools usage with CMake](OW-tools-usage-with-CMake)
-- [OW tools usage with Visual Studio Code](OW-tools-usage-with-VSCode)
+- [OW tools usage with Visual Studio Code](OW-Tools-usage-with-VS-Code)
 - [Open Watcom 1.9 Wiki](https://github.com/open-watcom/open-watcom-1.9/wiki)
 <details><summary>C++</summary>
 
