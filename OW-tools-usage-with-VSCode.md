@@ -339,14 +339,6 @@ if(CMAKE_C_COMPILER_ID STREQUAL "OpenWatcom")
         )
     endif()
 
-    # Debug/Release flags using generator expressions
-    add_compile_options(
-        $<$<CONFIG:Debug>:-d2>     # Full symbolic debugging information
-        $<$<CONFIG:Debug>:-od>     # Disable all optimizations
-        $<$<CONFIG:Release>:-d0>   # No debugging information
-        $<$<CONFIG:Release>:-ox>   # Equivalent to -obmiler -s
-    )
-
     string(JOIN " " CMAKE_C_FLAGS
         ${CMAKE_C_FLAGS}
         -za99       # Disable extensions, use C99 standard
