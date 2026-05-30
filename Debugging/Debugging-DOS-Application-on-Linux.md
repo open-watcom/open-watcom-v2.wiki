@@ -93,7 +93,7 @@ The needed files are:
 - `cwhelp.exe`
 - `serserv.exe`
 
-These file are taken from
+These files are taken from
 `rel/binw` directory of a
 watcom build.
 
