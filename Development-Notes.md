@@ -46,7 +46,10 @@ Things to consider, when extending to 64bit or adding a new architecture.<br>
    * [jwasm on github](https://github.com/Baron-von-Riedesel/jwasm)
    * [jwlink Homepage](https://www.japheth.de/JWlink.html)
    * [jwlink on github](https://github.com/Baron-von-Riedesel/jwlink)<br>
-   There are more forks of wasm/jwasm and wlink/jwlink on  Github
+   There are more forks of wasm/jwasm and wlink/jwlink on Github
+
+   Most of these forks removed OW specific support or limit to some platforms etc.
+Update     therefore they cannot be directly used with Open Watcom build system or as Open Watcom tools replacement
  * FASM / FASMARM: A free Assembler
    * [fasm Homepage](http://flatassembler.net/)
    * [fasm Source on github](https://github.com/tgrysztar/fasm)
