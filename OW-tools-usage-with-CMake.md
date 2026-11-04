@@ -28,6 +28,21 @@ You need installed all target support for which you will cross-compile.
 |Windows<br>(WIN32)|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Windows -D CMAKE_SYSTEM_PROCESSOR=x86|
 |Linux 32-bit|-G "Watcom WMake" -D CMAKE_SYSTEM_NAME=Linux -D CMAKE_SYSTEM_PROCESSOR=x86|
 
-Useful CMake options:
+# Useful CMake options:
 - **-S** \<source path\> (where your project is located)
 - **-B** \<build path\> (where your project create build)
+
+### CMake fails with most Open Source Linux/POSIX projects:
+* CMake detects Open Watcom, but uses the `wcl386` compile and link frontend (for i386 targets) and `wcl386` commandline arguments 
+* Most Open Source projects which targets Linux (POSIX) expect to be build with `gcc` and use `gcc` supported flags:
+```
+Examples:
+CFLAGS="-O2 -Wall"
+or
+CFLAGS="-O0 -g2 -Wall -Wextra"
+``` 
+* Since CMake selected the `wcl386` frontend, which do not understand the `gcc`-style commandline arguments, the build fails.
+
+* Open Watcom has the `owcc` compile and link utility, which understands many common `gcc` commandline options,
+ but `owcc` is not used by CMake.
+
